@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+IF101,Rekayasa Perangkat Lunak,Teknik Informatika,D002,"Dr. Sri Nugroho, M.Kom.",4,52,3
+MA101,Matematika Diskrit,Matematika,D003,"Prof. Dr. Rizki Utami, M.Si.",3,50,3
+MA102,Analisis Real,Matematika,D001,"Dr. Rudi Wibowo, Ph.D.",2,50,1
+MKU101,Penulisan Ilmiah,Mata Kuliah Umum,D004,"Dr. Putri Handoko, Ph.D.",6,24,3
+KI101,Kimia Organik,Kimia,D006,"Dr. Ahmad Handoko, M.Si.",6,52,4
+MD101,Biologi Dasar,Mata Kuliah Dasar,D005,"Dr. Wahyu Rahayu, M.Si.",4,56,2
+BI101,Zoologi,Biologi,D004,"Dr. Putri Handoko, Ph.D.",5,18,3
+MD102,Algoritma Dasar,Mata Kuliah Dasar,D002,"Dr. Sri Nugroho, M.Kom.",4,57,3
+FI101,Fisika Komputasi,Fisika,D003,"Prof. Dr. Rizki Utami, M.Si.",3,33,2
+IF102,Interaksi Manusia dan Komputer,Teknik Informatika,D007,"Rina Rahayu, M.T.",3,37,1
+FI102,Fisika Kuantum,Fisika,D003,"Prof. Dr. Rizki Utami, M.Si.",6,30,4
+FI103,Fisika Modern,Fisika,D001,"Dr. Rudi Wibowo, Ph.D.",2,24,1
+MKU102,Kewarganegaraan,Mata Kuliah Umum,D005,"Dr. Wahyu Rahayu, M.Si.",6,47,3
+MD103,Logika dan Himpunan,Mata Kuliah Dasar,D005,"Dr. Wahyu Rahayu, M.Si.",2,49,1
+BI102,Bioinformatika,Biologi,D001,"Dr. Rudi Wibowo, Ph.D.",4,15,2
+MA103,Kalkulus I,Matematika,D002,"Dr. Sri Nugroho, M.Kom.",3,55,2
+MKU103,Bahasa Indonesia,Mata Kuliah Umum,D004,"Dr. Putri Handoko, Ph.D.",3,28,2
+MA104,Metode Numerik,Matematika,D001,"Dr. Rudi Wibowo, Ph.D.",3,59,2
+MD104,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D002,"Dr. Sri Nugroho, M.Kom.",3,26,2
+FI104,Mekanika,Fisika,D003,"Prof. Dr. Rizki Utami, M.Si.",3,27,2

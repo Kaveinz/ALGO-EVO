@@ -1,0 +1,4 @@
+instance,pembanding,median_C,median_pembanding,p_mentah,p_Holm,A12_C_lebih_baik,signifikan
+toy,A,5.0,14.0,1.0,1.0,1.0,False
+toy,B1,5.0,1.0,1.0,1.0,0.0,False
+toy,B2,5.0,3.0,1.0,1.0,0.0,False

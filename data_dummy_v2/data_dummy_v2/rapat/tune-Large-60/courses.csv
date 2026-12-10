@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Logika dan Himpunan,Mata Kuliah Dasar,D004,"Prof. Dr. Rina Permata, Ph.D.",2,38,1
+KI101,Kimia Analitik,Kimia,D001,"Dr. Budi Pratama, M.Si.",3,47,2
+MD102,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D002,"Ayu Nugroho, Ph.D.",2,44,1
+SI101,E-Commerce,Sistem Informasi,D008,"Joko Maharani, M.M.",3,26,3
+SI102,Visualisasi Data,Sistem Informasi,D004,"Prof. Dr. Rina Permata, Ph.D.",4,21,2
+MD103,Fisika Dasar,Mata Kuliah Dasar,D004,"Prof. Dr. Rina Permata, Ph.D.",2,22,1
+MD104,Algoritma Dasar,Mata Kuliah Dasar,D004,"Prof. Dr. Rina Permata, Ph.D.",3,16,3
+MD105,Statistika Dasar,Mata Kuliah Dasar,D002,"Ayu Nugroho, Ph.D.",3,17,1
+FI101,Fisika Zat Padat,Fisika,D003,"Prof. Dr. Yusuf Ramadhan, M.Sc.",3,18,2
+MD106,Biologi Dasar,Mata Kuliah Dasar,D001,"Dr. Budi Pratama, M.Si.",2,33,1
+MD107,Kimia Dasar,Mata Kuliah Dasar,D001,"Dr. Budi Pratama, M.Si.",3,34,3
+MD108,Bahasa Inggris,Mata Kuliah Dasar,D005,"Siti Firmansyah, M.Si.",2,29,2
+BI101,Fisiologi Tumbuhan,Biologi,D007,"Dr. Hadi Rahayu, Ph.D.",3,31,3
+MD109,Matematika Dasar,Mata Kuliah Dasar,D003,"Prof. Dr. Yusuf Ramadhan, M.Sc.",2,23,1
+MD110,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D002,"Ayu Nugroho, Ph.D.",2,33,2
+MD111,Matematika Dasar Lanjut,Mata Kuliah Dasar,D003,"Prof. Dr. Yusuf Ramadhan, M.Sc.",2,19,2
+KI102,Kimia Organik,Kimia,D006,"Bambang Hidayat, Ph.D.",5,49,3
+FI102,Elektromagnetika,Fisika,D003,"Prof. Dr. Yusuf Ramadhan, M.Sc.",3,59,2
+MD112,Algoritma Dasar Lanjut,Mata Kuliah Dasar,D004,"Prof. Dr. Rina Permata, Ph.D.",2,57,2
+BI102,Biologi Sel,Biologi,D002,"Ayu Nugroho, Ph.D.",5,17,2
+MD113,Pengantar Teknologi Informasi Lanjut,Mata Kuliah Dasar,D005,"Siti Firmansyah, M.Si.",2,60,1
+MD114,Algoritma Dasar Lanjut 2,Mata Kuliah Dasar,D002,"Ayu Nugroho, Ph.D.",4,47,3
+MD115,Kimia Dasar Lanjut,Mata Kuliah Dasar,D006,"Bambang Hidayat, Ph.D.",4,15,3
+MD116,Fisika Dasar Lanjut,Mata Kuliah Dasar,D004,"Prof. Dr. Rina Permata, Ph.D.",3,56,3
+MD117,Kimia Dasar Lanjut 2,Mata Kuliah Dasar,D001,"Dr. Budi Pratama, M.Si.",3,60,1
+MA101,Pemodelan Matematika,Matematika,D005,"Siti Firmansyah, M.Si.",6,53,4
+MD118,Ilmu Pengetahuan Alam Dasar Lanjut,Mata Kuliah Dasar,D008,"Joko Maharani, M.M.",4,28,2
+MD119,Kimia Dasar Lanjut 3,Mata Kuliah Dasar,D001,"Dr. Budi Pratama, M.Si.",2,26,2
+ST101,Analisis Data Kategorik,Statistika,D005,"Siti Firmansyah, M.Si.",2,35,1
+FI103,Fisika Modern,Fisika,D001,"Dr. Budi Pratama, M.Si.",4,36,3

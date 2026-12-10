@@ -1,0 +1,91 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+IF101,Komputasi Awan,"Ayu Lestari, M.T.",Kamis,13:00-14:40,Ruang B101
+IF101,Komputasi Awan,"Ayu Lestari, M.T.",Selasa,14:50-16:30,Ruang A104
+IF101,Komputasi Awan,"Ayu Lestari, M.T.",Senin,09:20-11:00,Ruang A103
+MD101,Fisika Dasar,"Rizki Wibowo, M.Sc.",Rabu,14:50-16:30,Ruang A103
+MD101,Fisika Dasar,"Rizki Wibowo, M.Sc.",Rabu,11:10-12:50,Ruang A102
+MD101,Fisika Dasar,"Rizki Wibowo, M.Sc.",Kamis,07:30-09:10,Ruang B101
+MD102,Matematika Dasar,"Ayu Lestari, M.T.",Kamis,16:40-18:20,Ruang A101
+MD102,Matematika Dasar,"Ayu Lestari, M.T.",Kamis,14:50-16:30,Ruang B101
+MD103,Kimia Dasar,"Dr. Dimas Saputra, M.Si.",Jumat,09:20-11:00,Ruang A102
+MD103,Kimia Dasar,"Dr. Dimas Saputra, M.Si.",Jumat,13:00-14:40,Ruang B101
+MD103,Kimia Dasar,"Dr. Dimas Saputra, M.Si.",Kamis,14:50-16:30,Ruang A101
+MD104,Statistika Dasar,"Dimas Utami, Ph.D.",Senin,16:40-18:20,Ruang A104
+MD104,Statistika Dasar,"Dimas Utami, Ph.D.",Kamis,16:40-18:20,Ruang A102
+MD105,Bahasa Inggris,"Ayu Lestari, M.T.",Selasa,16:40-18:20,Ruang B101
+MD105,Bahasa Inggris,"Ayu Lestari, M.T.",Rabu,16:40-18:20,Ruang B101
+MA101,Analisis Real,"Ayu Lestari, M.T.",Senin,07:30-09:10,Ruang A101
+MA101,Analisis Real,"Ayu Lestari, M.T.",Jumat,13:00-14:40,Ruang A102
+MA101,Analisis Real,"Ayu Lestari, M.T.",Kamis,07:30-09:10,Ruang A101
+SI101,Basis Data Lanjut,"Indah Wibowo, Ph.D.",Selasa,11:10-12:50,Ruang A104
+SI101,Basis Data Lanjut,"Indah Wibowo, Ph.D.",Jumat,07:30-09:10,Ruang A103
+SI101,Basis Data Lanjut,"Indah Wibowo, Ph.D.",Jumat,09:20-11:00,Ruang A103
+KI101,Biokimia Dasar,"Dimas Utami, Ph.D.",Kamis,07:30-09:10,Ruang A103
+KI101,Biokimia Dasar,"Dimas Utami, Ph.D.",Rabu,07:30-09:10,Ruang A104
+KI101,Biokimia Dasar,"Dimas Utami, Ph.D.",Selasa,07:30-09:10,Ruang A102
+MD106,Pengantar Teknologi Informasi,"Prof. Dr. Dewi Maharani, M.Kom.",Senin,07:30-09:10,Ruang A102
+MD106,Pengantar Teknologi Informasi,"Prof. Dr. Dewi Maharani, M.Kom.",Selasa,11:10-12:50,Ruang B101
+SI102,Sistem Informasi Manajemen,"Rizki Wibowo, M.Sc.",Senin,09:20-11:00,Ruang B101
+SI102,Sistem Informasi Manajemen,"Rizki Wibowo, M.Sc.",Selasa,16:40-18:20,Ruang A102
+SI102,Sistem Informasi Manajemen,"Rizki Wibowo, M.Sc.",Selasa,07:30-09:10,Ruang A103
+ST101,Statistika Bayesian,"Rizki Wibowo, M.Sc.",Senin,07:30-09:10,Ruang B101
+ST101,Statistika Bayesian,"Rizki Wibowo, M.Sc.",Jumat,07:30-09:10,Ruang B101
+MD107,Ilmu Pengetahuan Alam Dasar,"Dimas Utami, Ph.D.",Jumat,07:30-09:10,Ruang A102
+MD107,Ilmu Pengetahuan Alam Dasar,"Dimas Utami, Ph.D.",Kamis,13:00-14:40,Ruang A104
+MD107,Ilmu Pengetahuan Alam Dasar,"Dimas Utami, Ph.D.",Kamis,11:10-12:50,Ruang A103
+MD108,Algoritma Dasar,"Indah Wibowo, Ph.D.",Senin,11:10-12:50,Ruang A102
+MD108,Algoritma Dasar,"Indah Wibowo, Ph.D.",Senin,07:30-09:10,Ruang A104
+MD108,Algoritma Dasar,"Indah Wibowo, Ph.D.",Rabu,14:50-16:30,Ruang B101
+MD109,Biologi Dasar,"Ayu Lestari, M.T.",Rabu,14:50-16:30,Ruang A104
+MD109,Biologi Dasar,"Ayu Lestari, M.T.",Selasa,07:30-09:10,Ruang A104
+SI103,Visualisasi Data,"Prof. Dr. Dewi Maharani, M.Kom.",Kamis,13:00-14:40,Ruang A102
+SI103,Visualisasi Data,"Prof. Dr. Dewi Maharani, M.Kom.",Kamis,14:50-16:30,Ruang A102
+SI103,Visualisasi Data,"Prof. Dr. Dewi Maharani, M.Kom.",Senin,14:50-16:30,Ruang A103
+SI103,Visualisasi Data,"Prof. Dr. Dewi Maharani, M.Kom.",Kamis,16:40-18:20,Ruang A103
+SI103,Visualisasi Data,"Prof. Dr. Dewi Maharani, M.Kom.",Selasa,14:50-16:30,Ruang A103
+KI102,Kimia Fisika,"Dimas Utami, Ph.D.",Selasa,14:50-16:30,Ruang B101
+KI102,Kimia Fisika,"Dimas Utami, Ph.D.",Rabu,16:40-18:20,Ruang A103
+KI102,Kimia Fisika,"Dimas Utami, Ph.D.",Selasa,13:00-14:40,Ruang A103
+KI102,Kimia Fisika,"Dimas Utami, Ph.D.",Senin,07:30-09:10,Ruang A103
+KI102,Kimia Fisika,"Dimas Utami, Ph.D.",Rabu,13:00-14:40,Ruang B101
+MD110,Logika dan Himpunan,"Dimas Utami, Ph.D.",Senin,14:50-16:30,Ruang A101
+MD110,Logika dan Himpunan,"Dimas Utami, Ph.D.",Senin,13:00-14:40,Ruang A101
+MD111,Fisika Dasar Lanjut,"Ayu Lestari, M.T.",Rabu,11:10-12:50,Ruang A104
+MD111,Fisika Dasar Lanjut,"Ayu Lestari, M.T.",Selasa,13:00-14:40,Ruang A102
+MD111,Fisika Dasar Lanjut,"Ayu Lestari, M.T.",Selasa,11:10-12:50,Ruang A103
+MD111,Fisika Dasar Lanjut,"Ayu Lestari, M.T.",Rabu,09:20-11:00,Ruang A103
+MD112,Algoritma Dasar Lanjut,"Dr. Dimas Saputra, M.Si.",Selasa,14:50-16:30,Ruang A102
+MD112,Algoritma Dasar Lanjut,"Dr. Dimas Saputra, M.Si.",Jumat,16:40-18:20,Ruang A103
+MD112,Algoritma Dasar Lanjut,"Dr. Dimas Saputra, M.Si.",Senin,14:50-16:30,Ruang A104
+MD113,Biologi Dasar Lanjut,"Indah Wibowo, Ph.D.",Selasa,13:00-14:40,Ruang A101
+MD113,Biologi Dasar Lanjut,"Indah Wibowo, Ph.D.",Rabu,07:30-09:10,Ruang A103
+MA102,Aljabar Abstrak,"Dimas Utami, Ph.D.",Jumat,16:40-18:20,Ruang A104
+MA102,Aljabar Abstrak,"Dimas Utami, Ph.D.",Jumat,14:50-16:30,Ruang B101
+MA102,Aljabar Abstrak,"Dimas Utami, Ph.D.",Senin,09:20-11:00,Ruang A102
+MD114,Kimia Dasar Lanjut,"Prof. Dr. Dewi Maharani, M.Kom.",Jumat,13:00-14:40,Ruang A104
+MD114,Kimia Dasar Lanjut,"Prof. Dr. Dewi Maharani, M.Kom.",Jumat,11:10-12:50,Ruang A102
+MD114,Kimia Dasar Lanjut,"Prof. Dr. Dewi Maharani, M.Kom.",Rabu,16:40-18:20,Ruang A104
+MD114,Kimia Dasar Lanjut,"Prof. Dr. Dewi Maharani, M.Kom.",Rabu,07:30-09:10,Ruang A102
+MD114,Kimia Dasar Lanjut,"Prof. Dr. Dewi Maharani, M.Kom.",Jumat,16:40-18:20,Ruang A101
+IF102,Basis Data,"Indah Wibowo, Ph.D.",Jumat,13:00-14:40,Ruang A101
+IF102,Basis Data,"Indah Wibowo, Ph.D.",Rabu,16:40-18:20,Ruang A102
+IF102,Basis Data,"Indah Wibowo, Ph.D.",Selasa,16:40-18:20,Ruang A101
+IF102,Basis Data,"Indah Wibowo, Ph.D.",Selasa,09:20-11:00,Ruang A104
+IF102,Basis Data,"Indah Wibowo, Ph.D.",Kamis,16:40-18:20,Ruang A104
+IF102,Basis Data,"Indah Wibowo, Ph.D.",Jumat,16:40-18:20,Ruang A102
+MD115,Fisika Dasar Lanjut 2,"Ayu Lestari, M.T.",Kamis,11:10-12:50,Ruang A101
+MD115,Fisika Dasar Lanjut 2,"Ayu Lestari, M.T.",Selasa,09:20-11:00,Ruang A103
+MD116,Bahasa Inggris Lanjut,"Dr. Dimas Saputra, M.Si.",Rabu,13:00-14:40,Ruang A104
+MD116,Bahasa Inggris Lanjut,"Dr. Dimas Saputra, M.Si.",Senin,09:20-11:00,Ruang A101
+MD116,Bahasa Inggris Lanjut,"Dr. Dimas Saputra, M.Si.",Selasa,09:20-11:00,Ruang B101
+MD117,Pengantar Teknologi Informasi Lanjut,"Ayu Lestari, M.T.",Jumat,14:50-16:30,Ruang A102
+MD117,Pengantar Teknologi Informasi Lanjut,"Ayu Lestari, M.T.",Rabu,13:00-14:40,Ruang A102
+MA103,Pemodelan Matematika,"Rizki Wibowo, M.Sc.",Jumat,11:10-12:50,Ruang B101
+MA103,Pemodelan Matematika,"Rizki Wibowo, M.Sc.",Rabu,07:30-09:10,Ruang B101
+MA103,Pemodelan Matematika,"Rizki Wibowo, M.Sc.",Rabu,13:00-14:40,Ruang A103
+MA103,Pemodelan Matematika,"Rizki Wibowo, M.Sc.",Selasa,09:20-11:00,Ruang A101
+MA103,Pemodelan Matematika,"Rizki Wibowo, M.Sc.",Senin,14:50-16:30,Ruang A102
+MD118,Statistika Dasar Lanjut,"Prof. Dr. Dewi Maharani, M.Kom.",Kamis,09:20-11:00,Ruang A102
+MD118,Statistika Dasar Lanjut,"Prof. Dr. Dewi Maharani, M.Kom.",Senin,09:20-11:00,Ruang A104
+MD119,Matematika Dasar Lanjut,"Dr. Dimas Saputra, M.Si.",Kamis,13:00-14:40,Ruang A103
+MD119,Matematika Dasar Lanjut,"Dr. Dimas Saputra, M.Si.",Jumat,07:30-09:10,Ruang A101

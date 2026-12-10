@@ -1,0 +1,37 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+KI101,Kimia Fisika,"Dr. Tony Wibowo, M.Si.",Kamis,07:30-09:10,Ruang A102
+KI101,Kimia Fisika,"Dr. Tony Wibowo, M.Si.",Rabu,09:20-11:00,Ruang A103
+KI101,Kimia Fisika,"Dr. Tony Wibowo, M.Si.",Kamis,13:00-14:40,Ruang A101
+KI101,Kimia Fisika,"Dr. Tony Wibowo, M.Si.",Kamis,11:10-12:50,Ruang A101
+MD101,Pengantar Teknologi Informasi,"Dr. Andi Rahayu, M.T.",Kamis,13:00-14:40,Ruang A103
+MD101,Pengantar Teknologi Informasi,"Dr. Andi Rahayu, M.T.",Selasa,11:10-12:50,Ruang A101
+MD101,Pengantar Teknologi Informasi,"Dr. Andi Rahayu, M.T.",Selasa,07:30-09:10,Ruang A101
+MD101,Pengantar Teknologi Informasi,"Dr. Andi Rahayu, M.T.",Kamis,09:20-11:00,Ruang A102
+MA101,Pemodelan Matematika,"Dr. Tony Wibowo, M.Si.",Senin,13:00-14:40,Ruang A102
+MA101,Pemodelan Matematika,"Dr. Tony Wibowo, M.Si.",Jumat,13:00-14:40,Ruang A102
+MKU101,Penulisan Ilmiah,"Dr. Tony Wibowo, M.Si.",Jumat,09:20-11:00,Ruang A103
+MKU101,Penulisan Ilmiah,"Dr. Tony Wibowo, M.Si.",Senin,11:10-12:50,Ruang A102
+MKU101,Penulisan Ilmiah,"Dr. Tony Wibowo, M.Si.",Selasa,09:20-11:00,Ruang A103
+MKU101,Penulisan Ilmiah,"Dr. Tony Wibowo, M.Si.",Selasa,07:30-09:10,Ruang A103
+MKU101,Penulisan Ilmiah,"Dr. Tony Wibowo, M.Si.",Rabu,11:10-12:50,Ruang A103
+MKU102,Kuliah Kerja Nyata,"Dr. Lestari Hidayat, M.Si.",Kamis,13:00-14:40,Ruang A102
+MKU102,Kuliah Kerja Nyata,"Dr. Lestari Hidayat, M.Si.",Senin,11:10-12:50,Ruang A103
+MKU102,Kuliah Kerja Nyata,"Dr. Lestari Hidayat, M.Si.",Selasa,11:10-12:50,Ruang A102
+KI102,Kimia Lingkungan,"Putri Utami, M.Sc.",Kamis,09:20-11:00,Ruang A103
+KI102,Kimia Lingkungan,"Putri Utami, M.Sc.",Jumat,13:00-14:40,Ruang A103
+MA102,Kalkulus II,"Putri Utami, M.Sc.",Senin,11:10-12:50,Ruang A101
+MA102,Kalkulus II,"Putri Utami, M.Sc.",Kamis,11:10-12:50,Ruang A103
+MA102,Kalkulus II,"Putri Utami, M.Sc.",Rabu,13:00-14:40,Ruang A103
+MA102,Kalkulus II,"Putri Utami, M.Sc.",Kamis,07:30-09:10,Ruang A103
+IF101,Interaksi Manusia dan Komputer,"Dr. Andi Rahayu, M.T.",Senin,13:00-14:40,Ruang A103
+IF101,Interaksi Manusia dan Komputer,"Dr. Andi Rahayu, M.T.",Senin,09:20-11:00,Ruang A103
+IF101,Interaksi Manusia dan Komputer,"Dr. Andi Rahayu, M.T.",Rabu,11:10-12:50,Ruang A102
+IF101,Interaksi Manusia dan Komputer,"Dr. Andi Rahayu, M.T.",Kamis,11:10-12:50,Ruang A102
+IF101,Interaksi Manusia dan Komputer,"Dr. Andi Rahayu, M.T.",Rabu,07:30-09:10,Ruang A102
+KI103,Spektroskopi,"Putri Utami, M.Sc.",Rabu,11:10-12:50,Ruang A101
+KI103,Spektroskopi,"Putri Utami, M.Sc.",Senin,13:00-14:40,Ruang A101
+KI103,Spektroskopi,"Putri Utami, M.Sc.",Selasa,09:20-11:00,Ruang A102
+KI103,Spektroskopi,"Putri Utami, M.Sc.",Senin,09:20-11:00,Ruang A101
+MD102,Statistika Dasar,"Putri Utami, M.Sc.",Jumat,07:30-09:10,Ruang A101
+MD102,Statistika Dasar,"Putri Utami, M.Sc.",Jumat,09:20-11:00,Ruang A101
+MD102,Statistika Dasar,"Putri Utami, M.Sc.",Rabu,09:20-11:00,Ruang A102

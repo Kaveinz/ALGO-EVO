@@ -1,0 +1,82 @@
+course_id,course_name,day,day_name,period,time
+SI101,Analisis dan Perancangan Sistem,0,Senin,0,07:30-09:10
+SI101,Analisis dan Perancangan Sistem,0,Senin,3,13:00-14:40
+SI101,Analisis dan Perancangan Sistem,1,Selasa,0,07:30-09:10
+SI101,Analisis dan Perancangan Sistem,1,Selasa,3,13:00-14:40
+SI101,Analisis dan Perancangan Sistem,2,Rabu,0,07:30-09:10
+SI101,Analisis dan Perancangan Sistem,3,Kamis,0,07:30-09:10
+SI101,Analisis dan Perancangan Sistem,3,Kamis,1,09:20-11:00
+SI101,Analisis dan Perancangan Sistem,4,Jumat,1,09:20-11:00
+MKU101,Kewarganegaraan,0,Senin,2,11:10-12:50
+MKU101,Kewarganegaraan,0,Senin,3,13:00-14:40
+MKU101,Kewarganegaraan,1,Selasa,0,07:30-09:10
+MKU101,Kewarganegaraan,1,Selasa,3,13:00-14:40
+MKU101,Kewarganegaraan,2,Rabu,0,07:30-09:10
+MKU101,Kewarganegaraan,2,Rabu,3,13:00-14:40
+MKU101,Kewarganegaraan,3,Kamis,0,07:30-09:10
+MKU101,Kewarganegaraan,4,Jumat,2,11:10-12:50
+MKU101,Kewarganegaraan,4,Jumat,3,13:00-14:40
+MKU102,Etika Profesi,0,Senin,0,07:30-09:10
+MKU102,Etika Profesi,0,Senin,3,13:00-14:40
+MKU102,Etika Profesi,1,Selasa,2,11:10-12:50
+MKU102,Etika Profesi,1,Selasa,3,13:00-14:40
+MKU102,Etika Profesi,2,Rabu,0,07:30-09:10
+MKU102,Etika Profesi,2,Rabu,2,11:10-12:50
+MKU102,Etika Profesi,4,Jumat,2,11:10-12:50
+MKU102,Etika Profesi,4,Jumat,3,13:00-14:40
+MKU103,Metodologi Penelitian,0,Senin,0,07:30-09:10
+MKU103,Metodologi Penelitian,1,Selasa,1,09:20-11:00
+MKU103,Metodologi Penelitian,1,Selasa,2,11:10-12:50
+MKU103,Metodologi Penelitian,2,Rabu,1,09:20-11:00
+MKU103,Metodologi Penelitian,3,Kamis,1,09:20-11:00
+MKU103,Metodologi Penelitian,3,Kamis,2,11:10-12:50
+MKU103,Metodologi Penelitian,4,Jumat,3,13:00-14:40
+MA101,Teori Graf,0,Senin,0,07:30-09:10
+MA101,Teori Graf,1,Selasa,0,07:30-09:10
+MA101,Teori Graf,1,Selasa,1,09:20-11:00
+MA101,Teori Graf,1,Selasa,2,11:10-12:50
+MA101,Teori Graf,2,Rabu,0,07:30-09:10
+MA101,Teori Graf,3,Kamis,0,07:30-09:10
+MA101,Teori Graf,3,Kamis,2,11:10-12:50
+MA101,Teori Graf,4,Jumat,1,09:20-11:00
+MA101,Teori Graf,4,Jumat,3,13:00-14:40
+BI101,Biologi Sel,0,Senin,0,07:30-09:10
+BI101,Biologi Sel,0,Senin,1,09:20-11:00
+BI101,Biologi Sel,0,Senin,2,11:10-12:50
+BI101,Biologi Sel,1,Selasa,0,07:30-09:10
+BI101,Biologi Sel,2,Rabu,2,11:10-12:50
+BI101,Biologi Sel,2,Rabu,3,13:00-14:40
+BI101,Biologi Sel,3,Kamis,2,11:10-12:50
+BI101,Biologi Sel,3,Kamis,3,13:00-14:40
+SI102,Enterprise Resource Planning,0,Senin,1,09:20-11:00
+SI102,Enterprise Resource Planning,0,Senin,2,11:10-12:50
+SI102,Enterprise Resource Planning,0,Senin,3,13:00-14:40
+SI102,Enterprise Resource Planning,2,Rabu,2,11:10-12:50
+SI102,Enterprise Resource Planning,3,Kamis,3,13:00-14:40
+SI102,Enterprise Resource Planning,4,Jumat,0,07:30-09:10
+SI102,Enterprise Resource Planning,4,Jumat,2,11:10-12:50
+SI102,Enterprise Resource Planning,4,Jumat,3,13:00-14:40
+MKU104,Pendidikan Agama,0,Senin,1,09:20-11:00
+MKU104,Pendidikan Agama,0,Senin,3,13:00-14:40
+MKU104,Pendidikan Agama,1,Selasa,0,07:30-09:10
+MKU104,Pendidikan Agama,2,Rabu,1,09:20-11:00
+MKU104,Pendidikan Agama,2,Rabu,3,13:00-14:40
+MKU104,Pendidikan Agama,3,Kamis,1,09:20-11:00
+MKU104,Pendidikan Agama,3,Kamis,3,13:00-14:40
+MKU104,Pendidikan Agama,4,Jumat,0,07:30-09:10
+MKU104,Pendidikan Agama,4,Jumat,2,11:10-12:50
+MA102,Analisis Real,1,Selasa,3,13:00-14:40
+MA102,Analisis Real,2,Rabu,1,09:20-11:00
+MA102,Analisis Real,2,Rabu,3,13:00-14:40
+MA102,Analisis Real,3,Kamis,0,07:30-09:10
+MA102,Analisis Real,4,Jumat,0,07:30-09:10
+MA102,Analisis Real,4,Jumat,1,09:20-11:00
+MA102,Analisis Real,4,Jumat,3,13:00-14:40
+BI102,Ekologi,0,Senin,0,07:30-09:10
+BI102,Ekologi,1,Selasa,2,11:10-12:50
+BI102,Ekologi,3,Kamis,0,07:30-09:10
+BI102,Ekologi,3,Kamis,2,11:10-12:50
+BI102,Ekologi,4,Jumat,0,07:30-09:10
+BI102,Ekologi,4,Jumat,1,09:20-11:00
+BI102,Ekologi,4,Jumat,2,11:10-12:50
+BI102,Ekologi,4,Jumat,3,13:00-14:40

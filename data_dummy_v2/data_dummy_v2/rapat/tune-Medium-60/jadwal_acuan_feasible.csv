@@ -1,0 +1,61 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MD101,Ilmu Pengetahuan Alam Dasar,"Nina Handoko, Ph.D.",Selasa,13:00-14:40,Ruang A104
+MD101,Ilmu Pengetahuan Alam Dasar,"Nina Handoko, Ph.D.",Kamis,09:20-11:00,Ruang A101
+MD101,Ilmu Pengetahuan Alam Dasar,"Nina Handoko, Ph.D.",Selasa,09:20-11:00,Ruang A104
+MD101,Ilmu Pengetahuan Alam Dasar,"Nina Handoko, Ph.D.",Kamis,11:10-12:50,Ruang A103
+MD102,Statistika Dasar,"Prof. Dr. Budi Purnama, Ph.D.",Senin,14:50-16:30,Ruang A103
+MD102,Statistika Dasar,"Prof. Dr. Budi Purnama, Ph.D.",Kamis,07:30-09:10,Ruang A101
+MD103,Logika dan Himpunan,"Prof. Dr. Budi Purnama, Ph.D.",Senin,13:00-14:40,Ruang A103
+MD103,Logika dan Himpunan,"Prof. Dr. Budi Purnama, Ph.D.",Kamis,11:10-12:50,Ruang A101
+MD104,Bahasa Inggris,"Dr. Maya Rahayu, M.Sc.",Jumat,09:20-11:00,Ruang A103
+MD104,Bahasa Inggris,"Dr. Maya Rahayu, M.Sc.",Rabu,14:50-16:30,Ruang A104
+MD104,Bahasa Inggris,"Dr. Maya Rahayu, M.Sc.",Selasa,13:00-14:40,Ruang A102
+MA101,Matematika Diskrit,"Dr. Eko Saputra, M.Si.",Selasa,09:20-11:00,Ruang A101
+MA101,Matematika Diskrit,"Dr. Eko Saputra, M.Si.",Kamis,09:20-11:00,Ruang A104
+SI101,Sistem Informasi Manajemen,"Prof. Dr. Budi Purnama, Ph.D.",Selasa,14:50-16:30,Ruang A103
+SI101,Sistem Informasi Manajemen,"Prof. Dr. Budi Purnama, Ph.D.",Rabu,14:50-16:30,Ruang A102
+FI101,Elektromagnetika,"Nina Handoko, Ph.D.",Selasa,07:30-09:10,Ruang A101
+FI101,Elektromagnetika,"Nina Handoko, Ph.D.",Selasa,14:50-16:30,Ruang A104
+FI101,Elektromagnetika,"Nina Handoko, Ph.D.",Jumat,09:20-11:00,Ruang A104
+ST101,Deret Waktu,"Prof. Dr. Budi Purnama, Ph.D.",Senin,07:30-09:10,Ruang A101
+ST101,Deret Waktu,"Prof. Dr. Budi Purnama, Ph.D.",Rabu,11:10-12:50,Ruang A101
+ST101,Deret Waktu,"Prof. Dr. Budi Purnama, Ph.D.",Senin,09:20-11:00,Ruang A103
+MD105,Kimia Dasar,"Dr. Eko Saputra, M.Si.",Kamis,13:00-14:40,Ruang A102
+MD105,Kimia Dasar,"Dr. Eko Saputra, M.Si.",Rabu,07:30-09:10,Ruang A102
+MD105,Kimia Dasar,"Dr. Eko Saputra, M.Si.",Rabu,13:00-14:40,Ruang A102
+MD106,Biologi Dasar,"Prof. Dr. Budi Purnama, Ph.D.",Kamis,09:20-11:00,Ruang A103
+MD106,Biologi Dasar,"Prof. Dr. Budi Purnama, Ph.D.",Jumat,11:10-12:50,Ruang A101
+MD106,Biologi Dasar,"Prof. Dr. Budi Purnama, Ph.D.",Selasa,09:20-11:00,Ruang A103
+MD106,Biologi Dasar,"Prof. Dr. Budi Purnama, Ph.D.",Selasa,07:30-09:10,Ruang A104
+MA102,Pemodelan Matematika,"Dr. Eko Saputra, M.Si.",Senin,11:10-12:50,Ruang A101
+MA102,Pemodelan Matematika,"Dr. Eko Saputra, M.Si.",Rabu,09:20-11:00,Ruang A104
+MA102,Pemodelan Matematika,"Dr. Eko Saputra, M.Si.",Senin,13:00-14:40,Ruang A102
+MA102,Pemodelan Matematika,"Dr. Eko Saputra, M.Si.",Kamis,07:30-09:10,Ruang A104
+SI102,Tata Kelola TI,"Dr. Maya Rahayu, M.Sc.",Kamis,07:30-09:10,Ruang A102
+SI102,Tata Kelola TI,"Dr. Maya Rahayu, M.Sc.",Senin,09:20-11:00,Ruang A102
+SI103,Visualisasi Data,"Dr. Maya Rahayu, M.Sc.",Senin,07:30-09:10,Ruang A103
+SI103,Visualisasi Data,"Dr. Maya Rahayu, M.Sc.",Senin,11:10-12:50,Ruang A104
+MA103,Riset Operasi,"Dr. Eko Saputra, M.Si.",Senin,09:20-11:00,Ruang A104
+MA103,Riset Operasi,"Dr. Eko Saputra, M.Si.",Rabu,14:50-16:30,Ruang A101
+MA103,Riset Operasi,"Dr. Eko Saputra, M.Si.",Selasa,13:00-14:40,Ruang A101
+FI102,Fisika Komputasi,"Bambang Maharani, M.Si.",Rabu,13:00-14:40,Ruang A104
+FI102,Fisika Komputasi,"Bambang Maharani, M.Si.",Kamis,13:00-14:40,Ruang A103
+FI102,Fisika Komputasi,"Bambang Maharani, M.Si.",Senin,07:30-09:10,Ruang A102
+FI103,Termodinamika,"Nina Handoko, Ph.D.",Rabu,14:50-16:30,Ruang A103
+FI103,Termodinamika,"Nina Handoko, Ph.D.",Rabu,11:10-12:50,Ruang A103
+FI103,Termodinamika,"Nina Handoko, Ph.D.",Senin,14:50-16:30,Ruang A104
+MA104,Metode Numerik,"Dr. Maya Rahayu, M.Sc.",Selasa,14:50-16:30,Ruang A102
+MA104,Metode Numerik,"Dr. Maya Rahayu, M.Sc.",Jumat,14:50-16:30,Ruang A101
+MA104,Metode Numerik,"Dr. Maya Rahayu, M.Sc.",Rabu,13:00-14:40,Ruang A103
+MA104,Metode Numerik,"Dr. Maya Rahayu, M.Sc.",Kamis,14:50-16:30,Ruang A102
+MA104,Metode Numerik,"Dr. Maya Rahayu, M.Sc.",Jumat,11:10-12:50,Ruang A102
+MA104,Metode Numerik,"Dr. Maya Rahayu, M.Sc.",Kamis,11:10-12:50,Ruang A104
+KI101,Elektrokimia,"Nina Handoko, Ph.D.",Rabu,09:20-11:00,Ruang A103
+KI101,Elektrokimia,"Nina Handoko, Ph.D.",Senin,07:30-09:10,Ruang A104
+KI101,Elektrokimia,"Nina Handoko, Ph.D.",Rabu,13:00-14:40,Ruang A101
+MD107,Matematika Dasar,"Prof. Dr. Budi Purnama, Ph.D.",Jumat,07:30-09:10,Ruang A101
+MD107,Matematika Dasar,"Prof. Dr. Budi Purnama, Ph.D.",Rabu,07:30-09:10,Ruang A103
+MD107,Matematika Dasar,"Prof. Dr. Budi Purnama, Ph.D.",Selasa,11:10-12:50,Ruang A102
+FI104,Fisika Modern,"Nina Handoko, Ph.D.",Jumat,13:00-14:40,Ruang A101
+FI104,Fisika Modern,"Nina Handoko, Ph.D.",Jumat,07:30-09:10,Ruang A103
+FI104,Fisika Modern,"Nina Handoko, Ph.D.",Kamis,07:30-09:10,Ruang A103

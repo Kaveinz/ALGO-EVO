@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+KI101,Kimia Fisika,Kimia,D003,"Dr. Tony Wibowo, M.Si.",4,48,2
+MD101,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D002,"Dr. Andi Rahayu, M.T.",4,29,4
+MA101,Pemodelan Matematika,Matematika,D003,"Dr. Tony Wibowo, M.Si.",2,32,1
+MKU101,Penulisan Ilmiah,Mata Kuliah Umum,D003,"Dr. Tony Wibowo, M.Si.",5,41,5
+MKU102,Kuliah Kerja Nyata,Mata Kuliah Umum,D004,"Dr. Lestari Hidayat, M.Si.",3,42,2
+KI102,Kimia Lingkungan,Kimia,D001,"Putri Utami, M.Sc.",2,34,1
+MA102,Kalkulus II,Matematika,D001,"Putri Utami, M.Sc.",4,23,2
+IF101,Interaksi Manusia dan Komputer,Teknik Informatika,D002,"Dr. Andi Rahayu, M.T.",5,50,3
+KI103,Spektroskopi,Kimia,D001,"Putri Utami, M.Sc.",4,38,4
+MD102,Statistika Dasar,Mata Kuliah Dasar,D001,"Putri Utami, M.Sc.",3,59,3

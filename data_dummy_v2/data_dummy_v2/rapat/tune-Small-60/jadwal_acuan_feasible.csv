@@ -1,0 +1,37 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+ST101,Statistika Matematika,"Rina Permata, Ph.D.",Selasa,11:10-12:50,Ruang A101
+ST101,Statistika Matematika,"Rina Permata, Ph.D.",Kamis,09:20-11:00,Ruang A102
+ST101,Statistika Matematika,"Rina Permata, Ph.D.",Selasa,09:20-11:00,Ruang A103
+ST101,Statistika Matematika,"Rina Permata, Ph.D.",Rabu,09:20-11:00,Ruang A102
+SI101,Pemodelan Proses Bisnis,"Dr. Nina Setiawan, Ph.D.",Jumat,09:20-11:00,Ruang A103
+SI101,Pemodelan Proses Bisnis,"Dr. Nina Setiawan, Ph.D.",Kamis,07:30-09:10,Ruang A103
+SI101,Pemodelan Proses Bisnis,"Dr. Nina Setiawan, Ph.D.",Senin,07:30-09:10,Ruang A102
+MD101,Ilmu Pengetahuan Alam Dasar,"Dr. Dewi Utami, Ph.D.",Selasa,11:10-12:50,Ruang A103
+MD101,Ilmu Pengetahuan Alam Dasar,"Dr. Dewi Utami, Ph.D.",Senin,11:10-12:50,Ruang A103
+MD101,Ilmu Pengetahuan Alam Dasar,"Dr. Dewi Utami, Ph.D.",Jumat,11:10-12:50,Ruang A103
+ST102,Analisis Multivariat,"Dr. Nina Setiawan, Ph.D.",Senin,09:20-11:00,Ruang A101
+ST102,Analisis Multivariat,"Dr. Nina Setiawan, Ph.D.",Selasa,13:00-14:40,Ruang A103
+ST102,Analisis Multivariat,"Dr. Nina Setiawan, Ph.D.",Jumat,07:30-09:10,Ruang A101
+ST102,Analisis Multivariat,"Dr. Nina Setiawan, Ph.D.",Rabu,07:30-09:10,Ruang A103
+ST102,Analisis Multivariat,"Dr. Nina Setiawan, Ph.D.",Rabu,11:10-12:50,Ruang A102
+ST103,Deret Waktu,"Rina Permata, Ph.D.",Senin,07:30-09:10,Ruang A101
+ST103,Deret Waktu,"Rina Permata, Ph.D.",Selasa,07:30-09:10,Ruang A102
+ST103,Deret Waktu,"Rina Permata, Ph.D.",Kamis,11:10-12:50,Ruang A102
+ST104,Data Science,"Rina Permata, Ph.D.",Jumat,11:10-12:50,Ruang A101
+ST104,Data Science,"Rina Permata, Ph.D.",Kamis,07:30-09:10,Ruang A101
+ST104,Data Science,"Rina Permata, Ph.D.",Jumat,13:00-14:40,Ruang A102
+BI101,Biokimia,"Dr. Dewi Utami, Ph.D.",Kamis,13:00-14:40,Ruang A102
+BI101,Biokimia,"Dr. Dewi Utami, Ph.D.",Rabu,11:10-12:50,Ruang A101
+BI101,Biokimia,"Dr. Dewi Utami, Ph.D.",Senin,13:00-14:40,Ruang A101
+BI101,Biokimia,"Dr. Dewi Utami, Ph.D.",Jumat,09:20-11:00,Ruang A102
+SI102,E-Commerce,"Rina Permata, Ph.D.",Kamis,13:00-14:40,Ruang A101
+SI102,E-Commerce,"Rina Permata, Ph.D.",Rabu,13:00-14:40,Ruang A103
+SI102,E-Commerce,"Rina Permata, Ph.D.",Jumat,07:30-09:10,Ruang A102
+SI102,E-Commerce,"Rina Permata, Ph.D.",Rabu,07:30-09:10,Ruang A102
+BI102,Fisiologi Tumbuhan,"Dr. Dewi Utami, Ph.D.",Selasa,13:00-14:40,Ruang A101
+BI102,Fisiologi Tumbuhan,"Dr. Dewi Utami, Ph.D.",Kamis,09:20-11:00,Ruang A103
+BI102,Fisiologi Tumbuhan,"Dr. Dewi Utami, Ph.D.",Jumat,07:30-09:10,Ruang A103
+MD102,Pengantar Teknologi Informasi,"Dr. Dewi Utami, Ph.D.",Kamis,11:10-12:50,Ruang A101
+MD102,Pengantar Teknologi Informasi,"Dr. Dewi Utami, Ph.D.",Selasa,09:20-11:00,Ruang A101
+MD102,Pengantar Teknologi Informasi,"Dr. Dewi Utami, Ph.D.",Senin,09:20-11:00,Ruang A102
+MD102,Pengantar Teknologi Informasi,"Dr. Dewi Utami, Ph.D.",Jumat,13:00-14:40,Ruang A101

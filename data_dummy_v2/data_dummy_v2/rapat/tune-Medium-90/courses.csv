@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Statistika Dasar,Mata Kuliah Dasar,D006,"Yusuf Lestari, Ph.D.",2,46,2
+FI101,Termodinamika,Fisika,D001,"Dr. Ayu Ramadhan, M.Sc.",5,58,4
+ST101,Statistika Matematika,Statistika,D003,"Hadi Utami, M.T.",3,40,2
+MD102,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D003,"Hadi Utami, M.T.",4,59,4
+BI101,Fisiologi Tumbuhan,Biologi,D004,"Prof. Dr. Dimas Saputra, M.P.",5,18,3
+BI102,Zoologi,Biologi,D004,"Prof. Dr. Dimas Saputra, M.P.",7,34,4
+MKU101,Pendidikan Agama,Mata Kuliah Umum,D005,"Tony Handoko, Ph.D.",7,17,4
+FI102,Optika,Fisika,D001,"Dr. Ayu Ramadhan, M.Sc.",7,23,4
+IF101,Struktur Data,Teknik Informatika,D003,"Hadi Utami, M.T.",6,58,4
+ST102,Statistika Bayesian,Statistika,D003,"Hadi Utami, M.T.",2,56,1
+ST103,Rancangan Percobaan,Statistika,D005,"Tony Handoko, Ph.D.",4,27,3
+IF102,Pengantar Data Science,Teknik Informatika,D003,"Hadi Utami, M.T.",2,47,1
+MKU102,Bahasa Indonesia,Mata Kuliah Umum,D002,"Dr. Eko Santoso, M.M.",5,20,4
+FI103,Fisika Inti,Fisika,D001,"Dr. Ayu Ramadhan, M.Sc.",3,41,3
+SI101,Sistem Informasi Manajemen,Sistem Informasi,D002,"Dr. Eko Santoso, M.M.",6,38,3
+MKU103,Kuliah Kerja Nyata,Mata Kuliah Umum,D007,"Dewi Rahayu, Ph.D.",5,42,4
+IF103,Kecerdasan Buatan,Teknik Informatika,D006,"Yusuf Lestari, Ph.D.",3,37,1
+ST104,Metode Survei,Statistika,D005,"Tony Handoko, Ph.D.",3,44,3
+SI102,Pemodelan Proses Bisnis,Sistem Informasi,D007,"Dewi Rahayu, Ph.D.",5,39,2
+MKU104,Kewarganegaraan,Mata Kuliah Umum,D006,"Yusuf Lestari, Ph.D.",6,30,4

@@ -1,0 +1,113 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MD101,Bahasa Inggris,"Dr. Citra Permata, M.Si.",Jumat,16:40-18:20,Ruang B101
+MD101,Bahasa Inggris,"Dr. Citra Permata, M.Si.",Jumat,07:30-09:10,Ruang A104
+SI101,Enterprise Resource Planning,"Dr. Budi Setiawan, M.Sc.",Senin,14:50-16:30,Ruang B101
+SI101,Enterprise Resource Planning,"Dr. Budi Setiawan, M.Sc.",Kamis,07:30-09:10,Ruang A103
+SI101,Enterprise Resource Planning,"Dr. Budi Setiawan, M.Sc.",Rabu,16:40-18:20,Ruang B101
+SI101,Enterprise Resource Planning,"Dr. Budi Setiawan, M.Sc.",Jumat,07:30-09:10,Ruang B101
+KI101,Kimia Polimer,"Dr. Dewi Hidayat, M.Sc.",Jumat,11:10-12:50,Ruang A103
+KI101,Kimia Polimer,"Dr. Dewi Hidayat, M.Sc.",Selasa,13:00-14:40,Ruang A101
+KI101,Kimia Polimer,"Dr. Dewi Hidayat, M.Sc.",Selasa,09:20-11:00,Ruang A101
+KI101,Kimia Polimer,"Dr. Dewi Hidayat, M.Sc.",Senin,07:30-09:10,Ruang A102
+KI101,Kimia Polimer,"Dr. Dewi Hidayat, M.Sc.",Rabu,14:50-16:30,Ruang A103
+BI101,Botani,"Rina Maharani, Ph.D.",Selasa,16:40-18:20,Ruang A101
+BI101,Botani,"Rina Maharani, Ph.D.",Senin,11:10-12:50,Ruang A101
+BI101,Botani,"Rina Maharani, Ph.D.",Senin,13:00-14:40,Ruang A104
+BI101,Botani,"Rina Maharani, Ph.D.",Kamis,13:00-14:40,Ruang A104
+BI101,Botani,"Rina Maharani, Ph.D.",Selasa,09:20-11:00,Ruang A104
+BI101,Botani,"Rina Maharani, Ph.D.",Selasa,11:10-12:50,Ruang A102
+IF101,Pengolahan Citra Digital,"Dr. Lestari Permata, M.T.",Selasa,13:00-14:40,Ruang A104
+IF101,Pengolahan Citra Digital,"Dr. Lestari Permata, M.T.",Selasa,14:50-16:30,Ruang B101
+IF101,Pengolahan Citra Digital,"Dr. Lestari Permata, M.T.",Senin,16:40-18:20,Ruang A104
+IF101,Pengolahan Citra Digital,"Dr. Lestari Permata, M.T.",Rabu,16:40-18:20,Ruang A103
+IF101,Pengolahan Citra Digital,"Dr. Lestari Permata, M.T.",Rabu,11:10-12:50,Ruang A104
+MD102,Matematika Dasar,"Rina Maharani, Ph.D.",Jumat,13:00-14:40,Ruang A101
+MD102,Matematika Dasar,"Rina Maharani, Ph.D.",Rabu,14:50-16:30,Ruang A101
+FI101,Fisika Inti,"Dr. Fitri Ramadhan, M.Sc.",Jumat,11:10-12:50,Ruang A101
+FI101,Fisika Inti,"Dr. Fitri Ramadhan, M.Sc.",Kamis,16:40-18:20,Ruang A103
+FI101,Fisika Inti,"Dr. Fitri Ramadhan, M.Sc.",Jumat,13:00-14:40,Ruang A104
+IF102,Machine Learning,"Dr. Lestari Permata, M.T.",Kamis,09:20-11:00,Ruang A102
+IF102,Machine Learning,"Dr. Lestari Permata, M.T.",Selasa,11:10-12:50,Ruang A101
+IF102,Machine Learning,"Dr. Lestari Permata, M.T.",Rabu,07:30-09:10,Ruang A102
+IF102,Machine Learning,"Dr. Lestari Permata, M.T.",Jumat,11:10-12:50,Ruang B101
+IF102,Machine Learning,"Dr. Lestari Permata, M.T.",Senin,11:10-12:50,Ruang A103
+ST101,Analisis Multivariat,"Prof. Dr. Budi Kurniawan, Ph.D.",Selasa,14:50-16:30,Ruang A103
+ST101,Analisis Multivariat,"Prof. Dr. Budi Kurniawan, Ph.D.",Senin,16:40-18:20,Ruang B101
+ST101,Analisis Multivariat,"Prof. Dr. Budi Kurniawan, Ph.D.",Senin,11:10-12:50,Ruang B101
+ST101,Analisis Multivariat,"Prof. Dr. Budi Kurniawan, Ph.D.",Senin,09:20-11:00,Ruang A101
+ST101,Analisis Multivariat,"Prof. Dr. Budi Kurniawan, Ph.D.",Rabu,14:50-16:30,Ruang A102
+ST101,Analisis Multivariat,"Prof. Dr. Budi Kurniawan, Ph.D.",Kamis,13:00-14:40,Ruang A101
+ST101,Analisis Multivariat,"Prof. Dr. Budi Kurniawan, Ph.D.",Rabu,16:40-18:20,Ruang A101
+MD103,Statistika Dasar,"Rina Maharani, Ph.D.",Jumat,14:50-16:30,Ruang A102
+MD103,Statistika Dasar,"Rina Maharani, Ph.D.",Kamis,07:30-09:10,Ruang A102
+MA101,Optimisasi,"Dr. Citra Permata, M.Si.",Selasa,13:00-14:40,Ruang B101
+MA101,Optimisasi,"Dr. Citra Permata, M.Si.",Rabu,16:40-18:20,Ruang A104
+MA101,Optimisasi,"Dr. Citra Permata, M.Si.",Rabu,07:30-09:10,Ruang B101
+MA101,Optimisasi,"Dr. Citra Permata, M.Si.",Selasa,16:40-18:20,Ruang A104
+MA101,Optimisasi,"Dr. Citra Permata, M.Si.",Senin,07:30-09:10,Ruang A103
+SI102,Tata Kelola TI,"Andi Utami, Ph.D.",Rabu,13:00-14:40,Ruang B101
+SI102,Tata Kelola TI,"Andi Utami, Ph.D.",Jumat,16:40-18:20,Ruang A104
+SI102,Tata Kelola TI,"Andi Utami, Ph.D.",Selasa,09:20-11:00,Ruang B101
+SI102,Tata Kelola TI,"Andi Utami, Ph.D.",Senin,13:00-14:40,Ruang B101
+FI102,Fisika Komputasi,"Dr. Fitri Ramadhan, M.Sc.",Jumat,09:20-11:00,Ruang A103
+FI102,Fisika Komputasi,"Dr. Fitri Ramadhan, M.Sc.",Selasa,07:30-09:10,Ruang A101
+FI102,Fisika Komputasi,"Dr. Fitri Ramadhan, M.Sc.",Selasa,16:40-18:20,Ruang A102
+FI102,Fisika Komputasi,"Dr. Fitri Ramadhan, M.Sc.",Kamis,09:20-11:00,Ruang B101
+BI102,Biologi Molekuler,"Rina Maharani, Ph.D.",Kamis,16:40-18:20,Ruang B101
+BI102,Biologi Molekuler,"Rina Maharani, Ph.D.",Rabu,11:10-12:50,Ruang B101
+BI102,Biologi Molekuler,"Rina Maharani, Ph.D.",Senin,16:40-18:20,Ruang A103
+ST102,Deret Waktu,"Prof. Dr. Budi Kurniawan, Ph.D.",Kamis,09:20-11:00,Ruang A104
+ST102,Deret Waktu,"Prof. Dr. Budi Kurniawan, Ph.D.",Jumat,11:10-12:50,Ruang A104
+ST102,Deret Waktu,"Prof. Dr. Budi Kurniawan, Ph.D.",Selasa,16:40-18:20,Ruang B101
+ST102,Deret Waktu,"Prof. Dr. Budi Kurniawan, Ph.D.",Jumat,16:40-18:20,Ruang A103
+BI103,Biologi Sel,"Rina Maharani, Ph.D.",Senin,14:50-16:30,Ruang A103
+BI103,Biologi Sel,"Rina Maharani, Ph.D.",Jumat,11:10-12:50,Ruang A102
+BI103,Biologi Sel,"Rina Maharani, Ph.D.",Rabu,09:20-11:00,Ruang B101
+KI102,Kimia Material,"Dr. Fitri Ramadhan, M.Sc.",Rabu,07:30-09:10,Ruang A103
+KI102,Kimia Material,"Dr. Fitri Ramadhan, M.Sc.",Selasa,14:50-16:30,Ruang A102
+KI102,Kimia Material,"Dr. Fitri Ramadhan, M.Sc.",Jumat,16:40-18:20,Ruang A101
+KI102,Kimia Material,"Dr. Fitri Ramadhan, M.Sc.",Senin,14:50-16:30,Ruang A104
+FI103,Fisika Kuantum,"Sri Purnama, M.Si.",Senin,13:00-14:40,Ruang A102
+FI103,Fisika Kuantum,"Sri Purnama, M.Si.",Senin,07:30-09:10,Ruang A101
+FI103,Fisika Kuantum,"Sri Purnama, M.Si.",Selasa,11:10-12:50,Ruang A104
+FI103,Fisika Kuantum,"Sri Purnama, M.Si.",Selasa,14:50-16:30,Ruang A101
+MD104,Fisika Dasar,"Sri Purnama, M.Si.",Jumat,13:00-14:40,Ruang A103
+MD104,Fisika Dasar,"Sri Purnama, M.Si.",Rabu,09:20-11:00,Ruang A102
+MD104,Fisika Dasar,"Sri Purnama, M.Si.",Kamis,13:00-14:40,Ruang B101
+MD105,Ilmu Pengetahuan Alam Dasar,"Sri Purnama, M.Si.",Kamis,16:40-18:20,Ruang A104
+MD105,Ilmu Pengetahuan Alam Dasar,"Sri Purnama, M.Si.",Jumat,14:50-16:30,Ruang B101
+SI103,Pemodelan Proses Bisnis,"Andi Utami, Ph.D.",Kamis,11:10-12:50,Ruang A102
+SI103,Pemodelan Proses Bisnis,"Andi Utami, Ph.D.",Senin,16:40-18:20,Ruang A102
+SI103,Pemodelan Proses Bisnis,"Andi Utami, Ph.D.",Senin,07:30-09:10,Ruang B101
+SI104,Manajemen Proyek TI,"Dr. Budi Setiawan, M.Sc.",Kamis,09:20-11:00,Ruang A101
+SI104,Manajemen Proyek TI,"Dr. Budi Setiawan, M.Sc.",Kamis,16:40-18:20,Ruang A101
+SI104,Manajemen Proyek TI,"Dr. Budi Setiawan, M.Sc.",Selasa,07:30-09:10,Ruang A104
+MKU101,Kuliah Kerja Nyata,"Sri Purnama, M.Si.",Kamis,11:10-12:50,Ruang A104
+MKU101,Kuliah Kerja Nyata,"Sri Purnama, M.Si.",Rabu,07:30-09:10,Ruang A104
+MKU101,Kuliah Kerja Nyata,"Sri Purnama, M.Si.",Selasa,09:20-11:00,Ruang A102
+MKU101,Kuliah Kerja Nyata,"Sri Purnama, M.Si.",Kamis,09:20-11:00,Ruang A103
+MKU101,Kuliah Kerja Nyata,"Sri Purnama, M.Si.",Senin,14:50-16:30,Ruang A101
+MKU101,Kuliah Kerja Nyata,"Sri Purnama, M.Si.",Rabu,11:10-12:50,Ruang A101
+ST103,Komputasi Statistik,"Prof. Dr. Budi Kurniawan, Ph.D.",Rabu,09:20-11:00,Ruang A104
+ST103,Komputasi Statistik,"Prof. Dr. Budi Kurniawan, Ph.D.",Selasa,13:00-14:40,Ruang A102
+ST103,Komputasi Statistik,"Prof. Dr. Budi Kurniawan, Ph.D.",Selasa,07:30-09:10,Ruang A103
+MA102,Kalkulus II,"Dr. Budi Setiawan, M.Sc.",Selasa,09:20-11:00,Ruang A103
+MA102,Kalkulus II,"Dr. Budi Setiawan, M.Sc.",Kamis,11:10-12:50,Ruang A103
+MA102,Kalkulus II,"Dr. Budi Setiawan, M.Sc.",Senin,16:40-18:20,Ruang A101
+MA102,Kalkulus II,"Dr. Budi Setiawan, M.Sc.",Kamis,14:50-16:30,Ruang A101
+MA102,Kalkulus II,"Dr. Budi Setiawan, M.Sc.",Rabu,14:50-16:30,Ruang B101
+MA102,Kalkulus II,"Dr. Budi Setiawan, M.Sc.",Rabu,09:20-11:00,Ruang A101
+MD106,Biologi Dasar,"Sri Purnama, M.Si.",Jumat,07:30-09:10,Ruang A101
+MD106,Biologi Dasar,"Sri Purnama, M.Si.",Jumat,09:20-11:00,Ruang A101
+MD106,Biologi Dasar,"Sri Purnama, M.Si.",Selasa,07:30-09:10,Ruang B101
+MD106,Biologi Dasar,"Sri Purnama, M.Si.",Rabu,13:00-14:40,Ruang A103
+MD107,Pengantar Teknologi Informasi,"Dr. Lestari Permata, M.T.",Senin,09:20-11:00,Ruang A103
+MD107,Pengantar Teknologi Informasi,"Dr. Lestari Permata, M.T.",Rabu,13:00-14:40,Ruang A101
+FI104,Elektromagnetika,"Dr. Fitri Ramadhan, M.Sc.",Rabu,14:50-16:30,Ruang A104
+FI104,Elektromagnetika,"Dr. Fitri Ramadhan, M.Sc.",Rabu,13:00-14:40,Ruang A104
+FI104,Elektromagnetika,"Dr. Fitri Ramadhan, M.Sc.",Jumat,14:50-16:30,Ruang A103
+MD108,Logika dan Himpunan,"Prof. Dr. Budi Kurniawan, Ph.D.",Senin,07:30-09:10,Ruang A104
+MD108,Logika dan Himpunan,"Prof. Dr. Budi Kurniawan, Ph.D.",Kamis,11:10-12:50,Ruang A101
+FI105,Termodinamika,"Dr. Fitri Ramadhan, M.Sc.",Selasa,13:00-14:40,Ruang A103
+FI105,Termodinamika,"Dr. Fitri Ramadhan, M.Sc.",Kamis,13:00-14:40,Ruang A102
+FI105,Termodinamika,"Dr. Fitri Ramadhan, M.Sc.",Jumat,07:30-09:10,Ruang A102

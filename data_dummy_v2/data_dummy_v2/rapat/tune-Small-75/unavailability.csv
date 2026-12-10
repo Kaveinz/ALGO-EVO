@@ -1,0 +1,87 @@
+course_id,course_name,day,day_name,period,time
+MA101,Analisis Real,0,Senin,0,07:30-09:10
+MA101,Analisis Real,1,Selasa,1,09:20-11:00
+MA101,Analisis Real,1,Selasa,2,11:10-12:50
+MA101,Analisis Real,2,Rabu,1,09:20-11:00
+MA101,Analisis Real,2,Rabu,2,11:10-12:50
+MA101,Analisis Real,3,Kamis,0,07:30-09:10
+MA101,Analisis Real,3,Kamis,1,09:20-11:00
+MA101,Analisis Real,3,Kamis,2,11:10-12:50
+MA101,Analisis Real,4,Jumat,2,11:10-12:50
+FI101,Fisika Komputasi,0,Senin,1,09:20-11:00
+FI101,Fisika Komputasi,1,Selasa,2,11:10-12:50
+FI101,Fisika Komputasi,2,Rabu,0,07:30-09:10
+FI101,Fisika Komputasi,2,Rabu,3,13:00-14:40
+FI101,Fisika Komputasi,3,Kamis,1,09:20-11:00
+FI101,Fisika Komputasi,3,Kamis,3,13:00-14:40
+FI101,Fisika Komputasi,4,Jumat,0,07:30-09:10
+FI101,Fisika Komputasi,4,Jumat,1,09:20-11:00
+MD101,Biologi Dasar,0,Senin,0,07:30-09:10
+MD101,Biologi Dasar,0,Senin,1,09:20-11:00
+MD101,Biologi Dasar,0,Senin,3,13:00-14:40
+MD101,Biologi Dasar,1,Selasa,3,13:00-14:40
+MD101,Biologi Dasar,2,Rabu,0,07:30-09:10
+MD101,Biologi Dasar,2,Rabu,2,11:10-12:50
+MD101,Biologi Dasar,2,Rabu,3,13:00-14:40
+MD101,Biologi Dasar,3,Kamis,3,13:00-14:40
+MKU101,Metodologi Penelitian,0,Senin,0,07:30-09:10
+MKU101,Metodologi Penelitian,0,Senin,2,11:10-12:50
+MKU101,Metodologi Penelitian,0,Senin,3,13:00-14:40
+MKU101,Metodologi Penelitian,1,Selasa,3,13:00-14:40
+MKU101,Metodologi Penelitian,2,Rabu,0,07:30-09:10
+MKU101,Metodologi Penelitian,3,Kamis,0,07:30-09:10
+MKU101,Metodologi Penelitian,4,Jumat,0,07:30-09:10
+MKU101,Metodologi Penelitian,4,Jumat,1,09:20-11:00
+MKU101,Metodologi Penelitian,4,Jumat,2,11:10-12:50
+ST101,Rancangan Percobaan,0,Senin,0,07:30-09:10
+ST101,Rancangan Percobaan,0,Senin,1,09:20-11:00
+ST101,Rancangan Percobaan,1,Selasa,3,13:00-14:40
+ST101,Rancangan Percobaan,2,Rabu,0,07:30-09:10
+ST101,Rancangan Percobaan,2,Rabu,2,11:10-12:50
+ST101,Rancangan Percobaan,3,Kamis,1,09:20-11:00
+ST101,Rancangan Percobaan,3,Kamis,2,11:10-12:50
+ST101,Rancangan Percobaan,4,Jumat,2,11:10-12:50
+ST101,Rancangan Percobaan,4,Jumat,3,13:00-14:40
+FI102,Elektromagnetika,0,Senin,2,11:10-12:50
+FI102,Elektromagnetika,0,Senin,3,13:00-14:40
+FI102,Elektromagnetika,2,Rabu,0,07:30-09:10
+FI102,Elektromagnetika,2,Rabu,2,11:10-12:50
+FI102,Elektromagnetika,2,Rabu,3,13:00-14:40
+FI102,Elektromagnetika,3,Kamis,1,09:20-11:00
+FI102,Elektromagnetika,3,Kamis,2,11:10-12:50
+FI102,Elektromagnetika,4,Jumat,3,13:00-14:40
+ST102,Analisis Regresi,0,Senin,1,09:20-11:00
+ST102,Analisis Regresi,0,Senin,2,11:10-12:50
+ST102,Analisis Regresi,1,Selasa,2,11:10-12:50
+ST102,Analisis Regresi,1,Selasa,3,13:00-14:40
+ST102,Analisis Regresi,3,Kamis,3,13:00-14:40
+ST102,Analisis Regresi,4,Jumat,0,07:30-09:10
+ST102,Analisis Regresi,4,Jumat,1,09:20-11:00
+ST102,Analisis Regresi,4,Jumat,2,11:10-12:50
+ST102,Analisis Regresi,4,Jumat,3,13:00-14:40
+MA102,Teori Graf,0,Senin,2,11:10-12:50
+MA102,Teori Graf,0,Senin,3,13:00-14:40
+MA102,Teori Graf,1,Selasa,3,13:00-14:40
+MA102,Teori Graf,2,Rabu,1,09:20-11:00
+MA102,Teori Graf,2,Rabu,2,11:10-12:50
+MA102,Teori Graf,3,Kamis,1,09:20-11:00
+MA102,Teori Graf,3,Kamis,2,11:10-12:50
+MA102,Teori Graf,4,Jumat,1,09:20-11:00
+MA102,Teori Graf,4,Jumat,3,13:00-14:40
+MKU102,Kewarganegaraan,0,Senin,0,07:30-09:10
+MKU102,Kewarganegaraan,1,Selasa,2,11:10-12:50
+MKU102,Kewarganegaraan,2,Rabu,1,09:20-11:00
+MKU102,Kewarganegaraan,2,Rabu,3,13:00-14:40
+MKU102,Kewarganegaraan,3,Kamis,0,07:30-09:10
+MKU102,Kewarganegaraan,3,Kamis,2,11:10-12:50
+MKU102,Kewarganegaraan,4,Jumat,2,11:10-12:50
+MKU102,Kewarganegaraan,4,Jumat,3,13:00-14:40
+FI103,Gelombang,0,Senin,3,13:00-14:40
+FI103,Gelombang,1,Selasa,1,09:20-11:00
+FI103,Gelombang,1,Selasa,3,13:00-14:40
+FI103,Gelombang,2,Rabu,1,09:20-11:00
+FI103,Gelombang,2,Rabu,2,11:10-12:50
+FI103,Gelombang,2,Rabu,3,13:00-14:40
+FI103,Gelombang,4,Jumat,0,07:30-09:10
+FI103,Gelombang,4,Jumat,1,09:20-11:00
+FI103,Gelombang,4,Jumat,2,11:10-12:50

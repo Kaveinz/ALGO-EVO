@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+SI101,Pemodelan Proses Bisnis,Sistem Informasi,D005,"Indah Maharani, M.Kom.",2,56,1
+KI101,Kimia Anorganik,Kimia,D004,"Eko Susanto, M.Si.",2,56,1
+SI102,Business Intelligence,Sistem Informasi,D005,"Indah Maharani, M.Kom.",3,59,1
+KI102,Biokimia Dasar,Kimia,D004,"Eko Susanto, M.Si.",4,38,2
+IF101,Pemrograman Mobile,Teknik Informatika,D002,"Dr. Indah Firmansyah, M.T.",3,33,3
+KI103,Kimia Material,Kimia,D004,"Eko Susanto, M.Si.",2,36,1
+ST101,Deret Waktu,Statistika,D001,"Dr. Hadi Saputra, Ph.D.",3,37,2
+ST102,Analisis Regresi,Statistika,D005,"Indah Maharani, M.Kom.",3,28,3
+SI103,Basis Data Lanjut,Sistem Informasi,D001,"Dr. Hadi Saputra, Ph.D.",4,19,2
+FI101,Mekanika,Fisika,D003,"Dr. Lestari Purnama, M.Si.",7,27,4
+FI102,Termodinamika,Fisika,D003,"Dr. Lestari Purnama, M.Si.",6,30,4
+MKU101,Kewirausahaan,Mata Kuliah Umum,D004,"Eko Susanto, M.Si.",3,48,3
+IF102,Sistem Operasi,Teknik Informatika,D007,"Ratna Setiawan, M.T.",4,26,4
+ST103,Metode Survei,Statistika,D006,"Prof. Dr. Fitri Santoso, M.Stat.",7,43,4
+IF103,Kecerdasan Buatan,Teknik Informatika,D002,"Dr. Indah Firmansyah, M.T.",5,55,3
+IF104,Pengolahan Citra Digital,Teknik Informatika,D002,"Dr. Indah Firmansyah, M.T.",4,49,2
+MD101,Algoritma Dasar,Mata Kuliah Dasar,D001,"Dr. Hadi Saputra, Ph.D.",4,32,2
+MD102,Statistika Dasar,Mata Kuliah Dasar,D003,"Dr. Lestari Purnama, M.Si.",4,31,2
+IF105,Pemrograman Web,Teknik Informatika,D002,"Dr. Indah Firmansyah, M.T.",2,19,1
+KI104,Kimia Fisika,Kimia,D008,"Hendra Firmansyah, M.Sc.",3,19,2

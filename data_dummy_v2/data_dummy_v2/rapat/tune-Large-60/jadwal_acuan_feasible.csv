@@ -1,0 +1,91 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MD101,Logika dan Himpunan,"Prof. Dr. Rina Permata, Ph.D.",Rabu,14:50-16:30,Ruang A104
+MD101,Logika dan Himpunan,"Prof. Dr. Rina Permata, Ph.D.",Jumat,11:10-12:50,Ruang A104
+KI101,Kimia Analitik,"Dr. Budi Pratama, M.Si.",Jumat,16:40-18:20,Ruang A101
+KI101,Kimia Analitik,"Dr. Budi Pratama, M.Si.",Senin,16:40-18:20,Ruang A102
+KI101,Kimia Analitik,"Dr. Budi Pratama, M.Si.",Selasa,09:20-11:00,Ruang A103
+MD102,Ilmu Pengetahuan Alam Dasar,"Ayu Nugroho, Ph.D.",Senin,13:00-14:40,Ruang A103
+MD102,Ilmu Pengetahuan Alam Dasar,"Ayu Nugroho, Ph.D.",Rabu,07:30-09:10,Ruang B101
+SI101,E-Commerce,"Joko Maharani, M.M.",Kamis,11:10-12:50,Ruang A104
+SI101,E-Commerce,"Joko Maharani, M.M.",Jumat,07:30-09:10,Ruang A101
+SI101,E-Commerce,"Joko Maharani, M.M.",Rabu,11:10-12:50,Ruang A104
+SI102,Visualisasi Data,"Prof. Dr. Rina Permata, Ph.D.",Kamis,09:20-11:00,Ruang A102
+SI102,Visualisasi Data,"Prof. Dr. Rina Permata, Ph.D.",Selasa,13:00-14:40,Ruang A103
+SI102,Visualisasi Data,"Prof. Dr. Rina Permata, Ph.D.",Senin,11:10-12:50,Ruang A103
+SI102,Visualisasi Data,"Prof. Dr. Rina Permata, Ph.D.",Selasa,07:30-09:10,Ruang A103
+MD103,Fisika Dasar,"Prof. Dr. Rina Permata, Ph.D.",Jumat,16:40-18:20,Ruang A104
+MD103,Fisika Dasar,"Prof. Dr. Rina Permata, Ph.D.",Kamis,14:50-16:30,Ruang A102
+MD104,Algoritma Dasar,"Prof. Dr. Rina Permata, Ph.D.",Senin,09:20-11:00,Ruang A101
+MD104,Algoritma Dasar,"Prof. Dr. Rina Permata, Ph.D.",Jumat,14:50-16:30,Ruang A101
+MD104,Algoritma Dasar,"Prof. Dr. Rina Permata, Ph.D.",Senin,16:40-18:20,Ruang B101
+MD105,Statistika Dasar,"Ayu Nugroho, Ph.D.",Selasa,11:10-12:50,Ruang A102
+MD105,Statistika Dasar,"Ayu Nugroho, Ph.D.",Jumat,14:50-16:30,Ruang B101
+MD105,Statistika Dasar,"Ayu Nugroho, Ph.D.",Kamis,13:00-14:40,Ruang A102
+FI101,Fisika Zat Padat,"Prof. Dr. Yusuf Ramadhan, M.Sc.",Rabu,16:40-18:20,Ruang A102
+FI101,Fisika Zat Padat,"Prof. Dr. Yusuf Ramadhan, M.Sc.",Senin,11:10-12:50,Ruang B101
+FI101,Fisika Zat Padat,"Prof. Dr. Yusuf Ramadhan, M.Sc.",Rabu,11:10-12:50,Ruang B101
+MD106,Biologi Dasar,"Dr. Budi Pratama, M.Si.",Selasa,07:30-09:10,Ruang A102
+MD106,Biologi Dasar,"Dr. Budi Pratama, M.Si.",Senin,14:50-16:30,Ruang A101
+MD107,Kimia Dasar,"Dr. Budi Pratama, M.Si.",Senin,13:00-14:40,Ruang A102
+MD107,Kimia Dasar,"Dr. Budi Pratama, M.Si.",Kamis,09:20-11:00,Ruang A104
+MD107,Kimia Dasar,"Dr. Budi Pratama, M.Si.",Kamis,13:00-14:40,Ruang A103
+MD108,Bahasa Inggris,"Siti Firmansyah, M.Si.",Senin,07:30-09:10,Ruang A101
+MD108,Bahasa Inggris,"Siti Firmansyah, M.Si.",Kamis,13:00-14:40,Ruang B101
+BI101,Fisiologi Tumbuhan,"Dr. Hadi Rahayu, Ph.D.",Rabu,14:50-16:30,Ruang B101
+BI101,Fisiologi Tumbuhan,"Dr. Hadi Rahayu, Ph.D.",Kamis,14:50-16:30,Ruang A101
+BI101,Fisiologi Tumbuhan,"Dr. Hadi Rahayu, Ph.D.",Rabu,16:40-18:20,Ruang A103
+MD109,Matematika Dasar,"Prof. Dr. Yusuf Ramadhan, M.Sc.",Senin,13:00-14:40,Ruang A101
+MD109,Matematika Dasar,"Prof. Dr. Yusuf Ramadhan, M.Sc.",Jumat,09:20-11:00,Ruang A104
+MD110,Pengantar Teknologi Informasi,"Ayu Nugroho, Ph.D.",Jumat,07:30-09:10,Ruang A104
+MD110,Pengantar Teknologi Informasi,"Ayu Nugroho, Ph.D.",Selasa,13:00-14:40,Ruang A102
+MD111,Matematika Dasar Lanjut,"Prof. Dr. Yusuf Ramadhan, M.Sc.",Senin,16:40-18:20,Ruang A103
+MD111,Matematika Dasar Lanjut,"Prof. Dr. Yusuf Ramadhan, M.Sc.",Selasa,11:10-12:50,Ruang B101
+KI102,Kimia Organik,"Bambang Hidayat, Ph.D.",Rabu,07:30-09:10,Ruang A103
+KI102,Kimia Organik,"Bambang Hidayat, Ph.D.",Rabu,16:40-18:20,Ruang A104
+KI102,Kimia Organik,"Bambang Hidayat, Ph.D.",Kamis,11:10-12:50,Ruang B101
+KI102,Kimia Organik,"Bambang Hidayat, Ph.D.",Jumat,14:50-16:30,Ruang A104
+KI102,Kimia Organik,"Bambang Hidayat, Ph.D.",Jumat,11:10-12:50,Ruang A102
+FI102,Elektromagnetika,"Prof. Dr. Yusuf Ramadhan, M.Sc.",Rabu,14:50-16:30,Ruang A103
+FI102,Elektromagnetika,"Prof. Dr. Yusuf Ramadhan, M.Sc.",Selasa,07:30-09:10,Ruang B101
+FI102,Elektromagnetika,"Prof. Dr. Yusuf Ramadhan, M.Sc.",Jumat,07:30-09:10,Ruang A103
+MD112,Algoritma Dasar Lanjut,"Prof. Dr. Rina Permata, Ph.D.",Rabu,09:20-11:00,Ruang A102
+MD112,Algoritma Dasar Lanjut,"Prof. Dr. Rina Permata, Ph.D.",Kamis,07:30-09:10,Ruang A101
+BI102,Biologi Sel,"Ayu Nugroho, Ph.D.",Selasa,16:40-18:20,Ruang B101
+BI102,Biologi Sel,"Ayu Nugroho, Ph.D.",Senin,14:50-16:30,Ruang A104
+BI102,Biologi Sel,"Ayu Nugroho, Ph.D.",Selasa,14:50-16:30,Ruang A102
+BI102,Biologi Sel,"Ayu Nugroho, Ph.D.",Kamis,11:10-12:50,Ruang A103
+BI102,Biologi Sel,"Ayu Nugroho, Ph.D.",Kamis,16:40-18:20,Ruang A101
+MD113,Pengantar Teknologi Informasi Lanjut,"Siti Firmansyah, M.Si.",Jumat,09:20-11:00,Ruang B101
+MD113,Pengantar Teknologi Informasi Lanjut,"Siti Firmansyah, M.Si.",Senin,09:20-11:00,Ruang A104
+MD114,Algoritma Dasar Lanjut 2,"Ayu Nugroho, Ph.D.",Rabu,14:50-16:30,Ruang A101
+MD114,Algoritma Dasar Lanjut 2,"Ayu Nugroho, Ph.D.",Jumat,11:10-12:50,Ruang A103
+MD114,Algoritma Dasar Lanjut 2,"Ayu Nugroho, Ph.D.",Jumat,09:20-11:00,Ruang A101
+MD114,Algoritma Dasar Lanjut 2,"Ayu Nugroho, Ph.D.",Senin,16:40-18:20,Ruang A101
+MD115,Kimia Dasar Lanjut,"Bambang Hidayat, Ph.D.",Jumat,16:40-18:20,Ruang A102
+MD115,Kimia Dasar Lanjut,"Bambang Hidayat, Ph.D.",Jumat,07:30-09:10,Ruang A102
+MD115,Kimia Dasar Lanjut,"Bambang Hidayat, Ph.D.",Jumat,13:00-14:40,Ruang A104
+MD115,Kimia Dasar Lanjut,"Bambang Hidayat, Ph.D.",Senin,09:20-11:00,Ruang A103
+MD116,Fisika Dasar Lanjut,"Prof. Dr. Rina Permata, Ph.D.",Rabu,11:10-12:50,Ruang A103
+MD116,Fisika Dasar Lanjut,"Prof. Dr. Rina Permata, Ph.D.",Rabu,13:00-14:40,Ruang A103
+MD116,Fisika Dasar Lanjut,"Prof. Dr. Rina Permata, Ph.D.",Kamis,11:10-12:50,Ruang A101
+MD117,Kimia Dasar Lanjut 2,"Dr. Budi Pratama, M.Si.",Selasa,13:00-14:40,Ruang B101
+MD117,Kimia Dasar Lanjut 2,"Dr. Budi Pratama, M.Si.",Selasa,16:40-18:20,Ruang A102
+MD117,Kimia Dasar Lanjut 2,"Dr. Budi Pratama, M.Si.",Rabu,09:20-11:00,Ruang A101
+MA101,Pemodelan Matematika,"Siti Firmansyah, M.Si.",Rabu,11:10-12:50,Ruang A102
+MA101,Pemodelan Matematika,"Siti Firmansyah, M.Si.",Kamis,16:40-18:20,Ruang A102
+MA101,Pemodelan Matematika,"Siti Firmansyah, M.Si.",Rabu,07:30-09:10,Ruang A102
+MA101,Pemodelan Matematika,"Siti Firmansyah, M.Si.",Rabu,13:00-14:40,Ruang B101
+MA101,Pemodelan Matematika,"Siti Firmansyah, M.Si.",Selasa,09:20-11:00,Ruang A101
+MA101,Pemodelan Matematika,"Siti Firmansyah, M.Si.",Kamis,14:50-16:30,Ruang A103
+MD118,Ilmu Pengetahuan Alam Dasar Lanjut,"Joko Maharani, M.M.",Rabu,07:30-09:10,Ruang A101
+MD118,Ilmu Pengetahuan Alam Dasar Lanjut,"Joko Maharani, M.M.",Selasa,07:30-09:10,Ruang A101
+MD118,Ilmu Pengetahuan Alam Dasar Lanjut,"Joko Maharani, M.M.",Selasa,14:50-16:30,Ruang A103
+MD118,Ilmu Pengetahuan Alam Dasar Lanjut,"Joko Maharani, M.M.",Selasa,09:20-11:00,Ruang A104
+MD119,Kimia Dasar Lanjut 3,"Dr. Budi Pratama, M.Si.",Kamis,16:40-18:20,Ruang B101
+MD119,Kimia Dasar Lanjut 3,"Dr. Budi Pratama, M.Si.",Rabu,16:40-18:20,Ruang B101
+ST101,Analisis Data Kategorik,"Siti Firmansyah, M.Si.",Selasa,13:00-14:40,Ruang A104
+ST101,Analisis Data Kategorik,"Siti Firmansyah, M.Si.",Jumat,14:50-16:30,Ruang A102
+FI103,Fisika Modern,"Dr. Budi Pratama, M.Si.",Jumat,09:20-11:00,Ruang A102
+FI103,Fisika Modern,"Dr. Budi Pratama, M.Si.",Jumat,13:00-14:40,Ruang A102
+FI103,Fisika Modern,"Dr. Budi Pratama, M.Si.",Rabu,13:00-14:40,Ruang A102
+FI103,Fisika Modern,"Dr. Budi Pratama, M.Si.",Kamis,11:10-12:50,Ruang A102

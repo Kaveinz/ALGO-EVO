@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+SI101,Analisis dan Perancangan Sistem,Sistem Informasi,D004,"Rina Nugroho, M.M.",6,43,5
+MKU101,Kewarganegaraan,Mata Kuliah Umum,D006,"Fitri Pratama, M.Si.",3,18,2
+MKU102,Etika Profesi,Mata Kuliah Umum,D005,"Dr. Andi Utami, M.Si.",6,32,3
+MKU103,Metodologi Penelitian,Mata Kuliah Umum,D002,"Dr. Wahyu Maharani, M.Si.",7,45,5
+MA101,Teori Graf,Matematika,D003,"Ratna Permata, M.Sc.",4,42,3
+BI101,Biologi Sel,Biologi,D001,"Prof. Dr. Eko Susanto, M.P.",5,25,3
+SI102,Enterprise Resource Planning,Sistem Informasi,D004,"Rina Nugroho, M.M.",6,26,3
+MKU104,Pendidikan Agama,Mata Kuliah Umum,D006,"Fitri Pratama, M.Si.",4,31,2
+MA102,Analisis Real,Matematika,D003,"Ratna Permata, M.Sc.",7,36,5
+BI102,Ekologi,Biologi,D001,"Prof. Dr. Eko Susanto, M.P.",6,30,3

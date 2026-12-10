@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MA101,Pemodelan Matematika,Matematika,D008,"Dr. Hadi Rahayu, Ph.D.",2,38,1
+ST101,Deret Waktu,Statistika,D001,"Dr. Wahyu Santoso, M.Si.",3,47,2
+KI101,Elektrokimia,Kimia,D007,"Bambang Hidayat, Ph.D.",2,44,1
+KI102,Kimia Material,Kimia,D007,"Bambang Hidayat, Ph.D.",3,26,3
+MD101,Bahasa Inggris,Mata Kuliah Dasar,D003,"Ayu Nugroho, Ph.D.",4,21,2
+MD102,Fisika Dasar,Mata Kuliah Dasar,D006,"Siti Firmansyah, M.Si.",2,22,1
+MD103,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D007,"Bambang Hidayat, Ph.D.",3,16,3
+MD104,Statistika Dasar,Mata Kuliah Dasar,D003,"Ayu Nugroho, Ph.D.",3,17,1
+FI101,Fisika Zat Padat,Fisika,D002,"Dr. Budi Pratama, M.Si.",3,18,2
+MA102,Analisis Real,Matematika,D001,"Dr. Wahyu Santoso, M.Si.",2,33,1
+MD105,Kimia Dasar,Mata Kuliah Dasar,D002,"Dr. Budi Pratama, M.Si.",3,34,3
+ST102,Analisis Multivariat,Statistika,D006,"Siti Firmansyah, M.Si.",2,29,2
+BI101,Fisiologi Tumbuhan,Biologi,D005,"Prof. Dr. Rina Permata, Ph.D.",3,31,3
+MA103,Kalkulus I,Matematika,D004,"Prof. Dr. Yusuf Ramadhan, M.Sc.",2,23,1
+BI102,Genetika,Biologi,D005,"Prof. Dr. Rina Permata, Ph.D.",2,33,2
+FI102,Mekanika,Fisika,D005,"Prof. Dr. Rina Permata, Ph.D.",2,19,2
+ST103,Metode Survei,Statistika,D006,"Siti Firmansyah, M.Si.",5,49,3
+MD106,Algoritma Dasar,Mata Kuliah Dasar,D004,"Prof. Dr. Yusuf Ramadhan, M.Sc.",3,59,2
+MD107,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D003,"Ayu Nugroho, Ph.D.",2,57,2
+BI103,Zoologi,Biologi,D002,"Dr. Budi Pratama, M.Si.",5,17,2
+ST104,Analisis Data Kategorik,Statistika,D006,"Siti Firmansyah, M.Si.",2,60,1
+MD108,Biologi Dasar,Mata Kuliah Dasar,D002,"Dr. Budi Pratama, M.Si.",4,47,3
+MD109,Matematika Dasar,Mata Kuliah Dasar,D008,"Dr. Hadi Rahayu, Ph.D.",4,15,3
+MA104,Persamaan Diferensial,Matematika,D005,"Prof. Dr. Rina Permata, Ph.D.",3,56,3
+MD110,Logika dan Himpunan,Mata Kuliah Dasar,D001,"Dr. Wahyu Santoso, M.Si.",3,60,1
+MD111,Logika dan Himpunan Lanjut,Mata Kuliah Dasar,D004,"Prof. Dr. Yusuf Ramadhan, M.Sc.",6,53,4
+FI103,Fisika Inti,Fisika,D008,"Dr. Hadi Rahayu, Ph.D.",4,28,2
+MA105,Metode Numerik,Matematika,D001,"Dr. Wahyu Santoso, M.Si.",2,26,2
+FI104,Gelombang,Fisika,D004,"Prof. Dr. Yusuf Ramadhan, M.Sc.",2,35,1
+FI105,Elektromagnetika,Fisika,D003,"Ayu Nugroho, Ph.D.",4,36,3

@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+BI101,Biologi Sel,Biologi,D002,"Dr. Bambang Wijaya, M.P.",6,41,4
+IF101,Machine Learning,Teknik Informatika,D003,"Prof. Dr. Ahmad Saputra, M.Kom.",2,28,2
+SI101,Business Intelligence,Sistem Informasi,D006,"Prof. Dr. Rudi Rahayu, Ph.D.",7,46,4
+FI101,Fisika Zat Padat,Fisika,D007,"Dr. Hendra Kusuma, Ph.D.",2,45,1
+MD101,Statistika Dasar,Mata Kuliah Dasar,D003,"Prof. Dr. Ahmad Saputra, M.Kom.",4,57,4
+MKU101,Kuliah Kerja Nyata,Mata Kuliah Umum,D009,"Dr. Siti Santoso, M.Pd.",7,31,5
+IF102,Pengantar Data Science,Teknik Informatika,D008,"Nur Rahayu, Ph.D.",2,21,2
+MKU102,Etika Profesi,Mata Kuliah Umum,D008,"Nur Rahayu, Ph.D.",7,31,5
+IF103,Basis Data,Teknik Informatika,D008,"Nur Rahayu, Ph.D.",5,56,5
+FI102,Optika,Fisika,D007,"Dr. Hendra Kusuma, Ph.D.",7,28,3
+KI101,Kimia Polimer,Kimia,D004,"Putri Rahayu, M.Sc.",3,51,1
+MA101,Riset Operasi,Matematika,D002,"Dr. Bambang Wijaya, M.P.",5,44,4
+KI102,Kimia Organik,Kimia,D004,"Putri Rahayu, M.Sc.",7,23,3
+MA102,Matematika Diskrit,Matematika,D004,"Putri Rahayu, M.Sc.",4,44,4
+MA103,Kalkulus II,Matematika,D003,"Prof. Dr. Ahmad Saputra, M.Kom.",4,27,3
+MD102,Bahasa Inggris,Mata Kuliah Dasar,D005,"Putri Pratama, Ph.D.",2,21,1
+ST101,Data Science,Statistika,D005,"Putri Pratama, Ph.D.",5,60,3
+BI102,Ekologi,Biologi,D001,"Tony Firmansyah, M.P.",7,19,5
+SI102,Pemodelan Proses Bisnis,Sistem Informasi,D006,"Prof. Dr. Rudi Rahayu, Ph.D.",5,35,5
+MD103,Biologi Dasar,Mata Kuliah Dasar,D001,"Tony Firmansyah, M.P.",4,58,2
+BI103,Biologi Molekuler,Biologi,D001,"Tony Firmansyah, M.P.",3,33,2
+ST102,Analisis Data Kategorik,Statistika,D005,"Putri Pratama, Ph.D.",6,59,3
+FI103,Gelombang,Fisika,D007,"Dr. Hendra Kusuma, Ph.D.",4,49,4
+MA104,Aljabar Abstrak,Matematika,D002,"Dr. Bambang Wijaya, M.P.",3,39,1
+MD104,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D004,"Putri Rahayu, M.Sc.",3,44,2
+ST103,Analisis Multivariat,Statistika,D005,"Putri Pratama, Ph.D.",6,40,5
+KI103,Kimia Material,Kimia,D001,"Tony Firmansyah, M.P.",3,52,2
+MKU103,Bahasa Indonesia,Mata Kuliah Umum,D002,"Dr. Bambang Wijaya, M.P.",4,50,3
+MKU104,Seminar,Mata Kuliah Umum,D003,"Prof. Dr. Ahmad Saputra, M.Kom.",3,46,1
+IF104,Interaksi Manusia dan Komputer,Teknik Informatika,D003,"Prof. Dr. Ahmad Saputra, M.Kom.",5,28,2

@@ -1,0 +1,70 @@
+course_id,course_name,day,day_name,period,time
+MKU101,Seminar,0,Senin,0,07:30-09:10
+MKU101,Seminar,0,Senin,1,09:20-11:00
+MKU101,Seminar,1,Selasa,2,11:10-12:50
+MKU101,Seminar,2,Rabu,0,07:30-09:10
+MKU101,Seminar,2,Rabu,1,09:20-11:00
+MKU101,Seminar,3,Kamis,0,07:30-09:10
+MKU101,Seminar,3,Kamis,1,09:20-11:00
+MKU101,Seminar,4,Jumat,2,11:10-12:50
+BI101,Bioinformatika,0,Senin,0,07:30-09:10
+BI101,Bioinformatika,0,Senin,1,09:20-11:00
+BI101,Bioinformatika,1,Selasa,3,13:00-14:40
+BI101,Bioinformatika,2,Rabu,1,09:20-11:00
+BI101,Bioinformatika,2,Rabu,3,13:00-14:40
+BI101,Bioinformatika,3,Kamis,3,13:00-14:40
+FI101,Mekanika,0,Senin,0,07:30-09:10
+FI101,Mekanika,0,Senin,3,13:00-14:40
+FI101,Mekanika,2,Rabu,3,13:00-14:40
+FI101,Mekanika,3,Kamis,0,07:30-09:10
+FI101,Mekanika,3,Kamis,1,09:20-11:00
+FI101,Mekanika,3,Kamis,3,13:00-14:40
+FI101,Mekanika,4,Jumat,0,07:30-09:10
+KI101,Kimia Fisika,0,Senin,2,11:10-12:50
+KI101,Kimia Fisika,0,Senin,3,13:00-14:40
+KI101,Kimia Fisika,1,Selasa,0,07:30-09:10
+KI101,Kimia Fisika,2,Rabu,0,07:30-09:10
+KI101,Kimia Fisika,2,Rabu,3,13:00-14:40
+KI101,Kimia Fisika,3,Kamis,2,11:10-12:50
+KI101,Kimia Fisika,4,Jumat,1,09:20-11:00
+FI102,Gelombang,0,Senin,2,11:10-12:50
+FI102,Gelombang,1,Selasa,0,07:30-09:10
+FI102,Gelombang,1,Selasa,1,09:20-11:00
+FI102,Gelombang,1,Selasa,2,11:10-12:50
+FI102,Gelombang,1,Selasa,3,13:00-14:40
+FI102,Gelombang,2,Rabu,0,07:30-09:10
+FI102,Gelombang,2,Rabu,2,11:10-12:50
+FI102,Gelombang,4,Jumat,1,09:20-11:00
+BI102,Ekologi,0,Senin,0,07:30-09:10
+BI102,Ekologi,0,Senin,2,11:10-12:50
+BI102,Ekologi,1,Selasa,0,07:30-09:10
+BI102,Ekologi,2,Rabu,3,13:00-14:40
+BI102,Ekologi,3,Kamis,0,07:30-09:10
+BI102,Ekologi,4,Jumat,3,13:00-14:40
+FI103,Termodinamika,0,Senin,3,13:00-14:40
+FI103,Termodinamika,2,Rabu,1,09:20-11:00
+FI103,Termodinamika,2,Rabu,3,13:00-14:40
+FI103,Termodinamika,3,Kamis,1,09:20-11:00
+FI103,Termodinamika,3,Kamis,3,13:00-14:40
+FI103,Termodinamika,4,Jumat,1,09:20-11:00
+FI103,Termodinamika,4,Jumat,2,11:10-12:50
+MKU102,Pendidikan Agama,0,Senin,3,13:00-14:40
+MKU102,Pendidikan Agama,1,Selasa,1,09:20-11:00
+MKU102,Pendidikan Agama,1,Selasa,2,11:10-12:50
+MKU102,Pendidikan Agama,1,Selasa,3,13:00-14:40
+MKU102,Pendidikan Agama,3,Kamis,1,09:20-11:00
+MKU102,Pendidikan Agama,3,Kamis,2,11:10-12:50
+MKU102,Pendidikan Agama,4,Jumat,3,13:00-14:40
+KI102,Kimia Lingkungan,1,Selasa,2,11:10-12:50
+KI102,Kimia Lingkungan,1,Selasa,3,13:00-14:40
+KI102,Kimia Lingkungan,2,Rabu,1,09:20-11:00
+KI102,Kimia Lingkungan,2,Rabu,3,13:00-14:40
+KI102,Kimia Lingkungan,3,Kamis,3,13:00-14:40
+KI102,Kimia Lingkungan,4,Jumat,2,11:10-12:50
+BI103,Fisiologi Tumbuhan,0,Senin,1,09:20-11:00
+BI103,Fisiologi Tumbuhan,0,Senin,2,11:10-12:50
+BI103,Fisiologi Tumbuhan,0,Senin,3,13:00-14:40
+BI103,Fisiologi Tumbuhan,1,Selasa,0,07:30-09:10
+BI103,Fisiologi Tumbuhan,3,Kamis,0,07:30-09:10
+BI103,Fisiologi Tumbuhan,4,Jumat,1,09:20-11:00
+BI103,Fisiologi Tumbuhan,4,Jumat,3,13:00-14:40

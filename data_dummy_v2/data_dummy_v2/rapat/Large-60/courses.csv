@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+IF101,Komputasi Awan,Teknik Informatika,D001,"Ayu Lestari, M.T.",3,39,3
+MD101,Fisika Dasar,Mata Kuliah Dasar,D004,"Rizki Wibowo, M.Sc.",3,15,1
+MD102,Matematika Dasar,Mata Kuliah Dasar,D001,"Ayu Lestari, M.T.",2,27,2
+MD103,Kimia Dasar,Mata Kuliah Dasar,D005,"Dr. Dimas Saputra, M.Si.",3,60,2
+MD104,Statistika Dasar,Mata Kuliah Dasar,D003,"Dimas Utami, Ph.D.",2,46,2
+MD105,Bahasa Inggris,Mata Kuliah Dasar,D001,"Ayu Lestari, M.T.",2,26,1
+MA101,Analisis Real,Matematika,D001,"Ayu Lestari, M.T.",3,57,2
+SI101,Basis Data Lanjut,Sistem Informasi,D006,"Indah Wibowo, Ph.D.",3,21,1
+KI101,Biokimia Dasar,Kimia,D003,"Dimas Utami, Ph.D.",3,54,1
+MD106,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D002,"Prof. Dr. Dewi Maharani, M.Kom.",2,29,2
+SI102,Sistem Informasi Manajemen,Sistem Informasi,D004,"Rizki Wibowo, M.Sc.",3,34,1
+ST101,Statistika Bayesian,Statistika,D004,"Rizki Wibowo, M.Sc.",2,20,2
+MD107,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D003,"Dimas Utami, Ph.D.",3,51,2
+MD108,Algoritma Dasar,Mata Kuliah Dasar,D006,"Indah Wibowo, Ph.D.",3,23,2
+MD109,Biologi Dasar,Mata Kuliah Dasar,D001,"Ayu Lestari, M.T.",2,24,2
+SI103,Visualisasi Data,Sistem Informasi,D002,"Prof. Dr. Dewi Maharani, M.Kom.",5,24,3
+KI102,Kimia Fisika,Kimia,D003,"Dimas Utami, Ph.D.",5,20,5
+MD110,Logika dan Himpunan,Mata Kuliah Dasar,D003,"Dimas Utami, Ph.D.",2,38,1
+MD111,Fisika Dasar Lanjut,Mata Kuliah Dasar,D001,"Ayu Lestari, M.T.",4,54,4
+MD112,Algoritma Dasar Lanjut,Mata Kuliah Dasar,D005,"Dr. Dimas Saputra, M.Si.",3,28,3
+MD113,Biologi Dasar Lanjut,Mata Kuliah Dasar,D006,"Indah Wibowo, Ph.D.",2,24,1
+MA102,Aljabar Abstrak,Matematika,D003,"Dimas Utami, Ph.D.",3,52,3
+MD114,Kimia Dasar Lanjut,Mata Kuliah Dasar,D002,"Prof. Dr. Dewi Maharani, M.Kom.",5,19,5
+IF102,Basis Data,Teknik Informatika,D006,"Indah Wibowo, Ph.D.",6,52,3
+MD115,Fisika Dasar Lanjut 2,Mata Kuliah Dasar,D001,"Ayu Lestari, M.T.",2,46,1
+MD116,Bahasa Inggris Lanjut,Mata Kuliah Dasar,D005,"Dr. Dimas Saputra, M.Si.",3,21,1
+MD117,Pengantar Teknologi Informasi Lanjut,Mata Kuliah Dasar,D001,"Ayu Lestari, M.T.",2,32,1
+MA103,Pemodelan Matematika,Matematika,D004,"Rizki Wibowo, M.Sc.",5,51,5
+MD118,Statistika Dasar Lanjut,Mata Kuliah Dasar,D002,"Prof. Dr. Dewi Maharani, M.Kom.",2,23,2
+MD119,Matematika Dasar Lanjut,Mata Kuliah Dasar,D005,"Dr. Dimas Saputra, M.Si.",2,56,1

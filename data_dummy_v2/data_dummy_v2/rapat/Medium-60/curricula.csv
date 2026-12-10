@@ -1,0 +1,32 @@
+curriculum_id,curriculum_name,course_id,course_name
+MA-S7,Matematika - Semester 7,MD101,Ilmu Pengetahuan Alam Dasar
+MA-S7,Matematika - Semester 7,MD107,Algoritma Dasar
+MA-S7,Matematika - Semester 7,MA103,Kalkulus I
+MA-S7,Matematika - Semester 7,MA101,Analisis Real
+MA-S7,Matematika - Semester 7,MA102,Teori Graf
+MA-S7,Matematika - Semester 7,MD106,Pengantar Teknologi Informasi
+BI-S7,Biologi - Semester 7,BI101,Mikrobiologi
+BI-S7,Biologi - Semester 7,MD104,Bahasa Inggris
+BI-S7,Biologi - Semester 7,MD105,Logika dan Himpunan
+BI-S7,Biologi - Semester 7,MD110,Matematika Dasar
+BI-S7,Biologi - Semester 7,MD106,Pengantar Teknologi Informasi
+ST-S3,Statistika - Semester 3,ST102,Analisis Multivariat
+ST-S3,Statistika - Semester 3,ST101,Analisis Regresi
+ST-S3,Statistika - Semester 3,ST103,Deret Waktu
+ST-S3,Statistika - Semester 3,MD109,Biologi Dasar
+ST-S3,Statistika - Semester 3,MD102,Fisika Dasar
+ST-S3,Statistika - Semester 3,MD103,Statistika Dasar
+SI-S5,Sistem Informasi - Semester 5,SI102,Basis Data Lanjut
+SI-S5,Sistem Informasi - Semester 5,SI101,Analisis dan Perancangan Sistem
+SI-S5,Sistem Informasi - Semester 5,MD108,Kimia Dasar
+SI-S5,Sistem Informasi - Semester 5,MD101,Ilmu Pengetahuan Alam Dasar
+SI-S5,Sistem Informasi - Semester 5,MD102,Fisika Dasar
+SI-S5,Sistem Informasi - Semester 5,MD103,Statistika Dasar
+SI-S5,Sistem Informasi - Semester 5,MD109,Biologi Dasar
+SI-S5,Sistem Informasi - Semester 5,MD105,Logika dan Himpunan
+KI-S7,Kimia - Semester 7,KI101,Kimia Polimer
+KI-S7,Kimia - Semester 7,MD104,Bahasa Inggris
+KI-S7,Kimia - Semester 7,MD110,Matematika Dasar
+KI-S7,Kimia - Semester 7,MD108,Kimia Dasar
+KI-S7,Kimia - Semester 7,MD107,Algoritma Dasar
+KI-S7,Kimia - Semester 7,MD106,Pengantar Teknologi Informasi

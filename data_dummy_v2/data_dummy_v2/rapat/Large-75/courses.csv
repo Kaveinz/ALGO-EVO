@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D005,"Fajar Permata, M.P.",4,30,4
+BI101,Botani,Biologi,D004,"Budi Lestari, Ph.D.",2,35,1
+FI101,Fisika Komputasi,Fisika,D005,"Fajar Permata, M.P.",4,26,2
+MD102,Matematika Dasar,Mata Kuliah Dasar,D008,"Dr. Ratna Santoso, M.Sc.",2,15,2
+MA101,Optimisasi,Matematika,D003,"Dr. Dimas Hidayat, M.P.",4,22,2
+MD103,Logika dan Himpunan,Mata Kuliah Dasar,D002,"Ratna Firmansyah, Ph.D.",2,27,2
+ST101,Rancangan Percobaan,Statistika,D002,"Ratna Firmansyah, Ph.D.",4,41,2
+ST102,Statistika Nonparametrik,Statistika,D007,"Hadi Utami, M.M.",6,20,3
+BI102,Biologi Molekuler,Biologi,D005,"Fajar Permata, M.P.",6,59,4
+BI103,Fisiologi Tumbuhan,Biologi,D005,"Fajar Permata, M.P.",3,40,1
+MA102,Persamaan Diferensial,Matematika,D005,"Fajar Permata, M.P.",3,32,2
+MD104,Fisika Dasar,Mata Kuliah Dasar,D006,"Agus Susanto, Ph.D.",4,36,2
+KI101,Kimia Polimer,Kimia,D004,"Budi Lestari, Ph.D.",3,49,3
+IF101,Jaringan Komputer,Teknik Informatika,D001,"Dr. Yusuf Saputra, Ph.D.",6,48,5
+MD105,Algoritma Dasar,Mata Kuliah Dasar,D001,"Dr. Yusuf Saputra, Ph.D.",3,27,2
+FI102,Mekanika,Fisika,D008,"Dr. Ratna Santoso, M.Sc.",5,34,5
+SI101,Pemodelan Proses Bisnis,Sistem Informasi,D007,"Hadi Utami, M.M.",4,19,2
+MD106,Statistika Dasar,Mata Kuliah Dasar,D003,"Dr. Dimas Hidayat, M.P.",3,48,1
+SI102,E-Commerce,Sistem Informasi,D002,"Ratna Firmansyah, Ph.D.",4,23,2
+BI104,Biologi Sel,Biologi,D003,"Dr. Dimas Hidayat, M.P.",4,38,3
+MA103,Aljabar Abstrak,Matematika,D004,"Budi Lestari, Ph.D.",3,34,3
+SI103,Tata Kelola TI,Sistem Informasi,D006,"Agus Susanto, Ph.D.",5,38,5
+MA104,Kalkulus I,Matematika,D003,"Dr. Dimas Hidayat, M.P.",5,31,5
+MD107,Biologi Dasar,Mata Kuliah Dasar,D007,"Hadi Utami, M.M.",2,46,1
+SI104,Audit Sistem Informasi,Sistem Informasi,D002,"Ratna Firmansyah, Ph.D.",3,46,2
+MD108,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D004,"Budi Lestari, Ph.D.",3,49,3
+KI102,Biokimia Dasar,Kimia,D004,"Budi Lestari, Ph.D.",5,60,3
+IF102,Pengolahan Citra Digital,Teknik Informatika,D001,"Dr. Yusuf Saputra, Ph.D.",5,56,3
+MD109,Kimia Dasar,Mata Kuliah Dasar,D001,"Dr. Yusuf Saputra, Ph.D.",2,39,1
+ST103,Deret Waktu,Statistika,D001,"Dr. Yusuf Saputra, Ph.D.",3,19,2

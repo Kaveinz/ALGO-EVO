@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+ST101,Deret Waktu,Statistika,D004,"Dr. Wahyu Utami, Ph.D.",6,46,4
+BI101,Ekologi,Biologi,D002,"Yusuf Saputra, M.P.",3,28,1
+IF101,Pengantar Data Science,Teknik Informatika,D006,"Dewi Kurniawan, Ph.D.",3,33,3
+FI101,Fisika Zat Padat,Fisika,D005,"Lestari Ramadhan, Ph.D.",2,32,1
+ST102,Analisis Multivariat,Statistika,D004,"Dr. Wahyu Utami, Ph.D.",4,39,3
+IF102,Komputasi Awan,Teknik Informatika,D006,"Dewi Kurniawan, Ph.D.",4,36,4
+MD101,Logika dan Himpunan,Mata Kuliah Dasar,D003,"Rizki Utami, M.M.",2,46,1
+BI102,Bioinformatika,Biologi,D002,"Yusuf Saputra, M.P.",6,44,3
+SI101,Sistem Informasi Manajemen,Sistem Informasi,D003,"Rizki Utami, M.M.",5,37,4
+MKU101,Bahasa Indonesia,Mata Kuliah Umum,D007,"Agus Santoso, Ph.D.",4,58,3
+MKU102,Pendidikan Agama,Mata Kuliah Umum,D001,"Yusuf Maharani, M.Si.",3,42,2
+MD102,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D003,"Rizki Utami, M.M.",6,54,4
+IF103,Basis Data,Teknik Informatika,D006,"Dewi Kurniawan, Ph.D.",7,20,5
+MKU103,Etika Profesi,Mata Kuliah Umum,D002,"Yusuf Saputra, M.P.",5,19,4
+BI103,Biologi Molekuler,Biologi,D007,"Agus Santoso, Ph.D.",6,34,5
+SI102,Analisis dan Perancangan Sistem,Sistem Informasi,D003,"Rizki Utami, M.M.",7,24,4
+ST103,Data Science,Statistika,D004,"Dr. Wahyu Utami, Ph.D.",5,33,2
+FI102,Elektromagnetika,Fisika,D005,"Lestari Ramadhan, Ph.D.",6,21,3
+BI104,Biologi Sel,Biologi,D001,"Yusuf Maharani, M.Si.",3,58,3
+MKU104,Kewirausahaan,Mata Kuliah Umum,D001,"Yusuf Maharani, M.Si.",3,23,1

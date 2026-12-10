@@ -1,0 +1,76 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+IF101,Rekayasa Perangkat Lunak,"Dr. Sri Nugroho, M.Kom.",Jumat,13:00-14:40,Ruang A102
+IF101,Rekayasa Perangkat Lunak,"Dr. Sri Nugroho, M.Kom.",Rabu,13:00-14:40,Ruang A104
+IF101,Rekayasa Perangkat Lunak,"Dr. Sri Nugroho, M.Kom.",Selasa,07:30-09:10,Ruang A101
+IF101,Rekayasa Perangkat Lunak,"Dr. Sri Nugroho, M.Kom.",Selasa,11:10-12:50,Ruang A102
+MA101,Matematika Diskrit,"Prof. Dr. Rizki Utami, M.Si.",Kamis,09:20-11:00,Ruang A104
+MA101,Matematika Diskrit,"Prof. Dr. Rizki Utami, M.Si.",Jumat,13:00-14:40,Ruang A103
+MA101,Matematika Diskrit,"Prof. Dr. Rizki Utami, M.Si.",Rabu,09:20-11:00,Ruang A104
+MA102,Analisis Real,"Dr. Rudi Wibowo, Ph.D.",Selasa,11:10-12:50,Ruang A101
+MA102,Analisis Real,"Dr. Rudi Wibowo, Ph.D.",Selasa,07:30-09:10,Ruang A103
+MKU101,Penulisan Ilmiah,"Dr. Putri Handoko, Ph.D.",Jumat,07:30-09:10,Ruang A101
+MKU101,Penulisan Ilmiah,"Dr. Putri Handoko, Ph.D.",Selasa,07:30-09:10,Ruang A104
+MKU101,Penulisan Ilmiah,"Dr. Putri Handoko, Ph.D.",Rabu,14:50-16:30,Ruang A101
+MKU101,Penulisan Ilmiah,"Dr. Putri Handoko, Ph.D.",Rabu,13:00-14:40,Ruang A101
+MKU101,Penulisan Ilmiah,"Dr. Putri Handoko, Ph.D.",Rabu,11:10-12:50,Ruang A101
+MKU101,Penulisan Ilmiah,"Dr. Putri Handoko, Ph.D.",Selasa,13:00-14:40,Ruang A102
+KI101,Kimia Organik,"Dr. Ahmad Handoko, M.Si.",Rabu,11:10-12:50,Ruang A102
+KI101,Kimia Organik,"Dr. Ahmad Handoko, M.Si.",Senin,07:30-09:10,Ruang A103
+KI101,Kimia Organik,"Dr. Ahmad Handoko, M.Si.",Rabu,09:20-11:00,Ruang A103
+KI101,Kimia Organik,"Dr. Ahmad Handoko, M.Si.",Jumat,11:10-12:50,Ruang A101
+KI101,Kimia Organik,"Dr. Ahmad Handoko, M.Si.",Senin,14:50-16:30,Ruang A103
+KI101,Kimia Organik,"Dr. Ahmad Handoko, M.Si.",Rabu,07:30-09:10,Ruang A101
+MD101,Biologi Dasar,"Dr. Wahyu Rahayu, M.Si.",Kamis,11:10-12:50,Ruang A102
+MD101,Biologi Dasar,"Dr. Wahyu Rahayu, M.Si.",Senin,13:00-14:40,Ruang A103
+MD101,Biologi Dasar,"Dr. Wahyu Rahayu, M.Si.",Rabu,14:50-16:30,Ruang A104
+MD101,Biologi Dasar,"Dr. Wahyu Rahayu, M.Si.",Selasa,11:10-12:50,Ruang A103
+BI101,Zoologi,"Dr. Putri Handoko, Ph.D.",Jumat,11:10-12:50,Ruang A104
+BI101,Zoologi,"Dr. Putri Handoko, Ph.D.",Senin,09:20-11:00,Ruang A101
+BI101,Zoologi,"Dr. Putri Handoko, Ph.D.",Senin,14:50-16:30,Ruang A101
+BI101,Zoologi,"Dr. Putri Handoko, Ph.D.",Kamis,07:30-09:10,Ruang A104
+BI101,Zoologi,"Dr. Putri Handoko, Ph.D.",Jumat,09:20-11:00,Ruang A103
+MD102,Algoritma Dasar,"Dr. Sri Nugroho, M.Kom.",Kamis,14:50-16:30,Ruang A101
+MD102,Algoritma Dasar,"Dr. Sri Nugroho, M.Kom.",Jumat,14:50-16:30,Ruang A104
+MD102,Algoritma Dasar,"Dr. Sri Nugroho, M.Kom.",Jumat,07:30-09:10,Ruang A102
+MD102,Algoritma Dasar,"Dr. Sri Nugroho, M.Kom.",Senin,09:20-11:00,Ruang A104
+FI101,Fisika Komputasi,"Prof. Dr. Rizki Utami, M.Si.",Selasa,09:20-11:00,Ruang A102
+FI101,Fisika Komputasi,"Prof. Dr. Rizki Utami, M.Si.",Kamis,11:10-12:50,Ruang A104
+FI101,Fisika Komputasi,"Prof. Dr. Rizki Utami, M.Si.",Rabu,13:00-14:40,Ruang A103
+IF102,Interaksi Manusia dan Komputer,"Rina Rahayu, M.T.",Selasa,09:20-11:00,Ruang A104
+IF102,Interaksi Manusia dan Komputer,"Rina Rahayu, M.T.",Senin,11:10-12:50,Ruang A104
+IF102,Interaksi Manusia dan Komputer,"Rina Rahayu, M.T.",Rabu,07:30-09:10,Ruang A102
+FI102,Fisika Kuantum,"Prof. Dr. Rizki Utami, M.Si.",Selasa,11:10-12:50,Ruang A104
+FI102,Fisika Kuantum,"Prof. Dr. Rizki Utami, M.Si.",Selasa,14:50-16:30,Ruang A104
+FI102,Fisika Kuantum,"Prof. Dr. Rizki Utami, M.Si.",Senin,11:10-12:50,Ruang A103
+FI102,Fisika Kuantum,"Prof. Dr. Rizki Utami, M.Si.",Kamis,14:50-16:30,Ruang A102
+FI102,Fisika Kuantum,"Prof. Dr. Rizki Utami, M.Si.",Jumat,14:50-16:30,Ruang A103
+FI102,Fisika Kuantum,"Prof. Dr. Rizki Utami, M.Si.",Jumat,11:10-12:50,Ruang A103
+FI103,Fisika Modern,"Dr. Rudi Wibowo, Ph.D.",Kamis,09:20-11:00,Ruang A101
+FI103,Fisika Modern,"Dr. Rudi Wibowo, Ph.D.",Senin,14:50-16:30,Ruang A104
+MKU102,Kewarganegaraan,"Dr. Wahyu Rahayu, M.Si.",Senin,09:20-11:00,Ruang A102
+MKU102,Kewarganegaraan,"Dr. Wahyu Rahayu, M.Si.",Senin,11:10-12:50,Ruang A102
+MKU102,Kewarganegaraan,"Dr. Wahyu Rahayu, M.Si.",Rabu,13:00-14:40,Ruang A102
+MKU102,Kewarganegaraan,"Dr. Wahyu Rahayu, M.Si.",Kamis,07:30-09:10,Ruang A102
+MKU102,Kewarganegaraan,"Dr. Wahyu Rahayu, M.Si.",Jumat,11:10-12:50,Ruang A102
+MKU102,Kewarganegaraan,"Dr. Wahyu Rahayu, M.Si.",Jumat,14:50-16:30,Ruang A101
+MD103,Logika dan Himpunan,"Dr. Wahyu Rahayu, M.Si.",Senin,07:30-09:10,Ruang A104
+MD103,Logika dan Himpunan,"Dr. Wahyu Rahayu, M.Si.",Jumat,09:20-11:00,Ruang A104
+BI102,Bioinformatika,"Dr. Rudi Wibowo, Ph.D.",Rabu,09:20-11:00,Ruang A101
+BI102,Bioinformatika,"Dr. Rudi Wibowo, Ph.D.",Selasa,13:00-14:40,Ruang A103
+BI102,Bioinformatika,"Dr. Rudi Wibowo, Ph.D.",Rabu,07:30-09:10,Ruang A104
+BI102,Bioinformatika,"Dr. Rudi Wibowo, Ph.D.",Jumat,13:00-14:40,Ruang A104
+MA103,Kalkulus I,"Dr. Sri Nugroho, M.Kom.",Senin,11:10-12:50,Ruang A101
+MA103,Kalkulus I,"Dr. Sri Nugroho, M.Kom.",Senin,14:50-16:30,Ruang A102
+MA103,Kalkulus I,"Dr. Sri Nugroho, M.Kom.",Selasa,13:00-14:40,Ruang A101
+MKU103,Bahasa Indonesia,"Dr. Putri Handoko, Ph.D.",Rabu,09:20-11:00,Ruang A102
+MKU103,Bahasa Indonesia,"Dr. Putri Handoko, Ph.D.",Kamis,13:00-14:40,Ruang A103
+MKU103,Bahasa Indonesia,"Dr. Putri Handoko, Ph.D.",Jumat,13:00-14:40,Ruang A101
+MA104,Metode Numerik,"Dr. Rudi Wibowo, Ph.D.",Jumat,14:50-16:30,Ruang A102
+MA104,Metode Numerik,"Dr. Rudi Wibowo, Ph.D.",Kamis,07:30-09:10,Ruang A103
+MA104,Metode Numerik,"Dr. Rudi Wibowo, Ph.D.",Kamis,11:10-12:50,Ruang A103
+MD104,Ilmu Pengetahuan Alam Dasar,"Dr. Sri Nugroho, M.Kom.",Kamis,13:00-14:40,Ruang A101
+MD104,Ilmu Pengetahuan Alam Dasar,"Dr. Sri Nugroho, M.Kom.",Kamis,09:20-11:00,Ruang A102
+MD104,Ilmu Pengetahuan Alam Dasar,"Dr. Sri Nugroho, M.Kom.",Senin,07:30-09:10,Ruang A102
+FI104,Mekanika,"Prof. Dr. Rizki Utami, M.Si.",Selasa,13:00-14:40,Ruang A104
+FI104,Mekanika,"Prof. Dr. Rizki Utami, M.Si.",Kamis,13:00-14:40,Ruang A104
+FI104,Mekanika,"Prof. Dr. Rizki Utami, M.Si.",Senin,09:20-11:00,Ruang A103

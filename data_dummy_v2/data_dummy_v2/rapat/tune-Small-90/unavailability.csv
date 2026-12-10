@@ -1,0 +1,81 @@
+course_id,course_name,day,day_name,period,time
+MKU101,Pendidikan Pancasila,0,Senin,0,07:30-09:10
+MKU101,Pendidikan Pancasila,0,Senin,1,09:20-11:00
+MKU101,Pendidikan Pancasila,0,Senin,2,11:10-12:50
+MKU101,Pendidikan Pancasila,1,Selasa,0,07:30-09:10
+MKU101,Pendidikan Pancasila,1,Selasa,2,11:10-12:50
+MKU101,Pendidikan Pancasila,2,Rabu,3,13:00-14:40
+MKU101,Pendidikan Pancasila,3,Kamis,2,11:10-12:50
+MKU101,Pendidikan Pancasila,3,Kamis,3,13:00-14:40
+MA101,Optimisasi,0,Senin,0,07:30-09:10
+MA101,Optimisasi,1,Selasa,0,07:30-09:10
+MA101,Optimisasi,1,Selasa,1,09:20-11:00
+MA101,Optimisasi,2,Rabu,2,11:10-12:50
+MA101,Optimisasi,3,Kamis,1,09:20-11:00
+MA101,Optimisasi,3,Kamis,2,11:10-12:50
+MA101,Optimisasi,4,Jumat,0,07:30-09:10
+MA101,Optimisasi,4,Jumat,1,09:20-11:00
+MA101,Optimisasi,4,Jumat,2,11:10-12:50
+KI101,Kimia Material,0,Senin,0,07:30-09:10
+KI101,Kimia Material,0,Senin,2,11:10-12:50
+KI101,Kimia Material,0,Senin,3,13:00-14:40
+KI101,Kimia Material,1,Selasa,1,09:20-11:00
+KI101,Kimia Material,3,Kamis,1,09:20-11:00
+KI101,Kimia Material,3,Kamis,2,11:10-12:50
+KI101,Kimia Material,3,Kamis,3,13:00-14:40
+KI101,Kimia Material,4,Jumat,1,09:20-11:00
+MKU102,Seminar,0,Senin,1,09:20-11:00
+MKU102,Seminar,1,Selasa,0,07:30-09:10
+MKU102,Seminar,1,Selasa,1,09:20-11:00
+MKU102,Seminar,2,Rabu,0,07:30-09:10
+MKU102,Seminar,3,Kamis,0,07:30-09:10
+MKU102,Seminar,3,Kamis,1,09:20-11:00
+MKU102,Seminar,4,Jumat,0,07:30-09:10
+SI101,Visualisasi Data,0,Senin,1,09:20-11:00
+SI101,Visualisasi Data,0,Senin,2,11:10-12:50
+SI101,Visualisasi Data,1,Selasa,2,11:10-12:50
+SI101,Visualisasi Data,2,Rabu,1,09:20-11:00
+SI101,Visualisasi Data,2,Rabu,3,13:00-14:40
+SI101,Visualisasi Data,3,Kamis,2,11:10-12:50
+SI101,Visualisasi Data,3,Kamis,3,13:00-14:40
+SI101,Visualisasi Data,4,Jumat,0,07:30-09:10
+SI101,Visualisasi Data,4,Jumat,1,09:20-11:00
+MA102,Kalkulus II,1,Selasa,1,09:20-11:00
+MA102,Kalkulus II,1,Selasa,3,13:00-14:40
+MA102,Kalkulus II,2,Rabu,0,07:30-09:10
+MA102,Kalkulus II,2,Rabu,2,11:10-12:50
+MA102,Kalkulus II,3,Kamis,0,07:30-09:10
+MA102,Kalkulus II,3,Kamis,2,11:10-12:50
+MA102,Kalkulus II,4,Jumat,0,07:30-09:10
+MA102,Kalkulus II,4,Jumat,2,11:10-12:50
+MA103,Matematika Diskrit,0,Senin,3,13:00-14:40
+MA103,Matematika Diskrit,1,Selasa,1,09:20-11:00
+MA103,Matematika Diskrit,3,Kamis,2,11:10-12:50
+MA103,Matematika Diskrit,3,Kamis,3,13:00-14:40
+MA103,Matematika Diskrit,4,Jumat,1,09:20-11:00
+MA103,Matematika Diskrit,4,Jumat,2,11:10-12:50
+MA103,Matematika Diskrit,4,Jumat,3,13:00-14:40
+SI102,Audit Sistem Informasi,0,Senin,0,07:30-09:10
+SI102,Audit Sistem Informasi,0,Senin,1,09:20-11:00
+SI102,Audit Sistem Informasi,1,Selasa,2,11:10-12:50
+SI102,Audit Sistem Informasi,3,Kamis,1,09:20-11:00
+SI102,Audit Sistem Informasi,3,Kamis,2,11:10-12:50
+SI102,Audit Sistem Informasi,3,Kamis,3,13:00-14:40
+SI102,Audit Sistem Informasi,4,Jumat,1,09:20-11:00
+SI102,Audit Sistem Informasi,4,Jumat,3,13:00-14:40
+SI103,Manajemen Proyek TI,0,Senin,0,07:30-09:10
+SI103,Manajemen Proyek TI,1,Selasa,2,11:10-12:50
+SI103,Manajemen Proyek TI,1,Selasa,3,13:00-14:40
+SI103,Manajemen Proyek TI,2,Rabu,0,07:30-09:10
+SI103,Manajemen Proyek TI,2,Rabu,2,11:10-12:50
+SI103,Manajemen Proyek TI,3,Kamis,0,07:30-09:10
+SI103,Manajemen Proyek TI,3,Kamis,1,09:20-11:00
+SI103,Manajemen Proyek TI,3,Kamis,3,13:00-14:40
+SI103,Manajemen Proyek TI,4,Jumat,1,09:20-11:00
+KI102,Kimia Polimer,1,Selasa,1,09:20-11:00
+KI102,Kimia Polimer,1,Selasa,2,11:10-12:50
+KI102,Kimia Polimer,2,Rabu,1,09:20-11:00
+KI102,Kimia Polimer,2,Rabu,3,13:00-14:40
+KI102,Kimia Polimer,3,Kamis,0,07:30-09:10
+KI102,Kimia Polimer,4,Jumat,2,11:10-12:50
+KI102,Kimia Polimer,4,Jumat,3,13:00-14:40

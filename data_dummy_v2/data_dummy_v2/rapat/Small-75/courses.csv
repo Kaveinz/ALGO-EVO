@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+SI101,Tata Kelola TI,Sistem Informasi,D004,"Citra Wibowo, Ph.D.",6,44,4
+IF101,Sistem Operasi,Teknik Informatika,D003,"Ahmad Kusuma, Ph.D.",5,38,4
+IF102,Struktur Data,Teknik Informatika,D003,"Ahmad Kusuma, Ph.D.",4,15,4
+IF103,Pemrograman Web,Teknik Informatika,D002,"Dr. Andi Santoso, M.T.",4,52,3
+KI101,Elektrokimia,Kimia,D001,"Prof. Dr. Hadi Nugroho, M.Si.",5,42,3
+KI102,Kimia Organik,Kimia,D001,"Prof. Dr. Hadi Nugroho, M.Si.",5,30,4
+MKU101,Penulisan Ilmiah,Mata Kuliah Umum,D005,"Prof. Dr. Dewi Firmansyah, M.Si.",6,28,3
+KI103,Spektroskopi,Kimia,D001,"Prof. Dr. Hadi Nugroho, M.Si.",5,58,2
+SI102,Penambangan Data,Sistem Informasi,D002,"Dr. Andi Santoso, M.T.",2,59,2
+SI103,Analisis dan Perancangan Sistem,Sistem Informasi,D002,"Dr. Andi Santoso, M.T.",3,34,1

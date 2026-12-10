@@ -1,0 +1,55 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+SI101,Analisis dan Perancangan Sistem,"Rina Nugroho, M.M.",Rabu,11:10-12:50,Ruang A103
+SI101,Analisis dan Perancangan Sistem,"Rina Nugroho, M.M.",Kamis,11:10-12:50,Ruang A102
+SI101,Analisis dan Perancangan Sistem,"Rina Nugroho, M.M.",Rabu,13:00-14:40,Ruang A102
+SI101,Analisis dan Perancangan Sistem,"Rina Nugroho, M.M.",Senin,11:10-12:50,Ruang A101
+SI101,Analisis dan Perancangan Sistem,"Rina Nugroho, M.M.",Kamis,13:00-14:40,Ruang A102
+SI101,Analisis dan Perancangan Sistem,"Rina Nugroho, M.M.",Jumat,13:00-14:40,Ruang A102
+MKU101,Kewarganegaraan,"Fitri Pratama, M.Si.",Rabu,09:20-11:00,Ruang A103
+MKU101,Kewarganegaraan,"Fitri Pratama, M.Si.",Jumat,07:30-09:10,Ruang A102
+MKU101,Kewarganegaraan,"Fitri Pratama, M.Si.",Rabu,11:10-12:50,Ruang A102
+MKU102,Etika Profesi,"Dr. Andi Utami, M.Si.",Kamis,11:10-12:50,Ruang A101
+MKU102,Etika Profesi,"Dr. Andi Utami, M.Si.",Senin,11:10-12:50,Ruang A102
+MKU102,Etika Profesi,"Dr. Andi Utami, M.Si.",Rabu,13:00-14:40,Ruang A103
+MKU102,Etika Profesi,"Dr. Andi Utami, M.Si.",Rabu,09:20-11:00,Ruang A102
+MKU102,Etika Profesi,"Dr. Andi Utami, M.Si.",Selasa,07:30-09:10,Ruang A101
+MKU102,Etika Profesi,"Dr. Andi Utami, M.Si.",Senin,09:20-11:00,Ruang A101
+MKU103,Metodologi Penelitian,"Dr. Wahyu Maharani, M.Si.",Jumat,07:30-09:10,Ruang A103
+MKU103,Metodologi Penelitian,"Dr. Wahyu Maharani, M.Si.",Kamis,13:00-14:40,Ruang A103
+MKU103,Metodologi Penelitian,"Dr. Wahyu Maharani, M.Si.",Jumat,11:10-12:50,Ruang A102
+MKU103,Metodologi Penelitian,"Dr. Wahyu Maharani, M.Si.",Rabu,13:00-14:40,Ruang A101
+MKU103,Metodologi Penelitian,"Dr. Wahyu Maharani, M.Si.",Selasa,13:00-14:40,Ruang A102
+MKU103,Metodologi Penelitian,"Dr. Wahyu Maharani, M.Si.",Jumat,09:20-11:00,Ruang A101
+MKU103,Metodologi Penelitian,"Dr. Wahyu Maharani, M.Si.",Senin,13:00-14:40,Ruang A103
+MA101,Teori Graf,"Ratna Permata, M.Sc.",Jumat,11:10-12:50,Ruang A103
+MA101,Teori Graf,"Ratna Permata, M.Sc.",Kamis,09:20-11:00,Ruang A102
+MA101,Teori Graf,"Ratna Permata, M.Sc.",Selasa,13:00-14:40,Ruang A103
+MA101,Teori Graf,"Ratna Permata, M.Sc.",Jumat,07:30-09:10,Ruang A101
+BI101,Biologi Sel,"Prof. Dr. Eko Susanto, M.P.",Jumat,13:00-14:40,Ruang A101
+BI101,Biologi Sel,"Prof. Dr. Eko Susanto, M.P.",Senin,13:00-14:40,Ruang A102
+BI101,Biologi Sel,"Prof. Dr. Eko Susanto, M.P.",Jumat,11:10-12:50,Ruang A101
+BI101,Biologi Sel,"Prof. Dr. Eko Susanto, M.P.",Jumat,09:20-11:00,Ruang A102
+BI101,Biologi Sel,"Prof. Dr. Eko Susanto, M.P.",Kamis,09:20-11:00,Ruang A103
+SI102,Enterprise Resource Planning,"Rina Nugroho, M.M.",Jumat,09:20-11:00,Ruang A103
+SI102,Enterprise Resource Planning,"Rina Nugroho, M.M.",Kamis,09:20-11:00,Ruang A101
+SI102,Enterprise Resource Planning,"Rina Nugroho, M.M.",Rabu,07:30-09:10,Ruang A103
+SI102,Enterprise Resource Planning,"Rina Nugroho, M.M.",Kamis,07:30-09:10,Ruang A102
+SI102,Enterprise Resource Planning,"Rina Nugroho, M.M.",Selasa,07:30-09:10,Ruang A102
+SI102,Enterprise Resource Planning,"Rina Nugroho, M.M.",Selasa,09:20-11:00,Ruang A101
+MKU104,Pendidikan Agama,"Fitri Pratama, M.Si.",Senin,07:30-09:10,Ruang A102
+MKU104,Pendidikan Agama,"Fitri Pratama, M.Si.",Kamis,07:30-09:10,Ruang A103
+MKU104,Pendidikan Agama,"Fitri Pratama, M.Si.",Rabu,07:30-09:10,Ruang A101
+MKU104,Pendidikan Agama,"Fitri Pratama, M.Si.",Jumat,13:00-14:40,Ruang A103
+MA102,Analisis Real,"Ratna Permata, M.Sc.",Selasa,07:30-09:10,Ruang A103
+MA102,Analisis Real,"Ratna Permata, M.Sc.",Kamis,11:10-12:50,Ruang A103
+MA102,Analisis Real,"Ratna Permata, M.Sc.",Senin,07:30-09:10,Ruang A103
+MA102,Analisis Real,"Ratna Permata, M.Sc.",Senin,09:20-11:00,Ruang A103
+MA102,Analisis Real,"Ratna Permata, M.Sc.",Rabu,07:30-09:10,Ruang A102
+MA102,Analisis Real,"Ratna Permata, M.Sc.",Selasa,09:20-11:00,Ruang A103
+MA102,Analisis Real,"Ratna Permata, M.Sc.",Senin,13:00-14:40,Ruang A101
+BI102,Ekologi,"Prof. Dr. Eko Susanto, M.P.",Rabu,09:20-11:00,Ruang A101
+BI102,Ekologi,"Prof. Dr. Eko Susanto, M.P.",Kamis,13:00-14:40,Ruang A101
+BI102,Ekologi,"Prof. Dr. Eko Susanto, M.P.",Selasa,09:20-11:00,Ruang A102
+BI102,Ekologi,"Prof. Dr. Eko Susanto, M.P.",Selasa,13:00-14:40,Ruang A101
+BI102,Ekologi,"Prof. Dr. Eko Susanto, M.P.",Senin,09:20-11:00,Ruang A102
+BI102,Ekologi,"Prof. Dr. Eko Susanto, M.P.",Senin,11:10-12:50,Ruang A103

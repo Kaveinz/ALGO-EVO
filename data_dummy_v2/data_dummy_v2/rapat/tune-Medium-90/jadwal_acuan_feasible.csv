@@ -1,0 +1,91 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MD101,Statistika Dasar,"Yusuf Lestari, Ph.D.",Rabu,13:00-14:40,Ruang A101
+MD101,Statistika Dasar,"Yusuf Lestari, Ph.D.",Kamis,13:00-14:40,Ruang A101
+FI101,Termodinamika,"Dr. Ayu Ramadhan, M.Sc.",Jumat,11:10-12:50,Ruang A104
+FI101,Termodinamika,"Dr. Ayu Ramadhan, M.Sc.",Jumat,13:00-14:40,Ruang A101
+FI101,Termodinamika,"Dr. Ayu Ramadhan, M.Sc.",Rabu,14:50-16:30,Ruang A101
+FI101,Termodinamika,"Dr. Ayu Ramadhan, M.Sc.",Kamis,14:50-16:30,Ruang A103
+FI101,Termodinamika,"Dr. Ayu Ramadhan, M.Sc.",Selasa,11:10-12:50,Ruang A102
+ST101,Statistika Matematika,"Hadi Utami, M.T.",Senin,13:00-14:40,Ruang A101
+ST101,Statistika Matematika,"Hadi Utami, M.T.",Kamis,14:50-16:30,Ruang A101
+ST101,Statistika Matematika,"Hadi Utami, M.T.",Rabu,13:00-14:40,Ruang A103
+MD102,Pengantar Teknologi Informasi,"Hadi Utami, M.T.",Jumat,11:10-12:50,Ruang A103
+MD102,Pengantar Teknologi Informasi,"Hadi Utami, M.T.",Kamis,11:10-12:50,Ruang A102
+MD102,Pengantar Teknologi Informasi,"Hadi Utami, M.T.",Jumat,14:50-16:30,Ruang A104
+MD102,Pengantar Teknologi Informasi,"Hadi Utami, M.T.",Jumat,13:00-14:40,Ruang A102
+BI101,Fisiologi Tumbuhan,"Prof. Dr. Dimas Saputra, M.P.",Selasa,13:00-14:40,Ruang A103
+BI101,Fisiologi Tumbuhan,"Prof. Dr. Dimas Saputra, M.P.",Senin,13:00-14:40,Ruang A103
+BI101,Fisiologi Tumbuhan,"Prof. Dr. Dimas Saputra, M.P.",Senin,07:30-09:10,Ruang A101
+BI101,Fisiologi Tumbuhan,"Prof. Dr. Dimas Saputra, M.P.",Rabu,09:20-11:00,Ruang A103
+BI101,Fisiologi Tumbuhan,"Prof. Dr. Dimas Saputra, M.P.",Rabu,14:50-16:30,Ruang A102
+BI102,Zoologi,"Prof. Dr. Dimas Saputra, M.P.",Rabu,11:10-12:50,Ruang A102
+BI102,Zoologi,"Prof. Dr. Dimas Saputra, M.P.",Jumat,13:00-14:40,Ruang A103
+BI102,Zoologi,"Prof. Dr. Dimas Saputra, M.P.",Rabu,07:30-09:10,Ruang A104
+BI102,Zoologi,"Prof. Dr. Dimas Saputra, M.P.",Selasa,14:50-16:30,Ruang A102
+BI102,Zoologi,"Prof. Dr. Dimas Saputra, M.P.",Jumat,07:30-09:10,Ruang A104
+BI102,Zoologi,"Prof. Dr. Dimas Saputra, M.P.",Jumat,11:10-12:50,Ruang A102
+BI102,Zoologi,"Prof. Dr. Dimas Saputra, M.P.",Senin,11:10-12:50,Ruang A104
+MKU101,Pendidikan Agama,"Tony Handoko, Ph.D.",Rabu,13:00-14:40,Ruang A104
+MKU101,Pendidikan Agama,"Tony Handoko, Ph.D.",Senin,07:30-09:10,Ruang A104
+MKU101,Pendidikan Agama,"Tony Handoko, Ph.D.",Jumat,09:20-11:00,Ruang A102
+MKU101,Pendidikan Agama,"Tony Handoko, Ph.D.",Kamis,11:10-12:50,Ruang A101
+MKU101,Pendidikan Agama,"Tony Handoko, Ph.D.",Senin,09:20-11:00,Ruang A101
+MKU101,Pendidikan Agama,"Tony Handoko, Ph.D.",Jumat,13:00-14:40,Ruang A104
+MKU101,Pendidikan Agama,"Tony Handoko, Ph.D.",Senin,11:10-12:50,Ruang A102
+FI102,Optika,"Dr. Ayu Ramadhan, M.Sc.",Jumat,09:20-11:00,Ruang A103
+FI102,Optika,"Dr. Ayu Ramadhan, M.Sc.",Senin,07:30-09:10,Ruang A103
+FI102,Optika,"Dr. Ayu Ramadhan, M.Sc.",Jumat,14:50-16:30,Ruang A102
+FI102,Optika,"Dr. Ayu Ramadhan, M.Sc.",Selasa,13:00-14:40,Ruang A102
+FI102,Optika,"Dr. Ayu Ramadhan, M.Sc.",Rabu,07:30-09:10,Ruang A101
+FI102,Optika,"Dr. Ayu Ramadhan, M.Sc.",Selasa,07:30-09:10,Ruang A102
+FI102,Optika,"Dr. Ayu Ramadhan, M.Sc.",Senin,14:50-16:30,Ruang A104
+IF101,Struktur Data,"Hadi Utami, M.T.",Senin,14:50-16:30,Ruang A102
+IF101,Struktur Data,"Hadi Utami, M.T.",Selasa,11:10-12:50,Ruang A101
+IF101,Struktur Data,"Hadi Utami, M.T.",Senin,09:20-11:00,Ruang A103
+IF101,Struktur Data,"Hadi Utami, M.T.",Selasa,09:20-11:00,Ruang A101
+IF101,Struktur Data,"Hadi Utami, M.T.",Rabu,07:30-09:10,Ruang A103
+IF101,Struktur Data,"Hadi Utami, M.T.",Kamis,07:30-09:10,Ruang A104
+ST102,Statistika Bayesian,"Hadi Utami, M.T.",Selasa,14:50-16:30,Ruang A101
+ST102,Statistika Bayesian,"Hadi Utami, M.T.",Jumat,09:20-11:00,Ruang A101
+ST103,Rancangan Percobaan,"Tony Handoko, Ph.D.",Kamis,07:30-09:10,Ruang A101
+ST103,Rancangan Percobaan,"Tony Handoko, Ph.D.",Rabu,09:20-11:00,Ruang A101
+ST103,Rancangan Percobaan,"Tony Handoko, Ph.D.",Selasa,09:20-11:00,Ruang A103
+ST103,Rancangan Percobaan,"Tony Handoko, Ph.D.",Jumat,14:50-16:30,Ruang A101
+IF102,Pengantar Data Science,"Hadi Utami, M.T.",Rabu,14:50-16:30,Ruang A103
+IF102,Pengantar Data Science,"Hadi Utami, M.T.",Kamis,09:20-11:00,Ruang A102
+MKU102,Bahasa Indonesia,"Dr. Eko Santoso, M.M.",Jumat,11:10-12:50,Ruang A101
+MKU102,Bahasa Indonesia,"Dr. Eko Santoso, M.M.",Senin,11:10-12:50,Ruang A101
+MKU102,Bahasa Indonesia,"Dr. Eko Santoso, M.M.",Senin,14:50-16:30,Ruang A103
+MKU102,Bahasa Indonesia,"Dr. Eko Santoso, M.M.",Selasa,07:30-09:10,Ruang A103
+MKU102,Bahasa Indonesia,"Dr. Eko Santoso, M.M.",Kamis,11:10-12:50,Ruang A104
+FI103,Fisika Inti,"Dr. Ayu Ramadhan, M.Sc.",Senin,13:00-14:40,Ruang A104
+FI103,Fisika Inti,"Dr. Ayu Ramadhan, M.Sc.",Jumat,07:30-09:10,Ruang A103
+FI103,Fisika Inti,"Dr. Ayu Ramadhan, M.Sc.",Kamis,07:30-09:10,Ruang A103
+SI101,Sistem Informasi Manajemen,"Dr. Eko Santoso, M.M.",Kamis,09:20-11:00,Ruang A101
+SI101,Sistem Informasi Manajemen,"Dr. Eko Santoso, M.M.",Rabu,09:20-11:00,Ruang A102
+SI101,Sistem Informasi Manajemen,"Dr. Eko Santoso, M.M.",Senin,09:20-11:00,Ruang A104
+SI101,Sistem Informasi Manajemen,"Dr. Eko Santoso, M.M.",Jumat,07:30-09:10,Ruang A102
+SI101,Sistem Informasi Manajemen,"Dr. Eko Santoso, M.M.",Selasa,09:20-11:00,Ruang A102
+SI101,Sistem Informasi Manajemen,"Dr. Eko Santoso, M.M.",Selasa,14:50-16:30,Ruang A104
+MKU103,Kuliah Kerja Nyata,"Dewi Rahayu, Ph.D.",Kamis,11:10-12:50,Ruang A103
+MKU103,Kuliah Kerja Nyata,"Dewi Rahayu, Ph.D.",Jumat,14:50-16:30,Ruang A103
+MKU103,Kuliah Kerja Nyata,"Dewi Rahayu, Ph.D.",Kamis,13:00-14:40,Ruang A102
+MKU103,Kuliah Kerja Nyata,"Dewi Rahayu, Ph.D.",Jumat,07:30-09:10,Ruang A101
+MKU103,Kuliah Kerja Nyata,"Dewi Rahayu, Ph.D.",Selasa,11:10-12:50,Ruang A104
+IF103,Kecerdasan Buatan,"Yusuf Lestari, Ph.D.",Selasa,14:50-16:30,Ruang A103
+IF103,Kecerdasan Buatan,"Yusuf Lestari, Ph.D.",Senin,11:10-12:50,Ruang A103
+IF103,Kecerdasan Buatan,"Yusuf Lestari, Ph.D.",Kamis,14:50-16:30,Ruang A102
+ST104,Metode Survei,"Tony Handoko, Ph.D.",Rabu,07:30-09:10,Ruang A102
+ST104,Metode Survei,"Tony Handoko, Ph.D.",Rabu,14:50-16:30,Ruang A104
+ST104,Metode Survei,"Tony Handoko, Ph.D.",Selasa,07:30-09:10,Ruang A101
+SI102,Pemodelan Proses Bisnis,"Dewi Rahayu, Ph.D.",Kamis,14:50-16:30,Ruang A104
+SI102,Pemodelan Proses Bisnis,"Dewi Rahayu, Ph.D.",Rabu,13:00-14:40,Ruang A102
+SI102,Pemodelan Proses Bisnis,"Dewi Rahayu, Ph.D.",Senin,07:30-09:10,Ruang A102
+SI102,Pemodelan Proses Bisnis,"Dewi Rahayu, Ph.D.",Selasa,07:30-09:10,Ruang A104
+SI102,Pemodelan Proses Bisnis,"Dewi Rahayu, Ph.D.",Rabu,11:10-12:50,Ruang A101
+MKU104,Kewarganegaraan,"Yusuf Lestari, Ph.D.",Senin,09:20-11:00,Ruang A102
+MKU104,Kewarganegaraan,"Yusuf Lestari, Ph.D.",Kamis,07:30-09:10,Ruang A102
+MKU104,Kewarganegaraan,"Yusuf Lestari, Ph.D.",Selasa,13:00-14:40,Ruang A104
+MKU104,Kewarganegaraan,"Yusuf Lestari, Ph.D.",Jumat,09:20-11:00,Ruang A104
+MKU104,Kewarganegaraan,"Yusuf Lestari, Ph.D.",Selasa,11:10-12:50,Ruang A103
+MKU104,Kewarganegaraan,"Yusuf Lestari, Ph.D.",Rabu,11:10-12:50,Ruang A103

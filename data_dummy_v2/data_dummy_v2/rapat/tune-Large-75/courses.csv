@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Bahasa Inggris,Mata Kuliah Dasar,D008,"Dr. Citra Permata, M.Si.",2,42,1
+SI101,Enterprise Resource Planning,Sistem Informasi,D006,"Dr. Budi Setiawan, M.Sc.",4,22,3
+KI101,Kimia Polimer,Kimia,D009,"Dr. Dewi Hidayat, M.Sc.",5,35,2
+BI101,Botani,Biologi,D004,"Rina Maharani, Ph.D.",6,18,4
+IF101,Pengolahan Citra Digital,Teknik Informatika,D003,"Dr. Lestari Permata, M.T.",5,23,4
+MD102,Matematika Dasar,Mata Kuliah Dasar,D004,"Rina Maharani, Ph.D.",2,43,2
+FI101,Fisika Inti,Fisika,D002,"Dr. Fitri Ramadhan, M.Sc.",3,28,2
+IF102,Machine Learning,Teknik Informatika,D003,"Dr. Lestari Permata, M.T.",5,27,5
+ST101,Analisis Multivariat,Statistika,D001,"Prof. Dr. Budi Kurniawan, Ph.D.",7,24,5
+MD103,Statistika Dasar,Mata Kuliah Dasar,D004,"Rina Maharani, Ph.D.",2,46,2
+MA101,Optimisasi,Matematika,D008,"Dr. Citra Permata, M.Si.",5,56,3
+SI102,Tata Kelola TI,Sistem Informasi,D007,"Andi Utami, Ph.D.",4,55,3
+FI102,Fisika Komputasi,Fisika,D002,"Dr. Fitri Ramadhan, M.Sc.",4,48,4
+BI102,Biologi Molekuler,Biologi,D004,"Rina Maharani, Ph.D.",3,48,2
+ST102,Deret Waktu,Statistika,D001,"Prof. Dr. Budi Kurniawan, Ph.D.",4,27,3
+BI103,Biologi Sel,Biologi,D004,"Rina Maharani, Ph.D.",3,37,2
+KI102,Kimia Material,Kimia,D002,"Dr. Fitri Ramadhan, M.Sc.",4,50,2
+FI103,Fisika Kuantum,Fisika,D005,"Sri Purnama, M.Si.",4,48,2
+MD104,Fisika Dasar,Mata Kuliah Dasar,D005,"Sri Purnama, M.Si.",3,16,3
+MD105,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D005,"Sri Purnama, M.Si.",2,29,1
+SI103,Pemodelan Proses Bisnis,Sistem Informasi,D007,"Andi Utami, Ph.D.",3,17,2
+SI104,Manajemen Proyek TI,Sistem Informasi,D006,"Dr. Budi Setiawan, M.Sc.",3,18,3
+MKU101,Kuliah Kerja Nyata,Mata Kuliah Umum,D005,"Sri Purnama, M.Si.",6,25,3
+ST103,Komputasi Statistik,Statistika,D001,"Prof. Dr. Budi Kurniawan, Ph.D.",3,58,3
+MA102,Kalkulus II,Matematika,D006,"Dr. Budi Setiawan, M.Sc.",6,55,3
+MD106,Biologi Dasar,Mata Kuliah Dasar,D005,"Sri Purnama, M.Si.",4,26,3
+MD107,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D003,"Dr. Lestari Permata, M.T.",2,39,1
+FI104,Elektromagnetika,Fisika,D002,"Dr. Fitri Ramadhan, M.Sc.",3,59,3
+MD108,Logika dan Himpunan,Mata Kuliah Dasar,D001,"Prof. Dr. Budi Kurniawan, Ph.D.",2,46,2
+FI105,Termodinamika,Fisika,D002,"Dr. Fitri Ramadhan, M.Sc.",3,22,1

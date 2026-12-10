@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D001,"Dr. Ayu Wijaya, Ph.D.",2,21,2
+MD102,Fisika Dasar,Mata Kuliah Dasar,D001,"Dr. Ayu Wijaya, Ph.D.",2,28,1
+MD103,Statistika Dasar,Mata Kuliah Dasar,D001,"Dr. Ayu Wijaya, Ph.D.",2,47,1
+ST101,Analisis Regresi,Statistika,D003,"Dr. Ayu Saputra, Ph.D.",3,41,1
+MA101,Analisis Real,Matematika,D004,"Dewi Kusuma, M.Si.",2,32,2
+BI101,Mikrobiologi,Biologi,D006,"Dr. Joko Handoko, M.Si.",6,34,5
+MA102,Teori Graf,Matematika,D002,"Dr. Rudi Firmansyah, M.Si.",4,52,4
+ST102,Analisis Multivariat,Statistika,D005,"Budi Santoso, M.Stat.",5,24,2
+MD104,Bahasa Inggris,Mata Kuliah Dasar,D003,"Dr. Ayu Saputra, Ph.D.",3,49,3
+SI101,Analisis dan Perancangan Sistem,Sistem Informasi,D004,"Dewi Kusuma, M.Si.",4,26,3
+ST103,Deret Waktu,Statistika,D002,"Dr. Rudi Firmansyah, M.Si.",2,60,2
+MD105,Logika dan Himpunan,Mata Kuliah Dasar,D001,"Dr. Ayu Wijaya, Ph.D.",2,29,1
+MD106,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D005,"Budi Santoso, M.Stat.",2,58,2
+MA103,Kalkulus I,Matematika,D004,"Dewi Kusuma, M.Si.",3,56,2
+MD107,Algoritma Dasar,Mata Kuliah Dasar,D004,"Dewi Kusuma, M.Si.",3,38,2
+MD108,Kimia Dasar,Mata Kuliah Dasar,D001,"Dr. Ayu Wijaya, Ph.D.",3,52,1
+MD109,Biologi Dasar,Mata Kuliah Dasar,D002,"Dr. Rudi Firmansyah, M.Si.",2,42,2
+KI101,Kimia Polimer,Kimia,D001,"Dr. Ayu Wijaya, Ph.D.",4,45,4
+SI102,Basis Data Lanjut,Sistem Informasi,D003,"Dr. Ayu Saputra, Ph.D.",3,57,3
+MD110,Matematika Dasar,Mata Kuliah Dasar,D002,"Dr. Rudi Firmansyah, M.Si.",3,16,3

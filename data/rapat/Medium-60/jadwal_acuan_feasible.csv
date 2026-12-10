@@ -1,0 +1,61 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MD101,Ilmu Pengetahuan Alam Dasar,"Dr. Ayu Wijaya, Ph.D.",Selasa,11:10-12:50,Ruang A101
+MD101,Ilmu Pengetahuan Alam Dasar,"Dr. Ayu Wijaya, Ph.D.",Kamis,13:00-14:40,Ruang A104
+BI101,Mikrobiologi,"Dr. Ayu Wijaya, Ph.D.",Rabu,07:30-09:10,Ruang A102
+BI101,Mikrobiologi,"Dr. Ayu Wijaya, Ph.D.",Rabu,11:10-12:50,Ruang A101
+SI101,Analisis dan Perancangan Sistem,"Dr. Rudi Firmansyah, M.Si.",Senin,14:50-16:30,Ruang A101
+SI101,Analisis dan Perancangan Sistem,"Dr. Rudi Firmansyah, M.Si.",Selasa,13:00-14:40,Ruang A104
+BI102,Ekologi,"Dr. Ayu Saputra, Ph.D.",Senin,11:10-12:50,Ruang A101
+BI102,Ekologi,"Dr. Ayu Saputra, Ph.D.",Selasa,09:20-11:00,Ruang A101
+BI102,Ekologi,"Dr. Ayu Saputra, Ph.D.",Jumat,09:20-11:00,Ruang A104
+ST101,Deret Waktu,"Budi Santoso, M.Stat.",Rabu,13:00-14:40,Ruang A102
+ST101,Deret Waktu,"Budi Santoso, M.Stat.",Jumat,13:00-14:40,Ruang A103
+MA101,Aljabar Linear,"Dr. Tony Setiawan, M.Sc.",Senin,07:30-09:10,Ruang A104
+MA101,Aljabar Linear,"Dr. Tony Setiawan, M.Sc.",Selasa,13:00-14:40,Ruang A103
+MA101,Aljabar Linear,"Dr. Tony Setiawan, M.Sc.",Senin,13:00-14:40,Ruang A104
+MA101,Aljabar Linear,"Dr. Tony Setiawan, M.Sc.",Jumat,09:20-11:00,Ruang A103
+MA101,Aljabar Linear,"Dr. Tony Setiawan, M.Sc.",Selasa,11:10-12:50,Ruang A104
+MA101,Aljabar Linear,"Dr. Tony Setiawan, M.Sc.",Jumat,07:30-09:10,Ruang A101
+KI101,Kimia Lingkungan,"Dewi Kusuma, M.Si.",Senin,13:00-14:40,Ruang A102
+KI101,Kimia Lingkungan,"Dewi Kusuma, M.Si.",Kamis,07:30-09:10,Ruang A103
+KI101,Kimia Lingkungan,"Dewi Kusuma, M.Si.",Jumat,09:20-11:00,Ruang A101
+KI101,Kimia Lingkungan,"Dewi Kusuma, M.Si.",Senin,11:10-12:50,Ruang A103
+BI103,Biokimia,"Dr. Ayu Saputra, Ph.D.",Kamis,14:50-16:30,Ruang A102
+BI103,Biokimia,"Dr. Ayu Saputra, Ph.D.",Selasa,07:30-09:10,Ruang A103
+BI103,Biokimia,"Dr. Ayu Saputra, Ph.D.",Senin,13:00-14:40,Ruang A101
+BI103,Biokimia,"Dr. Ayu Saputra, Ph.D.",Kamis,07:30-09:10,Ruang A102
+BI103,Biokimia,"Dr. Ayu Saputra, Ph.D.",Jumat,13:00-14:40,Ruang A101
+BI104,Biologi Molekuler,"Dr. Ayu Saputra, Ph.D.",Senin,14:50-16:30,Ruang A102
+BI104,Biologi Molekuler,"Dr. Ayu Saputra, Ph.D.",Rabu,09:20-11:00,Ruang A102
+BI104,Biologi Molekuler,"Dr. Ayu Saputra, Ph.D.",Kamis,13:00-14:40,Ruang A103
+ST102,Statistika Matematika,"Budi Santoso, M.Stat.",Kamis,07:30-09:10,Ruang A101
+ST102,Statistika Matematika,"Budi Santoso, M.Stat.",Jumat,07:30-09:10,Ruang A102
+ST102,Statistika Matematika,"Budi Santoso, M.Stat.",Kamis,09:20-11:00,Ruang A101
+ST102,Statistika Matematika,"Budi Santoso, M.Stat.",Selasa,09:20-11:00,Ruang A103
+MA102,Persamaan Diferensial,"Dr. Rudi Firmansyah, M.Si.",Kamis,11:10-12:50,Ruang A102
+MA102,Persamaan Diferensial,"Dr. Rudi Firmansyah, M.Si.",Kamis,13:00-14:40,Ruang A101
+BI105,Zoologi,"Dr. Ayu Wijaya, Ph.D.",Rabu,14:50-16:30,Ruang A104
+BI105,Zoologi,"Dr. Ayu Wijaya, Ph.D.",Kamis,11:10-12:50,Ruang A104
+MD102,Pengantar Teknologi Informasi,"Dewi Kusuma, M.Si.",Kamis,09:20-11:00,Ruang A102
+MD102,Pengantar Teknologi Informasi,"Dewi Kusuma, M.Si.",Rabu,11:10-12:50,Ruang A103
+MD103,Matematika Dasar,"Dr. Ayu Wijaya, Ph.D.",Selasa,14:50-16:30,Ruang A104
+MD103,Matematika Dasar,"Dr. Ayu Wijaya, Ph.D.",Rabu,09:20-11:00,Ruang A103
+MD103,Matematika Dasar,"Dr. Ayu Wijaya, Ph.D.",Jumat,14:50-16:30,Ruang A104
+MD104,Logika dan Himpunan,"Dewi Kusuma, M.Si.",Selasa,13:00-14:40,Ruang A102
+MD104,Logika dan Himpunan,"Dewi Kusuma, M.Si.",Kamis,14:50-16:30,Ruang A104
+MD104,Logika dan Himpunan,"Dewi Kusuma, M.Si.",Kamis,11:10-12:50,Ruang A101
+MD105,Biologi Dasar,"Budi Santoso, M.Stat.",Jumat,11:10-12:50,Ruang A102
+MD105,Biologi Dasar,"Budi Santoso, M.Stat.",Senin,13:00-14:40,Ruang A103
+MD105,Biologi Dasar,"Budi Santoso, M.Stat.",Selasa,07:30-09:10,Ruang A104
+ST103,Analisis Data Kategorik,"Dr. Rudi Firmansyah, M.Si.",Rabu,09:20-11:00,Ruang A101
+ST103,Analisis Data Kategorik,"Dr. Rudi Firmansyah, M.Si.",Senin,07:30-09:10,Ruang A102
+SI102,Business Intelligence,"Dr. Joko Handoko, M.Kom.",Jumat,07:30-09:10,Ruang A104
+SI102,Business Intelligence,"Dr. Joko Handoko, M.Kom.",Kamis,07:30-09:10,Ruang A104
+SI102,Business Intelligence,"Dr. Joko Handoko, M.Kom.",Senin,07:30-09:10,Ruang A101
+SI102,Business Intelligence,"Dr. Joko Handoko, M.Kom.",Selasa,14:50-16:30,Ruang A101
+MA103,Analisis Real,"Dr. Rudi Firmansyah, M.Si.",Kamis,14:50-16:30,Ruang A101
+MA103,Analisis Real,"Dr. Rudi Firmansyah, M.Si.",Rabu,13:00-14:40,Ruang A101
+MA103,Analisis Real,"Dr. Rudi Firmansyah, M.Si.",Senin,09:20-11:00,Ruang A101
+MD106,Kimia Dasar,"Dewi Kusuma, M.Si.",Rabu,07:30-09:10,Ruang A101
+MD106,Kimia Dasar,"Dewi Kusuma, M.Si.",Selasa,09:20-11:00,Ruang A102
+MD106,Kimia Dasar,"Dewi Kusuma, M.Si.",Rabu,13:00-14:40,Ruang A104

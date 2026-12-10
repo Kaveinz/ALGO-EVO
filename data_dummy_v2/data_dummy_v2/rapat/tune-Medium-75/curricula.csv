@@ -1,0 +1,22 @@
+curriculum_id,curriculum_name,course_id,course_name
+FI-S5,Fisika - Semester 5,FI102,Fisika Kuantum
+FI-S5,Fisika - Semester 5,FI103,Fisika Modern
+FI-S5,Fisika - Semester 5,FI104,Mekanika
+FI-S5,Fisika - Semester 5,FI101,Fisika Komputasi
+FI-S5,Fisika - Semester 5,MD103,Logika dan Himpunan
+MA-S3,Matematika - Semester 3,MA102,Analisis Real
+MA-S3,Matematika - Semester 3,MA101,Matematika Diskrit
+MA-S3,Matematika - Semester 3,MA104,Metode Numerik
+MA-S3,Matematika - Semester 3,MA103,Kalkulus I
+MA-S3,Matematika - Semester 3,MD103,Logika dan Himpunan
+IF-S3,Teknik Informatika - Semester 3,IF101,Rekayasa Perangkat Lunak
+IF-S3,Teknik Informatika - Semester 3,MD104,Ilmu Pengetahuan Alam Dasar
+IF-S3,Teknik Informatika - Semester 3,MD102,Algoritma Dasar
+IF-S3,Teknik Informatika - Semester 3,IF102,Interaksi Manusia dan Komputer
+BI-S7,Biologi - Semester 7,BI102,Bioinformatika
+BI-S7,Biologi - Semester 7,MD101,Biologi Dasar
+BI-S7,Biologi - Semester 7,BI101,Zoologi
+BI-S7,Biologi - Semester 7,MD104,Ilmu Pengetahuan Alam Dasar
+KI-S1,Kimia - Semester 1,KI101,Kimia Organik
+KI-S1,Kimia - Semester 1,MD102,Algoritma Dasar
+KI-S1,Kimia - Semester 1,MD101,Biologi Dasar

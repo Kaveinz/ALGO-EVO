@@ -1,0 +1,2 @@
+instance_name,days,periods_per_day,n_courses,n_rooms,n_curricula,total_lectures,utilization
+tune-Large-90,5,6,30,5,7,135,0.9

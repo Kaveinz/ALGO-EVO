@@ -1,0 +1,40 @@
+curriculum_id,curriculum_name,course_id,course_name
+BI-S1,Biologi - Semester 1,MD103,Statistika Dasar
+BI-S1,Biologi - Semester 1,BI101,Botani
+BI-S1,Biologi - Semester 1,BI103,Biologi Sel
+BI-S1,Biologi - Semester 1,BI102,Biologi Molekuler
+BI-S1,Biologi - Semester 1,MD107,Pengantar Teknologi Informasi
+BI-S1,Biologi - Semester 1,MD108,Logika dan Himpunan
+BI-S1,Biologi - Semester 1,MD101,Bahasa Inggris
+BI-S1,Biologi - Semester 1,MD102,Matematika Dasar
+SI-S7,Sistem Informasi - Semester 7,MD104,Fisika Dasar
+SI-S7,Sistem Informasi - Semester 7,SI102,Tata Kelola TI
+SI-S7,Sistem Informasi - Semester 7,SI103,Pemodelan Proses Bisnis
+SI-S7,Sistem Informasi - Semester 7,SI104,Manajemen Proyek TI
+SI-S7,Sistem Informasi - Semester 7,SI101,Enterprise Resource Planning
+MA-S3,Matematika - Semester 3,MA101,Optimisasi
+MA-S3,Matematika - Semester 3,MD105,Ilmu Pengetahuan Alam Dasar
+MA-S3,Matematika - Semester 3,MA102,Kalkulus II
+MA-S3,Matematika - Semester 3,MD106,Biologi Dasar
+ST-S3,Statistika - Semester 3,ST101,Analisis Multivariat
+ST-S3,Statistika - Semester 3,ST103,Komputasi Statistik
+ST-S3,Statistika - Semester 3,ST102,Deret Waktu
+ST-S3,Statistika - Semester 3,MD103,Statistika Dasar
+ST-S3,Statistika - Semester 3,MD108,Logika dan Himpunan
+FI-S5,Fisika - Semester 5,FI102,Fisika Komputasi
+FI-S5,Fisika - Semester 5,FI103,Fisika Kuantum
+FI-S5,Fisika - Semester 5,FI101,Fisika Inti
+FI-S5,Fisika - Semester 5,FI105,Termodinamika
+FI-S5,Fisika - Semester 5,FI104,Elektromagnetika
+KI-S3,Kimia - Semester 3,KI102,Kimia Material
+KI-S3,Kimia - Semester 3,KI101,Kimia Polimer
+KI-S3,Kimia - Semester 3,MD106,Biologi Dasar
+KI-S3,Kimia - Semester 3,MD105,Ilmu Pengetahuan Alam Dasar
+KI-S3,Kimia - Semester 3,MD104,Fisika Dasar
+IF-S7,Teknik Informatika - Semester 7,IF101,Pengolahan Citra Digital
+IF-S7,Teknik Informatika - Semester 7,IF102,Machine Learning
+IF-S7,Teknik Informatika - Semester 7,MD107,Pengantar Teknologi Informasi
+IF-S7,Teknik Informatika - Semester 7,MD102,Matematika Dasar
+IF-S7,Teknik Informatika - Semester 7,MD101,Bahasa Inggris
+IF-S7,Teknik Informatika - Semester 7,MD105,Ilmu Pengetahuan Alam Dasar
+IF-S7,Teknik Informatika - Semester 7,MD108,Logika dan Himpunan

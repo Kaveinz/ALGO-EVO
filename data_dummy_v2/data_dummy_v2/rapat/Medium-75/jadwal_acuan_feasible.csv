@@ -1,0 +1,76 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MD101,Ilmu Pengetahuan Alam Dasar,"Agus Maharani, M.Kom.",Kamis,09:20-11:00,Ruang A102
+MD101,Ilmu Pengetahuan Alam Dasar,"Agus Maharani, M.Kom.",Jumat,07:30-09:10,Ruang A104
+MD102,Algoritma Dasar,"Agus Maharani, M.Kom.",Selasa,14:50-16:30,Ruang A101
+MD102,Algoritma Dasar,"Agus Maharani, M.Kom.",Jumat,14:50-16:30,Ruang A103
+KI101,Kimia Polimer,"Dr. Hadi Saputra, Ph.D.",Senin,11:10-12:50,Ruang A104
+KI101,Kimia Polimer,"Dr. Hadi Saputra, Ph.D.",Senin,14:50-16:30,Ruang A102
+KI101,Kimia Polimer,"Dr. Hadi Saputra, Ph.D.",Kamis,14:50-16:30,Ruang A103
+SI101,Tata Kelola TI,"Ratna Utami, M.M.",Rabu,11:10-12:50,Ruang A101
+SI101,Tata Kelola TI,"Ratna Utami, M.M.",Rabu,13:00-14:40,Ruang A103
+SI101,Tata Kelola TI,"Ratna Utami, M.M.",Kamis,09:20-11:00,Ruang A104
+SI101,Tata Kelola TI,"Ratna Utami, M.M.",Senin,14:50-16:30,Ruang A104
+KI102,Kimia Organik,"Dr. Rina Kurniawan, M.Si.",Jumat,11:10-12:50,Ruang A101
+KI102,Kimia Organik,"Dr. Rina Kurniawan, M.Si.",Selasa,11:10-12:50,Ruang A103
+KI102,Kimia Organik,"Dr. Rina Kurniawan, M.Si.",Jumat,13:00-14:40,Ruang A104
+MD103,Logika dan Himpunan,"Dr. Sri Hidayat, M.Si.",Kamis,14:50-16:30,Ruang A101
+MD103,Logika dan Himpunan,"Dr. Sri Hidayat, M.Si.",Kamis,13:00-14:40,Ruang A101
+ST101,Metode Survei,"Ratna Utami, M.M.",Senin,07:30-09:10,Ruang A102
+ST101,Metode Survei,"Ratna Utami, M.M.",Kamis,14:50-16:30,Ruang A102
+ST101,Metode Survei,"Ratna Utami, M.M.",Selasa,11:10-12:50,Ruang A101
+IF101,Basis Data,"Agus Maharani, M.Kom.",Rabu,13:00-14:40,Ruang A101
+IF101,Basis Data,"Agus Maharani, M.Kom.",Jumat,11:10-12:50,Ruang A102
+IF101,Basis Data,"Agus Maharani, M.Kom.",Rabu,11:10-12:50,Ruang A103
+ST102,Statistika Matematika,"Dr. Sri Hidayat, M.Si.",Rabu,13:00-14:40,Ruang A102
+ST102,Statistika Matematika,"Dr. Sri Hidayat, M.Si.",Jumat,09:20-11:00,Ruang A104
+ST102,Statistika Matematika,"Dr. Sri Hidayat, M.Si.",Selasa,13:00-14:40,Ruang A101
+ST102,Statistika Matematika,"Dr. Sri Hidayat, M.Si.",Selasa,07:30-09:10,Ruang A102
+MA101,Metode Numerik,"Dr. Indah Firmansyah, M.Sc.",Kamis,13:00-14:40,Ruang A102
+MA101,Metode Numerik,"Dr. Indah Firmansyah, M.Sc.",Jumat,09:20-11:00,Ruang A101
+MA101,Metode Numerik,"Dr. Indah Firmansyah, M.Sc.",Senin,07:30-09:10,Ruang A101
+MA101,Metode Numerik,"Dr. Indah Firmansyah, M.Sc.",Kamis,09:20-11:00,Ruang A101
+MA101,Metode Numerik,"Dr. Indah Firmansyah, M.Sc.",Senin,11:10-12:50,Ruang A102
+MA101,Metode Numerik,"Dr. Indah Firmansyah, M.Sc.",Rabu,09:20-11:00,Ruang A103
+MA101,Metode Numerik,"Dr. Indah Firmansyah, M.Sc.",Senin,14:50-16:30,Ruang A103
+MA102,Pemodelan Matematika,"Dr. Sri Hidayat, M.Si.",Jumat,14:50-16:30,Ruang A104
+MA102,Pemodelan Matematika,"Dr. Sri Hidayat, M.Si.",Rabu,11:10-12:50,Ruang A102
+MA102,Pemodelan Matematika,"Dr. Sri Hidayat, M.Si.",Kamis,11:10-12:50,Ruang A104
+MA102,Pemodelan Matematika,"Dr. Sri Hidayat, M.Si.",Jumat,13:00-14:40,Ruang A103
+MA102,Pemodelan Matematika,"Dr. Sri Hidayat, M.Si.",Jumat,07:30-09:10,Ruang A102
+MA102,Pemodelan Matematika,"Dr. Sri Hidayat, M.Si.",Senin,09:20-11:00,Ruang A104
+SI102,Penambangan Data,"Ratna Utami, M.M.",Selasa,13:00-14:40,Ruang A102
+SI102,Penambangan Data,"Ratna Utami, M.M.",Selasa,07:30-09:10,Ruang A104
+SI102,Penambangan Data,"Ratna Utami, M.M.",Jumat,11:10-12:50,Ruang A103
+MKU101,Penulisan Ilmiah,"Dr. Rina Kurniawan, M.Si.",Kamis,14:50-16:30,Ruang A104
+MKU101,Penulisan Ilmiah,"Dr. Rina Kurniawan, M.Si.",Jumat,14:50-16:30,Ruang A101
+MKU101,Penulisan Ilmiah,"Dr. Rina Kurniawan, M.Si.",Jumat,07:30-09:10,Ruang A101
+MKU101,Penulisan Ilmiah,"Dr. Rina Kurniawan, M.Si.",Rabu,09:20-11:00,Ruang A104
+IF102,Pengantar Data Science,"Dr. Fajar Permata, Ph.D.",Senin,09:20-11:00,Ruang A103
+IF102,Pengantar Data Science,"Dr. Fajar Permata, Ph.D.",Rabu,14:50-16:30,Ruang A104
+IF102,Pengantar Data Science,"Dr. Fajar Permata, Ph.D.",Jumat,07:30-09:10,Ruang A103
+IF102,Pengantar Data Science,"Dr. Fajar Permata, Ph.D.",Selasa,07:30-09:10,Ruang A101
+IF102,Pengantar Data Science,"Dr. Fajar Permata, Ph.D.",Selasa,13:00-14:40,Ruang A104
+IF102,Pengantar Data Science,"Dr. Fajar Permata, Ph.D.",Rabu,09:20-11:00,Ruang A102
+IF102,Pengantar Data Science,"Dr. Fajar Permata, Ph.D.",Kamis,09:20-11:00,Ruang A103
+KI103,Kimia Lingkungan,"Dr. Rina Kurniawan, M.Si.",Selasa,07:30-09:10,Ruang A103
+KI103,Kimia Lingkungan,"Dr. Rina Kurniawan, M.Si.",Senin,07:30-09:10,Ruang A104
+KI103,Kimia Lingkungan,"Dr. Rina Kurniawan, M.Si.",Selasa,09:20-11:00,Ruang A101
+KI103,Kimia Lingkungan,"Dr. Rina Kurniawan, M.Si.",Rabu,11:10-12:50,Ruang A104
+KI103,Kimia Lingkungan,"Dr. Rina Kurniawan, M.Si.",Senin,09:20-11:00,Ruang A102
+KI104,Kimia Analitik,"Dr. Rina Kurniawan, M.Si.",Selasa,14:50-16:30,Ruang A102
+KI104,Kimia Analitik,"Dr. Rina Kurniawan, M.Si.",Senin,13:00-14:40,Ruang A103
+KI104,Kimia Analitik,"Dr. Rina Kurniawan, M.Si.",Rabu,14:50-16:30,Ruang A103
+KI104,Kimia Analitik,"Dr. Rina Kurniawan, M.Si.",Kamis,11:10-12:50,Ruang A102
+ST103,Probabilitas,"Ratna Utami, M.M.",Senin,13:00-14:40,Ruang A101
+ST103,Probabilitas,"Ratna Utami, M.M.",Selasa,14:50-16:30,Ruang A103
+ST103,Probabilitas,"Ratna Utami, M.M.",Jumat,14:50-16:30,Ruang A102
+ST103,Probabilitas,"Ratna Utami, M.M.",Kamis,13:00-14:40,Ruang A103
+MD104,Kimia Dasar,"Dr. Sri Hidayat, M.Si.",Jumat,11:10-12:50,Ruang A104
+MD104,Kimia Dasar,"Dr. Sri Hidayat, M.Si.",Rabu,14:50-16:30,Ruang A102
+MD104,Kimia Dasar,"Dr. Sri Hidayat, M.Si.",Selasa,09:20-11:00,Ruang A102
+MD104,Kimia Dasar,"Dr. Sri Hidayat, M.Si.",Rabu,07:30-09:10,Ruang A104
+KI105,Biokimia Dasar,"Dr. Rina Kurniawan, M.Si.",Jumat,09:20-11:00,Ruang A103
+KI105,Biokimia Dasar,"Dr. Rina Kurniawan, M.Si.",Kamis,13:00-14:40,Ruang A104
+MKU102,Etika Profesi,"Agus Maharani, M.Kom.",Selasa,09:20-11:00,Ruang A103
+MKU102,Etika Profesi,"Agus Maharani, M.Kom.",Selasa,13:00-14:40,Ruang A103
+MKU102,Etika Profesi,"Agus Maharani, M.Kom.",Jumat,13:00-14:40,Ruang A102

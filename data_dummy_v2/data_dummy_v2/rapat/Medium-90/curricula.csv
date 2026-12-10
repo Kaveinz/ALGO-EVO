@@ -1,0 +1,21 @@
+curriculum_id,curriculum_name,course_id,course_name
+BI-S7,Biologi - Semester 7,BI103,Biokimia
+BI-S7,Biologi - Semester 7,BI102,Biologi Molekuler
+BI-S7,Biologi - Semester 7,BI101,Mikrobiologi
+BI-S7,Biologi - Semester 7,MD101,Fisika Dasar
+MA-S3,Matematika - Semester 3,MA102,Metode Numerik
+MA-S3,Matematika - Semester 3,MA101,Aljabar Linear
+MA-S3,Matematika - Semester 3,MA103,Kalkulus I
+ST-S3,Statistika - Semester 3,ST103,Metode Survei
+ST-S3,Statistika - Semester 3,ST102,Deret Waktu
+ST-S3,Statistika - Semester 3,ST101,Statistika Nonparametrik
+ST-S3,Statistika - Semester 3,MD102,Algoritma Dasar
+KI-S5,Kimia - Semester 5,KI103,Kimia Material
+KI-S5,Kimia - Semester 5,KI102,Kimia Analitik
+KI-S5,Kimia - Semester 5,KI101,Kimia Organik
+KI-S5,Kimia - Semester 5,MD101,Fisika Dasar
+FI-S5,Fisika - Semester 5,FI104,Fisika Zat Padat
+FI-S5,Fisika - Semester 5,FI101,Fisika Inti
+FI-S5,Fisika - Semester 5,FI103,Mekanika
+FI-S5,Fisika - Semester 5,FI102,Elektromagnetika
+FI-S5,Fisika - Semester 5,MD102,Algoritma Dasar

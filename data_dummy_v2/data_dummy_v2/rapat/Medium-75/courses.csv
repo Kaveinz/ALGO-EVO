@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D003,"Agus Maharani, M.Kom.",2,56,1
+MD102,Algoritma Dasar,Mata Kuliah Dasar,D003,"Agus Maharani, M.Kom.",2,56,1
+KI101,Kimia Polimer,Kimia,D006,"Dr. Hadi Saputra, Ph.D.",3,59,1
+SI101,Tata Kelola TI,Sistem Informasi,D004,"Ratna Utami, M.M.",4,38,2
+KI102,Kimia Organik,Kimia,D002,"Dr. Rina Kurniawan, M.Si.",3,33,3
+MD103,Logika dan Himpunan,Mata Kuliah Dasar,D001,"Dr. Sri Hidayat, M.Si.",2,36,1
+ST101,Metode Survei,Statistika,D004,"Ratna Utami, M.M.",3,37,2
+IF101,Basis Data,Teknik Informatika,D003,"Agus Maharani, M.Kom.",3,28,3
+ST102,Statistika Matematika,Statistika,D001,"Dr. Sri Hidayat, M.Si.",4,19,2
+MA101,Metode Numerik,Matematika,D007,"Dr. Indah Firmansyah, M.Sc.",7,27,4
+MA102,Pemodelan Matematika,Matematika,D001,"Dr. Sri Hidayat, M.Si.",6,30,4
+SI102,Penambangan Data,Sistem Informasi,D004,"Ratna Utami, M.M.",3,48,3
+MKU101,Penulisan Ilmiah,Mata Kuliah Umum,D002,"Dr. Rina Kurniawan, M.Si.",4,26,4
+IF102,Pengantar Data Science,Teknik Informatika,D005,"Dr. Fajar Permata, Ph.D.",7,43,4
+KI103,Kimia Lingkungan,Kimia,D002,"Dr. Rina Kurniawan, M.Si.",5,55,3
+KI104,Kimia Analitik,Kimia,D002,"Dr. Rina Kurniawan, M.Si.",4,49,2
+ST103,Probabilitas,Statistika,D004,"Ratna Utami, M.M.",4,32,2
+MD104,Kimia Dasar,Mata Kuliah Dasar,D001,"Dr. Sri Hidayat, M.Si.",4,31,2
+KI105,Biokimia Dasar,Kimia,D002,"Dr. Rina Kurniawan, M.Si.",2,19,1
+MKU102,Etika Profesi,Mata Kuliah Umum,D003,"Agus Maharani, M.Kom.",3,19,2

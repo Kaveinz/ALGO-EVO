@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+SI101,Analisis dan Perancangan Sistem,Sistem Informasi,D002,"Prof. Dr. Agus Utami, M.M.",6,44,4
+ST101,Analisis Multivariat,Statistika,D001,"Dr. Nur Handoko, M.Si.",5,38,4
+ST102,Statistika Bayesian,Statistika,D004,"Dr. Putri Hidayat, Ph.D.",4,15,4
+MA101,Kalkulus I,Matematika,D005,"Dr. Sri Kusuma, Ph.D.",4,52,3
+MKU101,Seminar,Mata Kuliah Umum,D003,"Fitri Nugroho, M.Si.",5,42,3
+MKU102,Kuliah Kerja Nyata,Mata Kuliah Umum,D003,"Fitri Nugroho, M.Si.",5,30,4
+MA102,Metode Numerik,Matematika,D005,"Dr. Sri Kusuma, Ph.D.",6,28,3
+ST103,Analisis Data Kategorik,Statistika,D001,"Dr. Nur Handoko, M.Si.",5,58,2
+MD101,Logika dan Himpunan,Mata Kuliah Dasar,D001,"Dr. Nur Handoko, M.Si.",2,59,2
+SI102,Audit Sistem Informasi,Sistem Informasi,D002,"Prof. Dr. Agus Utami, M.M.",3,34,1

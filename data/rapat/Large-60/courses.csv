@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Logika dan Himpunan,Mata Kuliah Dasar,D006,"Joko Setiawan, M.P.",3,39,3
+ST101,Analisis Multivariat,Statistika,D004,"Dr. Hendra Firmansyah, M.M.",3,15,1
+SI101,Analisis dan Perancangan Sistem,Sistem Informasi,D008,"Dr. Ahmad Wijaya, M.Kom.",2,27,2
+ST102,Statistika Matematika,Statistika,D007,"Dr. Rudi Hidayat, Ph.D.",3,60,2
+ST103,Probabilitas,Statistika,D003,"Ahmad Purnama, M.Kom.",2,46,2
+SI102,Basis Data Lanjut,Sistem Informasi,D005,"Dr. Yusuf Wijaya, M.Sc.",2,26,1
+SI103,Visualisasi Data,Sistem Informasi,D001,"Dr. Wahyu Utami, M.T.",3,57,2
+MD102,Fisika Dasar,Mata Kuliah Dasar,D008,"Dr. Ahmad Wijaya, M.Kom.",3,21,1
+MD103,Biologi Dasar,Mata Kuliah Dasar,D005,"Dr. Yusuf Wijaya, M.Sc.",3,54,1
+MA101,Metode Numerik,Matematika,D002,"Dr. Rudi Susanto, Ph.D.",2,29,2
+ST104,Analisis Regresi,Statistika,D004,"Dr. Hendra Firmansyah, M.M.",3,34,1
+BI101,Biologi Sel,Biologi,D006,"Joko Setiawan, M.P.",2,20,2
+ST105,Analisis Data Kategorik,Statistika,D003,"Ahmad Purnama, M.Kom.",3,51,2
+MD104,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D007,"Dr. Rudi Hidayat, Ph.D.",3,23,2
+IF101,Jaringan Komputer,Teknik Informatika,D001,"Dr. Wahyu Utami, M.T.",2,24,2
+MD105,Statistika Dasar,Mata Kuliah Dasar,D002,"Dr. Rudi Susanto, Ph.D.",5,24,3
+ST106,Komputasi Statistik,Statistika,D003,"Ahmad Purnama, M.Kom.",5,20,5
+MD106,Kimia Dasar,Mata Kuliah Dasar,D008,"Dr. Ahmad Wijaya, M.Kom.",2,38,1
+MD107,Algoritma Dasar,Mata Kuliah Dasar,D001,"Dr. Wahyu Utami, M.T.",4,54,4
+MA102,Teori Graf,Matematika,D005,"Dr. Yusuf Wijaya, M.Sc.",3,28,3
+MA103,Aljabar Abstrak,Matematika,D007,"Dr. Rudi Hidayat, Ph.D.",2,24,1
+SI104,Penambangan Data,Sistem Informasi,D003,"Ahmad Purnama, M.Kom.",3,52,3
+MD108,Matematika Dasar,Mata Kuliah Dasar,D002,"Dr. Rudi Susanto, Ph.D.",5,19,5
+MD109,Bahasa Inggris,Mata Kuliah Dasar,D006,"Joko Setiawan, M.P.",6,52,3
+MA104,Pemodelan Matematika,Matematika,D007,"Dr. Rudi Hidayat, Ph.D.",2,46,1
+MD110,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D005,"Dr. Yusuf Wijaya, M.Sc.",3,21,1
+MA105,Matematika Diskrit,Matematika,D001,"Dr. Wahyu Utami, M.T.",2,32,1
+SI105,Business Intelligence,Sistem Informasi,D004,"Dr. Hendra Firmansyah, M.M.",5,51,5
+MA106,Kalkulus I,Matematika,D002,"Dr. Rudi Susanto, Ph.D.",2,23,2
+SI106,Sistem Informasi Manajemen,Sistem Informasi,D004,"Dr. Hendra Firmansyah, M.M.",2,56,1

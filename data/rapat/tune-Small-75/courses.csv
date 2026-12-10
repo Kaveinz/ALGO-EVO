@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MKU101,Seminar,Mata Kuliah Umum,D001,"Sri Ramadhan, M.Si.",3,46,1
+BI101,Bioinformatika,Biologi,D002,"Yusuf Pratama, M.Si.",6,51,5
+FI101,Mekanika,Fisika,D001,"Sri Ramadhan, M.Si.",5,33,5
+KI101,Kimia Fisika,Kimia,D003,"Dr. Ahmad Rahayu, Ph.D.",4,60,4
+FI102,Gelombang,Fisika,D002,"Yusuf Pratama, M.Si.",3,33,2
+BI102,Ekologi,Biologi,D004,"Dr. Budi Wijaya, Ph.D.",6,47,4
+FI103,Termodinamika,Fisika,D001,"Sri Ramadhan, M.Si.",4,58,2
+MKU102,Pendidikan Agama,Mata Kuliah Umum,D005,"Prof. Dr. Rizki Lestari, M.Si.",4,43,3
+KI102,Kimia Lingkungan,Kimia,D003,"Dr. Ahmad Rahayu, Ph.D.",6,53,5
+BI103,Fisiologi Tumbuhan,Biologi,D002,"Yusuf Pratama, M.Si.",4,22,2

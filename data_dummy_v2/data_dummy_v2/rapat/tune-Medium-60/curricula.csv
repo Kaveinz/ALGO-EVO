@@ -1,0 +1,28 @@
+curriculum_id,curriculum_name,course_id,course_name
+MA-S7,Matematika - Semester 7,MA102,Pemodelan Matematika
+MA-S7,Matematika - Semester 7,MA104,Metode Numerik
+MA-S7,Matematika - Semester 7,MA103,Riset Operasi
+MA-S7,Matematika - Semester 7,MD107,Matematika Dasar
+MA-S7,Matematika - Semester 7,MA101,Matematika Diskrit
+KI-S7,Kimia - Semester 7,KI101,Elektrokimia
+KI-S7,Kimia - Semester 7,MD103,Logika dan Himpunan
+KI-S7,Kimia - Semester 7,MD106,Biologi Dasar
+KI-S7,Kimia - Semester 7,MD104,Bahasa Inggris
+KI-S7,Kimia - Semester 7,MD102,Statistika Dasar
+KI-S7,Kimia - Semester 7,MD107,Matematika Dasar
+FI-S1,Fisika - Semester 1,FI102,Fisika Komputasi
+FI-S1,Fisika - Semester 1,MD101,Ilmu Pengetahuan Alam Dasar
+FI-S1,Fisika - Semester 1,FI101,Elektromagnetika
+FI-S1,Fisika - Semester 1,FI104,Fisika Modern
+FI-S1,Fisika - Semester 1,FI103,Termodinamika
+SI-S3,Sistem Informasi - Semester 3,SI103,Visualisasi Data
+SI-S3,Sistem Informasi - Semester 3,SI101,Sistem Informasi Manajemen
+SI-S3,Sistem Informasi - Semester 3,MD105,Kimia Dasar
+SI-S3,Sistem Informasi - Semester 3,SI102,Tata Kelola TI
+SI-S3,Sistem Informasi - Semester 3,MD101,Ilmu Pengetahuan Alam Dasar
+ST-S5,Statistika - Semester 5,ST101,Deret Waktu
+ST-S5,Statistika - Semester 5,MD106,Biologi Dasar
+ST-S5,Statistika - Semester 5,MD104,Bahasa Inggris
+ST-S5,Statistika - Semester 5,MD105,Kimia Dasar
+ST-S5,Statistika - Semester 5,MD103,Logika dan Himpunan
+ST-S5,Statistika - Semester 5,MD102,Statistika Dasar

@@ -1,0 +1,32 @@
+curriculum_id,curriculum_name,course_id,course_name
+FI-S5,Fisika - Semester 5,FI102,Optika
+FI-S5,Fisika - Semester 5,FI103,Termodinamika
+FI-S5,Fisika - Semester 5,FI104,Fisika Inti
+FI-S5,Fisika - Semester 5,FI101,Fisika Zat Padat
+FI-S5,Fisika - Semester 5,MD101,Ilmu Pengetahuan Alam Dasar
+FI-S5,Fisika - Semester 5,MD102,Algoritma Dasar
+BI-S1,Biologi - Semester 1,BI102,Ekologi
+BI-S1,Biologi - Semester 1,BI101,Biologi Sel
+BI-S1,Biologi - Semester 1,MD103,Kimia Dasar
+BI-S1,Biologi - Semester 1,BI103,Biologi Molekuler
+MA-S3,Matematika - Semester 3,MA101,Matematika Diskrit
+MA-S3,Matematika - Semester 3,MD104,Fisika Dasar
+MA-S3,Matematika - Semester 3,MA102,Riset Operasi
+MA-S3,Matematika - Semester 3,MD101,Ilmu Pengetahuan Alam Dasar
+KI-S3,Kimia - Semester 3,KI101,Kimia Organik
+KI-S3,Kimia - Semester 3,KI104,Kimia Polimer
+KI-S3,Kimia - Semester 3,KI102,Elektrokimia
+KI-S3,Kimia - Semester 3,KI103,Kimia Material
+IF-S3,Teknik Informatika - Semester 3,IF101,Pemrograman Mobile
+IF-S3,Teknik Informatika - Semester 3,IF103,Machine Learning
+IF-S3,Teknik Informatika - Semester 3,IF102,Interaksi Manusia dan Komputer
+IF-S3,Teknik Informatika - Semester 3,MD104,Fisika Dasar
+ST-S7,Statistika - Semester 7,ST101,Data Science
+ST-S7,Statistika - Semester 7,ST103,Analisis Multivariat
+ST-S7,Statistika - Semester 7,ST102,Statistika Matematika
+ST-S7,Statistika - Semester 7,MD103,Kimia Dasar
+SI-S5,Sistem Informasi - Semester 5,SI101,Enterprise Resource Planning
+SI-S5,Sistem Informasi - Semester 5,SI103,Basis Data Lanjut
+SI-S5,Sistem Informasi - Semester 5,SI102,Audit Sistem Informasi
+SI-S5,Sistem Informasi - Semester 5,SI104,E-Commerce
+SI-S5,Sistem Informasi - Semester 5,MD102,Algoritma Dasar

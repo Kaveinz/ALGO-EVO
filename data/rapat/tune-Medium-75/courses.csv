@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+KI101,Kimia Polimer,Kimia,D002,"Prof. Dr. Hendra Pratama, Ph.D.",4,52,3
+FI101,Mekanika,Fisika,D007,"Dr. Sri Kurniawan, M.P.",3,50,3
+MD101,Bahasa Inggris,Mata Kuliah Dasar,D003,"Dr. Ratna Kusuma, M.Kom.",2,50,1
+BI101,Fisiologi Tumbuhan,Biologi,D007,"Dr. Sri Kurniawan, M.P.",6,24,3
+MD102,Biologi Dasar,Mata Kuliah Dasar,D006,"Prof. Dr. Ahmad Utami, Ph.D.",6,52,4
+ST101,Statistika Nonparametrik,Statistika,D005,"Dr. Dimas Rahayu, M.Si.",4,56,2
+FI102,Fisika Zat Padat,Fisika,D007,"Dr. Sri Kurniawan, M.P.",5,18,3
+KI102,Kimia Lingkungan,Kimia,D004,"Sri Maharani, M.Sc.",4,57,3
+IF101,Pengolahan Citra Digital,Teknik Informatika,D003,"Dr. Ratna Kusuma, M.Kom.",3,33,2
+FI103,Fisika Modern,Fisika,D004,"Sri Maharani, M.Sc.",3,37,1
+BI102,Botani,Biologi,D001,"Prof. Dr. Ayu Setiawan, M.Si.",6,30,4
+BI103,Biokimia,Biologi,D001,"Prof. Dr. Ayu Setiawan, M.Si.",2,24,1
+ST102,Komputasi Statistik,Statistika,D005,"Dr. Dimas Rahayu, M.Si.",6,47,3
+BI104,Zoologi,Biologi,D001,"Prof. Dr. Ayu Setiawan, M.Si.",2,49,1
+ST103,Deret Waktu,Statistika,D005,"Dr. Dimas Rahayu, M.Si.",4,15,2
+MKU101,Seminar,Mata Kuliah Umum,D002,"Prof. Dr. Hendra Pratama, Ph.D.",3,55,2
+BI105,Ekologi,Biologi,D001,"Prof. Dr. Ayu Setiawan, M.Si.",3,28,2
+MKU102,Kewarganegaraan,Mata Kuliah Umum,D002,"Prof. Dr. Hendra Pratama, Ph.D.",3,59,2
+ST104,Analisis Regresi,Statistika,D003,"Dr. Ratna Kusuma, M.Kom.",3,26,2
+IF102,Pengantar Data Science,Teknik Informatika,D006,"Prof. Dr. Ahmad Utami, Ph.D.",3,27,2

@@ -1,0 +1,20 @@
+curriculum_id,curriculum_name,course_id,course_name
+KI-S1,Kimia - Semester 1,KI101,Elektrokimia
+KI-S1,Kimia - Semester 1,KI102,Biokimia Dasar
+KI-S1,Kimia - Semester 1,KI103,Kimia Analitik
+FI-S1,Fisika - Semester 1,FI102,Fisika Zat Padat
+FI-S1,Fisika - Semester 1,FI101,Elektromagnetika
+FI-S1,Fisika - Semester 1,MD101,Kimia Dasar
+SI-S1,Sistem Informasi - Semester 1,SI102,Sistem Informasi Manajemen
+SI-S1,Sistem Informasi - Semester 1,SI103,Enterprise Resource Planning
+SI-S1,Sistem Informasi - Semester 1,SI101,Business Intelligence
+SI-S1,Sistem Informasi - Semester 1,MD101,Kimia Dasar
+MA-S1,Matematika - Semester 1,MA103,Riset Operasi
+MA-S1,Matematika - Semester 1,MA102,Kalkulus I
+MA-S1,Matematika - Semester 1,MA101,Aljabar Linear
+MA-S1,Matematika - Semester 1,MD102,Pengantar Teknologi Informasi
+ST-S7,Statistika - Semester 7,ST102,Statistika Bayesian
+ST-S7,Statistika - Semester 7,ST104,Komputasi Statistik
+ST-S7,Statistika - Semester 7,ST101,Analisis Multivariat
+ST-S7,Statistika - Semester 7,ST103,Statistika Nonparametrik
+ST-S7,Statistika - Semester 7,MD102,Pengantar Teknologi Informasi

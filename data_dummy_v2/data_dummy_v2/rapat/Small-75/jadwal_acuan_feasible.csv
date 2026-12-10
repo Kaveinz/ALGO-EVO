@@ -1,0 +1,46 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+SI101,Tata Kelola TI,"Citra Wibowo, Ph.D.",Kamis,09:20-11:00,Ruang A103
+SI101,Tata Kelola TI,"Citra Wibowo, Ph.D.",Rabu,13:00-14:40,Ruang A103
+SI101,Tata Kelola TI,"Citra Wibowo, Ph.D.",Jumat,07:30-09:10,Ruang A101
+SI101,Tata Kelola TI,"Citra Wibowo, Ph.D.",Jumat,13:00-14:40,Ruang A103
+SI101,Tata Kelola TI,"Citra Wibowo, Ph.D.",Selasa,07:30-09:10,Ruang A102
+SI101,Tata Kelola TI,"Citra Wibowo, Ph.D.",Senin,09:20-11:00,Ruang A103
+IF101,Sistem Operasi,"Ahmad Kusuma, Ph.D.",Kamis,07:30-09:10,Ruang A102
+IF101,Sistem Operasi,"Ahmad Kusuma, Ph.D.",Jumat,07:30-09:10,Ruang A102
+IF101,Sistem Operasi,"Ahmad Kusuma, Ph.D.",Jumat,09:20-11:00,Ruang A102
+IF101,Sistem Operasi,"Ahmad Kusuma, Ph.D.",Rabu,11:10-12:50,Ruang A102
+IF101,Sistem Operasi,"Ahmad Kusuma, Ph.D.",Kamis,13:00-14:40,Ruang A102
+IF102,Struktur Data,"Ahmad Kusuma, Ph.D.",Senin,13:00-14:40,Ruang A103
+IF102,Struktur Data,"Ahmad Kusuma, Ph.D.",Kamis,11:10-12:50,Ruang A101
+IF102,Struktur Data,"Ahmad Kusuma, Ph.D.",Jumat,11:10-12:50,Ruang A101
+IF102,Struktur Data,"Ahmad Kusuma, Ph.D.",Kamis,09:20-11:00,Ruang A102
+IF103,Pemrograman Web,"Dr. Andi Santoso, M.T.",Selasa,07:30-09:10,Ruang A103
+IF103,Pemrograman Web,"Dr. Andi Santoso, M.T.",Senin,07:30-09:10,Ruang A101
+IF103,Pemrograman Web,"Dr. Andi Santoso, M.T.",Selasa,11:10-12:50,Ruang A103
+IF103,Pemrograman Web,"Dr. Andi Santoso, M.T.",Rabu,09:20-11:00,Ruang A103
+KI101,Elektrokimia,"Prof. Dr. Hadi Nugroho, M.Si.",Senin,09:20-11:00,Ruang A101
+KI101,Elektrokimia,"Prof. Dr. Hadi Nugroho, M.Si.",Rabu,13:00-14:40,Ruang A102
+KI101,Elektrokimia,"Prof. Dr. Hadi Nugroho, M.Si.",Jumat,11:10-12:50,Ruang A103
+KI101,Elektrokimia,"Prof. Dr. Hadi Nugroho, M.Si.",Rabu,07:30-09:10,Ruang A103
+KI101,Elektrokimia,"Prof. Dr. Hadi Nugroho, M.Si.",Rabu,11:10-12:50,Ruang A101
+KI102,Kimia Organik,"Prof. Dr. Hadi Nugroho, M.Si.",Selasa,13:00-14:40,Ruang A101
+KI102,Kimia Organik,"Prof. Dr. Hadi Nugroho, M.Si.",Selasa,11:10-12:50,Ruang A102
+KI102,Kimia Organik,"Prof. Dr. Hadi Nugroho, M.Si.",Jumat,07:30-09:10,Ruang A103
+KI102,Kimia Organik,"Prof. Dr. Hadi Nugroho, M.Si.",Senin,13:00-14:40,Ruang A101
+KI102,Kimia Organik,"Prof. Dr. Hadi Nugroho, M.Si.",Jumat,09:20-11:00,Ruang A101
+MKU101,Penulisan Ilmiah,"Prof. Dr. Dewi Firmansyah, M.Si.",Kamis,07:30-09:10,Ruang A101
+MKU101,Penulisan Ilmiah,"Prof. Dr. Dewi Firmansyah, M.Si.",Senin,13:00-14:40,Ruang A102
+MKU101,Penulisan Ilmiah,"Prof. Dr. Dewi Firmansyah, M.Si.",Rabu,13:00-14:40,Ruang A101
+MKU101,Penulisan Ilmiah,"Prof. Dr. Dewi Firmansyah, M.Si.",Jumat,13:00-14:40,Ruang A102
+MKU101,Penulisan Ilmiah,"Prof. Dr. Dewi Firmansyah, M.Si.",Senin,11:10-12:50,Ruang A103
+MKU101,Penulisan Ilmiah,"Prof. Dr. Dewi Firmansyah, M.Si.",Kamis,09:20-11:00,Ruang A101
+KI103,Spektroskopi,"Prof. Dr. Hadi Nugroho, M.Si.",Selasa,07:30-09:10,Ruang A101
+KI103,Spektroskopi,"Prof. Dr. Hadi Nugroho, M.Si.",Selasa,09:20-11:00,Ruang A103
+KI103,Spektroskopi,"Prof. Dr. Hadi Nugroho, M.Si.",Senin,11:10-12:50,Ruang A102
+KI103,Spektroskopi,"Prof. Dr. Hadi Nugroho, M.Si.",Jumat,13:00-14:40,Ruang A101
+KI103,Spektroskopi,"Prof. Dr. Hadi Nugroho, M.Si.",Rabu,09:20-11:00,Ruang A101
+SI102,Penambangan Data,"Dr. Andi Santoso, M.T.",Kamis,11:10-12:50,Ruang A103
+SI102,Penambangan Data,"Dr. Andi Santoso, M.T.",Rabu,07:30-09:10,Ruang A102
+SI103,Analisis dan Perancangan Sistem,"Dr. Andi Santoso, M.T.",Jumat,09:20-11:00,Ruang A103
+SI103,Analisis dan Perancangan Sistem,"Dr. Andi Santoso, M.T.",Rabu,11:10-12:50,Ruang A103
+SI103,Analisis dan Perancangan Sistem,"Dr. Andi Santoso, M.T.",Senin,11:10-12:50,Ruang A101

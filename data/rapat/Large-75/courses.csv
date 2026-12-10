@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MA101,Optimisasi,Matematika,D007,"Hadi Utami, M.P.",4,30,4
+MD101,Algoritma Dasar,Mata Kuliah Dasar,D004,"Budi Lestari, Ph.D.",2,35,1
+MA102,Riset Operasi,Matematika,D005,"Fajar Permata, M.P.",4,26,2
+ST101,Probabilitas,Statistika,D008,"Dr. Ratna Santoso, M.M.",2,15,2
+KI101,Kimia Material,Kimia,D004,"Budi Lestari, Ph.D.",4,22,2
+MD102,Bahasa Inggris,Mata Kuliah Dasar,D006,"Agus Susanto, Ph.D.",2,27,2
+MA103,Teori Graf,Matematika,D002,"Ratna Firmansyah, Ph.D.",4,41,2
+MD103,Logika dan Himpunan,Mata Kuliah Dasar,D007,"Hadi Utami, M.P.",6,20,3
+MD104,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D004,"Budi Lestari, Ph.D.",6,59,4
+IF101,Keamanan Informasi,Teknik Informatika,D010,"Hadi Hidayat, M.Kom.",3,40,1
+KI102,Kimia Fisika,Kimia,D004,"Budi Lestari, Ph.D.",3,32,2
+SI101,Analisis dan Perancangan Sistem,Sistem Informasi,D006,"Agus Susanto, Ph.D.",4,36,2
+FI101,Fisika Komputasi,Fisika,D001,"Dr. Yusuf Saputra, Ph.D.",3,49,3
+MD105,Statistika Dasar,Mata Kuliah Dasar,D001,"Dr. Yusuf Saputra, Ph.D.",6,48,5
+MD106,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D001,"Dr. Yusuf Saputra, Ph.D.",3,27,2
+SI102,Sistem Informasi Manajemen,Sistem Informasi,D008,"Dr. Ratna Santoso, M.M.",5,34,5
+IF102,Sistem Operasi,Teknik Informatika,D003,"Dr. Dimas Hidayat, M.T.",4,19,2
+SI103,Pemodelan Proses Bisnis,Sistem Informasi,D002,"Ratna Firmansyah, Ph.D.",3,48,1
+SI104,E-Commerce,Sistem Informasi,D002,"Ratna Firmansyah, Ph.D.",4,23,2
+IF103,Machine Learning,Teknik Informatika,D003,"Dr. Dimas Hidayat, M.T.",4,38,3
+KI103,Kimia Polimer,Kimia,D009,"Indah Maharani, M.Si.",3,34,3
+SI105,Manajemen Proyek TI,Sistem Informasi,D006,"Agus Susanto, Ph.D.",5,38,5
+IF104,Algoritma dan Pemrograman,Teknik Informatika,D003,"Dr. Dimas Hidayat, M.T.",5,31,5
+BI101,Biokimia,Biologi,D007,"Hadi Utami, M.P.",2,46,1
+MA104,Matematika Diskrit,Matematika,D002,"Ratna Firmansyah, Ph.D.",3,46,2
+MA105,Aljabar Abstrak,Matematika,D006,"Agus Susanto, Ph.D.",3,49,3
+BI102,Bioinformatika,Biologi,D005,"Fajar Permata, M.P.",5,60,3
+BI103,Botani,Biologi,D007,"Hadi Utami, M.P.",5,56,3
+MD107,Fisika Dasar,Mata Kuliah Dasar,D003,"Dr. Dimas Hidayat, M.T.",2,39,1
+MD108,Kimia Dasar,Mata Kuliah Dasar,D001,"Dr. Yusuf Saputra, Ph.D.",3,19,2

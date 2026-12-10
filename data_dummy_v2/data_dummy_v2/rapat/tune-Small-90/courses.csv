@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MKU101,Pendidikan Pancasila,Mata Kuliah Umum,D001,"Rizki Hidayat, Ph.D.",5,49,4
+MA101,Optimisasi,Matematika,D002,"Andi Purnama, M.Si.",4,22,2
+KI101,Kimia Material,Kimia,D005,"Prof. Dr. Ayu Setiawan, M.Sc.",6,39,3
+MKU102,Seminar,Mata Kuliah Umum,D004,"Dr. Rizki Firmansyah, M.Hum.",7,15,4
+SI101,Visualisasi Data,Sistem Informasi,D003,"Dr. Eko Handoko, M.M.",4,27,4
+MA102,Kalkulus II,Matematika,D002,"Andi Purnama, M.Si.",5,50,2
+MA103,Matematika Diskrit,Matematika,D002,"Andi Purnama, M.Si.",7,34,5
+SI102,Audit Sistem Informasi,Sistem Informasi,D003,"Dr. Eko Handoko, M.M.",5,52,5
+SI103,Manajemen Proyek TI,Sistem Informasi,D001,"Rizki Hidayat, Ph.D.",4,57,3
+KI102,Kimia Polimer,Kimia,D005,"Prof. Dr. Ayu Setiawan, M.Sc.",7,16,4

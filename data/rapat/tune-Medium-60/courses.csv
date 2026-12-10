@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D002,"Siti Susanto, M.M.",4,35,3
+SI101,Analisis dan Perancangan Sistem,Sistem Informasi,D002,"Siti Susanto, M.M.",2,18,1
+KI101,Kimia Polimer,Kimia,D001,"Bambang Saputra, M.Si.",2,45,2
+MD102,Bahasa Inggris,Mata Kuliah Dasar,D004,"Dr. Rina Hidayat, M.M.",3,42,1
+MD103,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D005,"Hadi Setiawan, M.Sc.",2,31,1
+SI102,Sistem Informasi Manajemen,Sistem Informasi,D002,"Siti Susanto, M.M.",2,35,2
+FI101,Elektromagnetika,Fisika,D001,"Bambang Saputra, M.Si.",3,28,3
+SI103,Visualisasi Data,Sistem Informasi,D002,"Siti Susanto, M.M.",3,21,1
+SI104,Tata Kelola TI,Sistem Informasi,D004,"Dr. Rina Hidayat, M.M.",3,28,2
+KI102,Kimia Lingkungan,Kimia,D003,"Dr. Hadi Firmansyah, M.Sc.",4,22,3
+MA101,Pemodelan Matematika,Matematika,D003,"Dr. Hadi Firmansyah, M.Sc.",4,22,4
+FI102,Optika,Fisika,D005,"Hadi Setiawan, M.Sc.",2,47,2
+ST101,Komputasi Statistik,Statistika,D004,"Dr. Rina Hidayat, M.M.",2,31,1
+MA102,Aljabar Abstrak,Matematika,D003,"Dr. Hadi Firmansyah, M.Sc.",3,21,1
+FI103,Fisika Komputasi,Fisika,D005,"Hadi Setiawan, M.Sc.",3,43,3
+FI104,Termodinamika,Fisika,D001,"Bambang Saputra, M.Si.",3,41,2
+MD104,Biologi Dasar,Mata Kuliah Dasar,D006,"Indah Pratama, M.Sc.",6,41,4
+KI103,Kimia Material,Kimia,D001,"Bambang Saputra, M.Si.",3,29,2
+MD105,Matematika Dasar,Mata Kuliah Dasar,D003,"Dr. Hadi Firmansyah, M.Sc.",3,51,1
+MD106,Statistika Dasar,Mata Kuliah Dasar,D004,"Dr. Rina Hidayat, M.M.",3,57,1

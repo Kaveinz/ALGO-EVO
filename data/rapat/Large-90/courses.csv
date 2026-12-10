@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+SI101,Enterprise Resource Planning,Sistem Informasi,D001,"Dewi Setiawan, Ph.D.",4,46,4
+SI102,Visualisasi Data,Sistem Informasi,D009,"Rina Firmansyah, Ph.D.",4,28,2
+FI101,Optika,Fisika,D011,"Prof. Dr. Hadi Santoso, M.Sc.",5,60,5
+IF101,Basis Data,Teknik Informatika,D007,"Andi Wijaya, M.T.",6,21,3
+FI102,Fisika Zat Padat,Fisika,D008,"Ayu Handoko, M.Sc.",4,45,4
+ST101,Statistika Bayesian,Statistika,D010,"Dr. Dewi Santoso, M.Stat.",7,18,3
+MA101,Teori Graf,Matematika,D002,"Dr. Putri Susanto, Ph.D.",5,40,4
+IF102,Pemrograman Web,Teknik Informatika,D001,"Dewi Setiawan, Ph.D.",5,54,3
+KI101,Kimia Polimer,Kimia,D004,"Budi Nugroho, Ph.D.",3,26,1
+KI102,Kimia Anorganik,Kimia,D004,"Budi Nugroho, Ph.D.",5,29,3
+BI101,Genetika,Biologi,D006,"Dr. Joko Nugroho, M.Si.",5,29,4
+MA102,Kalkulus II,Matematika,D002,"Dr. Putri Susanto, Ph.D.",3,17,2
+MD101,Fisika Dasar,Mata Kuliah Dasar,D005,"Hadi Permata, M.Si.",4,25,2
+MA103,Persamaan Diferensial,Matematika,D005,"Hadi Permata, M.Si.",5,26,4
+MD102,Statistika Dasar,Mata Kuliah Dasar,D007,"Andi Wijaya, M.T.",2,29,2
+MKU101,Metodologi Penelitian,Mata Kuliah Umum,D005,"Hadi Permata, M.Si.",3,30,3
+FI103,Termodinamika,Fisika,D003,"Dr. Sri Lestari, Ph.D.",5,43,2
+BI102,Fisiologi Tumbuhan,Biologi,D003,"Dr. Sri Lestari, Ph.D.",5,24,3
+MA104,Pemodelan Matematika,Matematika,D001,"Dewi Setiawan, Ph.D.",5,23,5
+SI103,Analisis dan Perancangan Sistem,Sistem Informasi,D001,"Dewi Setiawan, Ph.D.",4,15,2
+SI104,Penambangan Data,Sistem Informasi,D005,"Hadi Permata, M.Si.",5,49,4
+MKU102,Bahasa Indonesia,Mata Kuliah Umum,D008,"Ayu Handoko, M.Sc.",4,24,3
+KI103,Biokimia Dasar,Kimia,D004,"Budi Nugroho, Ph.D.",5,32,3
+ST102,Analisis Regresi,Statistika,D002,"Dr. Putri Susanto, Ph.D.",3,20,2
+FI104,Mekanika,Fisika,D008,"Ayu Handoko, M.Sc.",4,48,4
+MKU103,Kewarganegaraan,Mata Kuliah Umum,D002,"Dr. Putri Susanto, Ph.D.",4,57,4
+KI104,Spektroskopi,Kimia,D004,"Budi Nugroho, Ph.D.",7,57,5
+BI103,Ekologi,Biologi,D003,"Dr. Sri Lestari, Ph.D.",5,51,4
+ST103,Statistika Matematika,Statistika,D007,"Andi Wijaya, M.T.",5,55,3
+ST104,Data Science,Statistika,D007,"Andi Wijaya, M.T.",4,36,4

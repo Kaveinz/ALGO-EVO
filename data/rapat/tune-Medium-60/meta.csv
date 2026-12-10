@@ -1,0 +1,2 @@
+instance_name,days,periods_per_day,n_courses,n_rooms,n_curricula,total_lectures,utilization
+tune-Medium-60,5,5,20,4,5,60,0.6

@@ -1,0 +1,37 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+FI101,Gelombang,"Dr. Putri Maharani, Ph.D.",Kamis,07:30-09:10,Ruang A102
+FI101,Gelombang,"Dr. Putri Maharani, Ph.D.",Rabu,09:20-11:00,Ruang A103
+FI101,Gelombang,"Dr. Putri Maharani, Ph.D.",Kamis,13:00-14:40,Ruang A101
+FI101,Gelombang,"Dr. Putri Maharani, Ph.D.",Kamis,11:10-12:50,Ruang A101
+MD101,Kimia Dasar,"Dr. Lestari Hidayat, Ph.D.",Kamis,13:00-14:40,Ruang A103
+MD101,Kimia Dasar,"Dr. Lestari Hidayat, Ph.D.",Selasa,11:10-12:50,Ruang A101
+MD101,Kimia Dasar,"Dr. Lestari Hidayat, Ph.D.",Selasa,07:30-09:10,Ruang A101
+MD101,Kimia Dasar,"Dr. Lestari Hidayat, Ph.D.",Kamis,09:20-11:00,Ruang A102
+MKU101,Metodologi Penelitian,"Dr. Putri Maharani, Ph.D.",Senin,13:00-14:40,Ruang A102
+MKU101,Metodologi Penelitian,"Dr. Putri Maharani, Ph.D.",Jumat,13:00-14:40,Ruang A102
+FI102,Fisika Inti,"Dr. Putri Maharani, Ph.D.",Jumat,09:20-11:00,Ruang A103
+FI102,Fisika Inti,"Dr. Putri Maharani, Ph.D.",Senin,11:10-12:50,Ruang A102
+FI102,Fisika Inti,"Dr. Putri Maharani, Ph.D.",Selasa,09:20-11:00,Ruang A103
+FI102,Fisika Inti,"Dr. Putri Maharani, Ph.D.",Selasa,07:30-09:10,Ruang A103
+FI102,Fisika Inti,"Dr. Putri Maharani, Ph.D.",Rabu,11:10-12:50,Ruang A103
+MKU102,Bahasa Indonesia,"Dr. Sri Saputra, M.Si.",Kamis,13:00-14:40,Ruang A102
+MKU102,Bahasa Indonesia,"Dr. Sri Saputra, M.Si.",Senin,11:10-12:50,Ruang A103
+MKU102,Bahasa Indonesia,"Dr. Sri Saputra, M.Si.",Selasa,11:10-12:50,Ruang A102
+FI103,Mekanika,"Dr. Sri Saputra, M.Si.",Kamis,09:20-11:00,Ruang A103
+FI103,Mekanika,"Dr. Sri Saputra, M.Si.",Jumat,13:00-14:40,Ruang A103
+SI101,Manajemen Proyek TI,"Ahmad Nugroho, M.M.",Senin,11:10-12:50,Ruang A101
+SI101,Manajemen Proyek TI,"Ahmad Nugroho, M.M.",Kamis,11:10-12:50,Ruang A103
+SI101,Manajemen Proyek TI,"Ahmad Nugroho, M.M.",Rabu,13:00-14:40,Ruang A103
+SI101,Manajemen Proyek TI,"Ahmad Nugroho, M.M.",Kamis,07:30-09:10,Ruang A103
+BI101,Biologi Molekuler,"Dr. Lestari Hidayat, Ph.D.",Senin,13:00-14:40,Ruang A103
+BI101,Biologi Molekuler,"Dr. Lestari Hidayat, Ph.D.",Senin,09:20-11:00,Ruang A103
+BI101,Biologi Molekuler,"Dr. Lestari Hidayat, Ph.D.",Rabu,11:10-12:50,Ruang A102
+BI101,Biologi Molekuler,"Dr. Lestari Hidayat, Ph.D.",Kamis,11:10-12:50,Ruang A102
+BI101,Biologi Molekuler,"Dr. Lestari Hidayat, Ph.D.",Rabu,07:30-09:10,Ruang A102
+SI102,Basis Data Lanjut,"Ahmad Nugroho, M.M.",Rabu,11:10-12:50,Ruang A101
+SI102,Basis Data Lanjut,"Ahmad Nugroho, M.M.",Senin,13:00-14:40,Ruang A101
+SI102,Basis Data Lanjut,"Ahmad Nugroho, M.M.",Selasa,09:20-11:00,Ruang A102
+SI102,Basis Data Lanjut,"Ahmad Nugroho, M.M.",Senin,09:20-11:00,Ruang A101
+MD102,Logika dan Himpunan,"Dr. Sri Saputra, M.Si.",Jumat,07:30-09:10,Ruang A101
+MD102,Logika dan Himpunan,"Dr. Sri Saputra, M.Si.",Jumat,09:20-11:00,Ruang A101
+MD102,Logika dan Himpunan,"Dr. Sri Saputra, M.Si.",Rabu,09:20-11:00,Ruang A102

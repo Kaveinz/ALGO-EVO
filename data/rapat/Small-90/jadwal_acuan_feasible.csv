@@ -1,0 +1,55 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MKU101,Etika Profesi,"Rina Susanto, M.Pd.",Rabu,11:10-12:50,Ruang A103
+MKU101,Etika Profesi,"Rina Susanto, M.Pd.",Kamis,11:10-12:50,Ruang A102
+MKU101,Etika Profesi,"Rina Susanto, M.Pd.",Rabu,13:00-14:40,Ruang A102
+MKU101,Etika Profesi,"Rina Susanto, M.Pd.",Senin,11:10-12:50,Ruang A101
+MKU101,Etika Profesi,"Rina Susanto, M.Pd.",Kamis,13:00-14:40,Ruang A102
+MKU101,Etika Profesi,"Rina Susanto, M.Pd.",Jumat,13:00-14:40,Ruang A102
+MKU102,Seminar,"Dr. Wahyu Firmansyah, M.Si.",Rabu,09:20-11:00,Ruang A103
+MKU102,Seminar,"Dr. Wahyu Firmansyah, M.Si.",Jumat,07:30-09:10,Ruang A102
+MKU102,Seminar,"Dr. Wahyu Firmansyah, M.Si.",Rabu,11:10-12:50,Ruang A102
+IF101,Basis Data,"Dr. Ahmad Hidayat, M.T.",Kamis,11:10-12:50,Ruang A101
+IF101,Basis Data,"Dr. Ahmad Hidayat, M.T.",Senin,11:10-12:50,Ruang A102
+IF101,Basis Data,"Dr. Ahmad Hidayat, M.T.",Rabu,13:00-14:40,Ruang A103
+IF101,Basis Data,"Dr. Ahmad Hidayat, M.T.",Rabu,09:20-11:00,Ruang A102
+IF101,Basis Data,"Dr. Ahmad Hidayat, M.T.",Selasa,07:30-09:10,Ruang A101
+IF101,Basis Data,"Dr. Ahmad Hidayat, M.T.",Senin,09:20-11:00,Ruang A101
+KI101,Biokimia Dasar,"Dr. Rudi Ramadhan, M.Si.",Jumat,07:30-09:10,Ruang A103
+KI101,Biokimia Dasar,"Dr. Rudi Ramadhan, M.Si.",Kamis,13:00-14:40,Ruang A103
+KI101,Biokimia Dasar,"Dr. Rudi Ramadhan, M.Si.",Jumat,11:10-12:50,Ruang A102
+KI101,Biokimia Dasar,"Dr. Rudi Ramadhan, M.Si.",Rabu,13:00-14:40,Ruang A101
+KI101,Biokimia Dasar,"Dr. Rudi Ramadhan, M.Si.",Selasa,13:00-14:40,Ruang A102
+KI101,Biokimia Dasar,"Dr. Rudi Ramadhan, M.Si.",Jumat,09:20-11:00,Ruang A101
+KI101,Biokimia Dasar,"Dr. Rudi Ramadhan, M.Si.",Senin,13:00-14:40,Ruang A103
+SI101,Audit Sistem Informasi,"Dimas Wijaya, M.M.",Jumat,11:10-12:50,Ruang A103
+SI101,Audit Sistem Informasi,"Dimas Wijaya, M.M.",Kamis,09:20-11:00,Ruang A102
+SI101,Audit Sistem Informasi,"Dimas Wijaya, M.M.",Selasa,13:00-14:40,Ruang A103
+SI101,Audit Sistem Informasi,"Dimas Wijaya, M.M.",Jumat,07:30-09:10,Ruang A101
+IF102,Pengantar Data Science,"Dr. Ahmad Hidayat, M.T.",Jumat,13:00-14:40,Ruang A101
+IF102,Pengantar Data Science,"Dr. Ahmad Hidayat, M.T.",Senin,13:00-14:40,Ruang A102
+IF102,Pengantar Data Science,"Dr. Ahmad Hidayat, M.T.",Jumat,11:10-12:50,Ruang A101
+IF102,Pengantar Data Science,"Dr. Ahmad Hidayat, M.T.",Jumat,09:20-11:00,Ruang A102
+IF102,Pengantar Data Science,"Dr. Ahmad Hidayat, M.T.",Kamis,09:20-11:00,Ruang A103
+MKU103,Pendidikan Agama,"Rina Susanto, M.Pd.",Jumat,09:20-11:00,Ruang A103
+MKU103,Pendidikan Agama,"Rina Susanto, M.Pd.",Kamis,09:20-11:00,Ruang A101
+MKU103,Pendidikan Agama,"Rina Susanto, M.Pd.",Rabu,07:30-09:10,Ruang A103
+MKU103,Pendidikan Agama,"Rina Susanto, M.Pd.",Kamis,07:30-09:10,Ruang A102
+MKU103,Pendidikan Agama,"Rina Susanto, M.Pd.",Selasa,07:30-09:10,Ruang A102
+MKU103,Pendidikan Agama,"Rina Susanto, M.Pd.",Selasa,09:20-11:00,Ruang A101
+KI102,Elektrokimia,"Dimas Permata, M.Sc.",Senin,07:30-09:10,Ruang A102
+KI102,Elektrokimia,"Dimas Permata, M.Sc.",Kamis,07:30-09:10,Ruang A103
+KI102,Elektrokimia,"Dimas Permata, M.Sc.",Rabu,07:30-09:10,Ruang A101
+KI102,Elektrokimia,"Dimas Permata, M.Sc.",Jumat,13:00-14:40,Ruang A103
+SI102,Tata Kelola TI,"Dimas Wijaya, M.M.",Selasa,07:30-09:10,Ruang A103
+SI102,Tata Kelola TI,"Dimas Wijaya, M.M.",Kamis,11:10-12:50,Ruang A103
+SI102,Tata Kelola TI,"Dimas Wijaya, M.M.",Senin,07:30-09:10,Ruang A103
+SI102,Tata Kelola TI,"Dimas Wijaya, M.M.",Senin,09:20-11:00,Ruang A103
+SI102,Tata Kelola TI,"Dimas Wijaya, M.M.",Rabu,07:30-09:10,Ruang A102
+SI102,Tata Kelola TI,"Dimas Wijaya, M.M.",Selasa,09:20-11:00,Ruang A103
+SI102,Tata Kelola TI,"Dimas Wijaya, M.M.",Senin,13:00-14:40,Ruang A101
+MKU104,Kuliah Kerja Nyata,"Dimas Permata, M.Sc.",Rabu,09:20-11:00,Ruang A101
+MKU104,Kuliah Kerja Nyata,"Dimas Permata, M.Sc.",Kamis,13:00-14:40,Ruang A101
+MKU104,Kuliah Kerja Nyata,"Dimas Permata, M.Sc.",Selasa,09:20-11:00,Ruang A102
+MKU104,Kuliah Kerja Nyata,"Dimas Permata, M.Sc.",Selasa,13:00-14:40,Ruang A101
+MKU104,Kuliah Kerja Nyata,"Dimas Permata, M.Sc.",Senin,09:20-11:00,Ruang A102
+MKU104,Kuliah Kerja Nyata,"Dimas Permata, M.Sc.",Senin,11:10-12:50,Ruang A103

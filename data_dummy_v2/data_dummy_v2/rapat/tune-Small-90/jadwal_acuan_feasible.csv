@@ -1,0 +1,55 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MKU101,Pendidikan Pancasila,"Rizki Hidayat, Ph.D.",Kamis,09:20-11:00,Ruang A102
+MKU101,Pendidikan Pancasila,"Rizki Hidayat, Ph.D.",Jumat,09:20-11:00,Ruang A103
+MKU101,Pendidikan Pancasila,"Rizki Hidayat, Ph.D.",Senin,13:00-14:40,Ruang A103
+MKU101,Pendidikan Pancasila,"Rizki Hidayat, Ph.D.",Selasa,09:20-11:00,Ruang A102
+MKU101,Pendidikan Pancasila,"Rizki Hidayat, Ph.D.",Selasa,13:00-14:40,Ruang A103
+MA101,Optimisasi,"Andi Purnama, M.Si.",Senin,09:20-11:00,Ruang A101
+MA101,Optimisasi,"Andi Purnama, M.Si.",Jumat,13:00-14:40,Ruang A103
+MA101,Optimisasi,"Andi Purnama, M.Si.",Kamis,07:30-09:10,Ruang A103
+MA101,Optimisasi,"Andi Purnama, M.Si.",Rabu,13:00-14:40,Ruang A101
+KI101,Kimia Material,"Prof. Dr. Ayu Setiawan, M.Sc.",Kamis,07:30-09:10,Ruang A101
+KI101,Kimia Material,"Prof. Dr. Ayu Setiawan, M.Sc.",Rabu,09:20-11:00,Ruang A103
+KI101,Kimia Material,"Prof. Dr. Ayu Setiawan, M.Sc.",Selasa,11:10-12:50,Ruang A101
+KI101,Kimia Material,"Prof. Dr. Ayu Setiawan, M.Sc.",Rabu,07:30-09:10,Ruang A103
+KI101,Kimia Material,"Prof. Dr. Ayu Setiawan, M.Sc.",Selasa,07:30-09:10,Ruang A101
+KI101,Kimia Material,"Prof. Dr. Ayu Setiawan, M.Sc.",Jumat,07:30-09:10,Ruang A102
+MKU102,Seminar,"Dr. Rizki Firmansyah, M.Hum.",Jumat,11:10-12:50,Ruang A101
+MKU102,Seminar,"Dr. Rizki Firmansyah, M.Hum.",Kamis,11:10-12:50,Ruang A102
+MKU102,Seminar,"Dr. Rizki Firmansyah, M.Hum.",Kamis,13:00-14:40,Ruang A101
+MKU102,Seminar,"Dr. Rizki Firmansyah, M.Hum.",Jumat,13:00-14:40,Ruang A102
+MKU102,Seminar,"Dr. Rizki Firmansyah, M.Hum.",Jumat,09:20-11:00,Ruang A102
+MKU102,Seminar,"Dr. Rizki Firmansyah, M.Hum.",Senin,11:10-12:50,Ruang A101
+MKU102,Seminar,"Dr. Rizki Firmansyah, M.Hum.",Rabu,09:20-11:00,Ruang A101
+SI101,Visualisasi Data,"Dr. Eko Handoko, M.M.",Jumat,13:00-14:40,Ruang A101
+SI101,Visualisasi Data,"Dr. Eko Handoko, M.M.",Selasa,13:00-14:40,Ruang A101
+SI101,Visualisasi Data,"Dr. Eko Handoko, M.M.",Selasa,07:30-09:10,Ruang A103
+SI101,Visualisasi Data,"Dr. Eko Handoko, M.M.",Senin,07:30-09:10,Ruang A101
+MA102,Kalkulus II,"Andi Purnama, M.Si.",Senin,13:00-14:40,Ruang A101
+MA102,Kalkulus II,"Andi Purnama, M.Si.",Jumat,09:20-11:00,Ruang A101
+MA102,Kalkulus II,"Andi Purnama, M.Si.",Senin,07:30-09:10,Ruang A103
+MA102,Kalkulus II,"Andi Purnama, M.Si.",Senin,11:10-12:50,Ruang A103
+MA102,Kalkulus II,"Andi Purnama, M.Si.",Kamis,13:00-14:40,Ruang A103
+MA103,Matematika Diskrit,"Andi Purnama, M.Si.",Jumat,07:30-09:10,Ruang A101
+MA103,Matematika Diskrit,"Andi Purnama, M.Si.",Rabu,07:30-09:10,Ruang A102
+MA103,Matematika Diskrit,"Andi Purnama, M.Si.",Kamis,09:20-11:00,Ruang A101
+MA103,Matematika Diskrit,"Andi Purnama, M.Si.",Selasa,07:30-09:10,Ruang A102
+MA103,Matematika Diskrit,"Andi Purnama, M.Si.",Selasa,11:10-12:50,Ruang A102
+MA103,Matematika Diskrit,"Andi Purnama, M.Si.",Selasa,13:00-14:40,Ruang A102
+MA103,Matematika Diskrit,"Andi Purnama, M.Si.",Rabu,09:20-11:00,Ruang A102
+SI102,Audit Sistem Informasi,"Dr. Eko Handoko, M.M.",Jumat,07:30-09:10,Ruang A103
+SI102,Audit Sistem Informasi,"Dr. Eko Handoko, M.M.",Rabu,13:00-14:40,Ruang A102
+SI102,Audit Sistem Informasi,"Dr. Eko Handoko, M.M.",Selasa,09:20-11:00,Ruang A101
+SI102,Audit Sistem Informasi,"Dr. Eko Handoko, M.M.",Kamis,07:30-09:10,Ruang A102
+SI102,Audit Sistem Informasi,"Dr. Eko Handoko, M.M.",Rabu,07:30-09:10,Ruang A101
+SI103,Manajemen Proyek TI,"Rizki Hidayat, Ph.D.",Kamis,11:10-12:50,Ruang A103
+SI103,Manajemen Proyek TI,"Rizki Hidayat, Ph.D.",Senin,11:10-12:50,Ruang A102
+SI103,Manajemen Proyek TI,"Rizki Hidayat, Ph.D.",Jumat,11:10-12:50,Ruang A102
+SI103,Manajemen Proyek TI,"Rizki Hidayat, Ph.D.",Senin,09:20-11:00,Ruang A103
+KI102,Kimia Polimer,"Prof. Dr. Ayu Setiawan, M.Sc.",Senin,07:30-09:10,Ruang A102
+KI102,Kimia Polimer,"Prof. Dr. Ayu Setiawan, M.Sc.",Kamis,09:20-11:00,Ruang A103
+KI102,Kimia Polimer,"Prof. Dr. Ayu Setiawan, M.Sc.",Rabu,11:10-12:50,Ruang A103
+KI102,Kimia Polimer,"Prof. Dr. Ayu Setiawan, M.Sc.",Kamis,13:00-14:40,Ruang A102
+KI102,Kimia Polimer,"Prof. Dr. Ayu Setiawan, M.Sc.",Senin,09:20-11:00,Ruang A102
+KI102,Kimia Polimer,"Prof. Dr. Ayu Setiawan, M.Sc.",Kamis,11:10-12:50,Ruang A101
+KI102,Kimia Polimer,"Prof. Dr. Ayu Setiawan, M.Sc.",Senin,13:00-14:40,Ruang A102

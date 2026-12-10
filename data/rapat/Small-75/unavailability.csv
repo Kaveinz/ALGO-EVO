@@ -1,0 +1,71 @@
+course_id,course_name,day,day_name,period,time
+SI101,Analisis dan Perancangan Sistem,1,Selasa,2,11:10-12:50
+SI101,Analisis dan Perancangan Sistem,1,Selasa,3,13:00-14:40
+SI101,Analisis dan Perancangan Sistem,2,Rabu,0,07:30-09:10
+SI101,Analisis dan Perancangan Sistem,2,Rabu,2,11:10-12:50
+SI101,Analisis dan Perancangan Sistem,3,Kamis,2,11:10-12:50
+SI101,Analisis dan Perancangan Sistem,4,Jumat,1,09:20-11:00
+ST101,Analisis Multivariat,0,Senin,0,07:30-09:10
+ST101,Analisis Multivariat,0,Senin,1,09:20-11:00
+ST101,Analisis Multivariat,1,Selasa,0,07:30-09:10
+ST101,Analisis Multivariat,1,Selasa,1,09:20-11:00
+ST101,Analisis Multivariat,1,Selasa,3,13:00-14:40
+ST101,Analisis Multivariat,3,Kamis,1,09:20-11:00
+ST101,Analisis Multivariat,4,Jumat,2,11:10-12:50
+ST102,Statistika Bayesian,0,Senin,0,07:30-09:10
+ST102,Statistika Bayesian,1,Selasa,1,09:20-11:00
+ST102,Statistika Bayesian,1,Selasa,3,13:00-14:40
+ST102,Statistika Bayesian,2,Rabu,0,07:30-09:10
+ST102,Statistika Bayesian,2,Rabu,1,09:20-11:00
+ST102,Statistika Bayesian,2,Rabu,3,13:00-14:40
+ST102,Statistika Bayesian,3,Kamis,0,07:30-09:10
+MA101,Kalkulus I,0,Senin,1,09:20-11:00
+MA101,Kalkulus I,0,Senin,2,11:10-12:50
+MA101,Kalkulus I,1,Selasa,1,09:20-11:00
+MA101,Kalkulus I,1,Selasa,3,13:00-14:40
+MA101,Kalkulus I,3,Kamis,0,07:30-09:10
+MA101,Kalkulus I,3,Kamis,1,09:20-11:00
+MA101,Kalkulus I,4,Jumat,0,07:30-09:10
+MKU101,Seminar,0,Senin,2,11:10-12:50
+MKU101,Seminar,0,Senin,3,13:00-14:40
+MKU101,Seminar,1,Selasa,1,09:20-11:00
+MKU101,Seminar,3,Kamis,1,09:20-11:00
+MKU101,Seminar,3,Kamis,2,11:10-12:50
+MKU101,Seminar,4,Jumat,0,07:30-09:10
+MKU101,Seminar,4,Jumat,1,09:20-11:00
+MKU102,Kuliah Kerja Nyata,0,Senin,0,07:30-09:10
+MKU102,Kuliah Kerja Nyata,0,Senin,1,09:20-11:00
+MKU102,Kuliah Kerja Nyata,1,Selasa,0,07:30-09:10
+MKU102,Kuliah Kerja Nyata,2,Rabu,3,13:00-14:40
+MKU102,Kuliah Kerja Nyata,3,Kamis,0,07:30-09:10
+MKU102,Kuliah Kerja Nyata,3,Kamis,1,09:20-11:00
+MKU102,Kuliah Kerja Nyata,3,Kamis,2,11:10-12:50
+MA102,Metode Numerik,1,Selasa,0,07:30-09:10
+MA102,Metode Numerik,1,Selasa,1,09:20-11:00
+MA102,Metode Numerik,1,Selasa,2,11:10-12:50
+MA102,Metode Numerik,2,Rabu,1,09:20-11:00
+MA102,Metode Numerik,2,Rabu,2,11:10-12:50
+MA102,Metode Numerik,3,Kamis,3,13:00-14:40
+ST103,Analisis Data Kategorik,0,Senin,1,09:20-11:00
+ST103,Analisis Data Kategorik,1,Selasa,3,13:00-14:40
+ST103,Analisis Data Kategorik,2,Rabu,2,11:10-12:50
+ST103,Analisis Data Kategorik,2,Rabu,3,13:00-14:40
+ST103,Analisis Data Kategorik,3,Kamis,0,07:30-09:10
+ST103,Analisis Data Kategorik,4,Jumat,1,09:20-11:00
+ST103,Analisis Data Kategorik,4,Jumat,2,11:10-12:50
+MD101,Logika dan Himpunan,0,Senin,1,09:20-11:00
+MD101,Logika dan Himpunan,1,Selasa,0,07:30-09:10
+MD101,Logika dan Himpunan,1,Selasa,1,09:20-11:00
+MD101,Logika dan Himpunan,1,Selasa,2,11:10-12:50
+MD101,Logika dan Himpunan,2,Rabu,3,13:00-14:40
+MD101,Logika dan Himpunan,3,Kamis,1,09:20-11:00
+MD101,Logika dan Himpunan,3,Kamis,3,13:00-14:40
+MD101,Logika dan Himpunan,4,Jumat,0,07:30-09:10
+SI102,Audit Sistem Informasi,0,Senin,0,07:30-09:10
+SI102,Audit Sistem Informasi,0,Senin,3,13:00-14:40
+SI102,Audit Sistem Informasi,2,Rabu,3,13:00-14:40
+SI102,Audit Sistem Informasi,3,Kamis,0,07:30-09:10
+SI102,Audit Sistem Informasi,3,Kamis,1,09:20-11:00
+SI102,Audit Sistem Informasi,3,Kamis,3,13:00-14:40
+SI102,Audit Sistem Informasi,4,Jumat,0,07:30-09:10
+SI102,Audit Sistem Informasi,4,Jumat,2,11:10-12:50

@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+IF101,Pemrograman Mobile,Teknik Informatika,D005,"Dr. Indah Susanto, M.T.",2,42,1
+SI101,Enterprise Resource Planning,Sistem Informasi,D006,"Dr. Andi Wijaya, M.Sc.",4,22,3
+FI101,Fisika Komputasi,Fisika,D007,"Lestari Purnama, M.Sc.",5,35,2
+MD101,Algoritma Dasar,Mata Kuliah Dasar,D001,"Dimas Santoso, M.T.",6,18,4
+MA101,Matematika Diskrit,Matematika,D004,"Joko Pratama, Ph.D.",5,23,4
+KI101,Kimia Organik,Kimia,D003,"Dr. Fitri Wibowo, M.Si.",2,43,2
+MD102,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D001,"Dimas Santoso, M.T.",3,28,2
+SI102,Audit Sistem Informasi,Sistem Informasi,D005,"Dr. Indah Susanto, M.T.",5,27,5
+BI101,Mikrobiologi,Biologi,D002,"Dr. Tony Lestari, Ph.D.",7,24,5
+MD103,Matematika Dasar,Mata Kuliah Dasar,D008,"Dr. Citra Kurniawan, M.Sc.",2,46,2
+ST101,Statistika Bayesian,Statistika,D009,"Dr. Dewi Pratama, M.Si.",5,56,3
+ST102,Metode Survei,Statistika,D009,"Dr. Dewi Pratama, M.Si.",4,55,3
+FI102,Gelombang,Fisika,D004,"Joko Pratama, Ph.D.",4,48,4
+MD104,Logika dan Himpunan,Mata Kuliah Dasar,D003,"Dr. Fitri Wibowo, M.Si.",3,48,2
+KI102,Kimia Analitik,Kimia,D008,"Dr. Citra Kurniawan, M.Sc.",4,27,3
+MA102,Optimisasi,Matematika,D004,"Joko Pratama, Ph.D.",3,37,2
+FI103,Fisika Inti,Fisika,D007,"Lestari Purnama, M.Sc.",4,50,2
+KI103,Spektroskopi,Kimia,D008,"Dr. Citra Kurniawan, M.Sc.",4,48,2
+MD105,Statistika Dasar,Mata Kuliah Dasar,D005,"Dr. Indah Susanto, M.T.",3,16,3
+MD106,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D007,"Lestari Purnama, M.Sc.",2,29,1
+IF102,Sistem Operasi,Teknik Informatika,D001,"Dimas Santoso, M.T.",3,17,2
+MA103,Teori Graf,Matematika,D006,"Dr. Andi Wijaya, M.Sc.",3,18,3
+BI102,Botani,Biologi,D002,"Dr. Tony Lestari, Ph.D.",6,25,3
+IF103,Rekayasa Perangkat Lunak,Teknik Informatika,D001,"Dimas Santoso, M.T.",3,58,3
+SI103,Analisis dan Perancangan Sistem,Sistem Informasi,D006,"Dr. Andi Wijaya, M.Sc.",6,55,3
+BI103,Biokimia,Biologi,D002,"Dr. Tony Lestari, Ph.D.",4,26,3
+MD107,Biologi Dasar,Mata Kuliah Dasar,D003,"Dr. Fitri Wibowo, M.Si.",2,39,1
+MD108,Kimia Dasar,Mata Kuliah Dasar,D005,"Dr. Indah Susanto, M.T.",3,59,3
+MA104,Analisis Real,Matematika,D004,"Joko Pratama, Ph.D.",2,46,2
+KI104,Kimia Fisika,Kimia,D003,"Dr. Fitri Wibowo, M.Si.",3,22,1

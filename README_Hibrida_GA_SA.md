@@ -1,0 +1,91 @@
+# Hibrida GA -> SA untuk CB-CTT (Kelompok 5)
+
+Implementasi Python murni (bukan notebook) dari proposal
+*Hibrida Genetic Algorithm dan Simulated Annealing untuk Curriculum-Based Course Timetabling*.
+
+## Berkas
+- `hibrida_ga_sa_cbctt.py` — seluruh kode (data, GA, SA, hibrida, eksperimen, statistik, grafik).
+- `data/` — data dummy yang **selalu dibangkitkan ulang** dari kode terbaru (CSV + `.ctt`).
+  `data/manifest.json` mencatat versi generator, jadi tidak mungkin memakai data lama.
+- `results/` — keluaran eksperimen (`hasil_per_run.csv`, `ringkasan.csv`, `uji_statistik.csv`, PNG).
+- `MINDMAP_Hibrida_GA_SA.md` — mind map desain & temuan.
+
+## Cara menjalankan
+```bash
+python -m pip install numpy pandas scipy matplotlib   # sekali saja
+python hibrida_ga_sa_cbctt.py --mode demo             # cepat, Small saja
+python hibrida_ga_sa_cbctt.py --mode menengah         # 3 ukuran, 10 run, c=800
+python hibrida_ga_sa_cbctt.py --mode penuh            # sesuai proposal, c=4000 (lama)
+python hibrida_ga_sa_cbctt.py --mode penuh --plots     # + grafik PNG
+python hibrida_ga_sa_cbctt.py --mode menengah --tuning # tuning 12 konfigurasi dulu
+```
+
+Opsi berguna:
+- `--runs N`, `--budget C` — override jumlah run dan anggaran (`anggaran = C x |L|`).
+- `--scenarios A,C` — jalankan sebagian skenario saja.
+- `--tightness longgar|sedang|rapat` — kerapatan konflik data dummy.
+- `--no-export` — jangan menulis CSV data dummy.
+- `--tune-runs`, `--tune-budget` — setelan tuning.
+
+> Catatan: `--mode penuh` (9 instance x 9 skenario x 30 run x c=4000) bisa berjalan
+> sangat lama. Mulai dari `demo`, lalu `menengah`.
+
+## ITC-2007 (validasi akhir)
+Data dummy adalah **eksperimen utama**; ITC-2007 dijalankan sebagai **validasi akhir**
+proses terpisah (tidak mencampuri alur dummy). Unduh instance `.ctt` (comp01..comp21),
+taruh di satu folder, lalu:
+```bash
+# jalankan dummy DAN ITC
+python hibrida_ga_sa_cbctt.py --mode menengah --itc-dir instances_itc
+
+# folder ITC + laporkan selisih ke solusi terbaik (pakai itc_best_known.json bawaan)
+python hibrida_ga_sa_cbctt.py --itc-dir instances_itc --itc-best known
+
+# hanya ITC (lewati dummy)
+python hibrida_ga_sa_cbctt.py --itc-only --itc-dir instances_itc --itc-runs 10
+
+# demo cepat tanpa unduh apa pun (pakai contoh bawaan)
+python hibrida_ga_sa_cbctt.py --itc-only --itc-dir itc_contoh --itc-best "toy=1"
+```
+Opsi: `--itc-runs` (default 10), `--itc-scenarios` (default `A,B1,B2,C`),
+`--itc-best` (`known` = pakai `itc_best_known.json`, atau `nama=skor` dipisah koma,
+atau file `.json`/`.csv`). Bila `--itc-best` tidak diisi dan `itc_best_known.json` ada,
+berkas itu otomatis dipakai.
+
+Berkas bawaan:
+- `itc_best_known.json` — solusi terbaik ITC-2007 yang diketahui (acuan Hao & Benlic 2011;
+  bisa Anda perbarui). Kunci berawalan `_` diabaikan.
+- `itc_contoh/toy.ctt` — instance mini untuk mencoba alur tanpa mengunduh.
+
+Keluaran ITC: `results/itc_ringkasan.csv` (kolom `best_known` dan `gap_S_best`),
+`results/itc_hasil_per_run.csv`, `results/itc_uji_statistik.csv`.
+> Skor akhir tetap sebaiknya diverifikasi dengan **validator resmi ITC-2007**.
+
+## Skenario (tabel 4.3)
+| Kode | Konfigurasi |
+|---|---|
+| A | GA saja |
+| B1 / B2 | SA dari solusi acak / konstruktif (greedy) |
+| C | Hibrida 40/60, k=3 elite beragam (usulan) |
+| C1 / C2 | Hibrida k=1 / k=3 terbaik biasa |
+| C3 | Hibrida SA-infeasible |
+| D1 / D2 | Hibrida 20/80 dan 60/40 |
+
+## Perbaikan dibanding notebook `Hibrida_GA_SA_CBCTT_v4.ipynb`
+1. **Satu sumber data.** Generator lama dihapus; data selalu dibangkitkan ulang
+   (tidak pernah memuat CSV lama) -> memperbaiki masalah "nyangkut di data dummy lama".
+2. **Tanpa sel/lapisan redundan**: satu `Instance`, satu `run_experiments`,
+   satu `run_scenario`; metrik 4.4 diintegrasikan ke `Tracker` (tanpa monkeypatch).
+3. **Kalibrasi T0 menghormati anggaran total** (evaluasi yang benar-benar terpakai).
+4. **N2 tidak lagi menukar dua kuliah dari course yang sama.**
+5. **Tanpa `display()`** (jalan di luar Colab); grafik disimpan sebagai PNG.
+6. Generator dirapikan (ukuran kurikulum & beban dosen dibatasi) agar tingkat
+   kesulitan lebih terkendali terhadap utilisasi.
+
+## Catatan ciri data
+Pada konstruksi ini, kesulitan utama instance bertambah seiring utilisasi karena
+**slot (periode x ruang) makin sempit** (lihat kolom `free_cells` di
+`data/rapat/ringkasan_instance.csv`). Sebaliknya `konflik_per_course` sedikit
+menurun pada utilisasi tinggi — ini sifat struktural (kurikulum hanya dapat memuat
+course yang periodenya saling lepas), bukan bug. Bandingkan instance lewat
+`free_cells` + `utilization`, bukan hanya jumlah konflik.

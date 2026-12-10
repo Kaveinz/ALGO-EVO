@@ -1,0 +1,23 @@
+curriculum_id,curriculum_name,course_id,course_name
+KI-S1,Kimia - Semester 1,KI102,Kimia Organik
+KI-S1,Kimia - Semester 1,KI105,Biokimia Dasar
+KI-S1,Kimia - Semester 1,KI101,Kimia Polimer
+KI-S1,Kimia - Semester 1,KI104,Kimia Analitik
+KI-S1,Kimia - Semester 1,KI103,Kimia Lingkungan
+KI-S1,Kimia - Semester 1,MD101,Ilmu Pengetahuan Alam Dasar
+SI-S5,Sistem Informasi - Semester 5,MD103,Logika dan Himpunan
+SI-S5,Sistem Informasi - Semester 5,SI102,Penambangan Data
+SI-S5,Sistem Informasi - Semester 5,SI101,Tata Kelola TI
+SI-S5,Sistem Informasi - Semester 5,MD102,Algoritma Dasar
+ST-S1,Statistika - Semester 1,ST103,Probabilitas
+ST-S1,Statistika - Semester 1,ST101,Metode Survei
+ST-S1,Statistika - Semester 1,MD104,Kimia Dasar
+ST-S1,Statistika - Semester 1,ST102,Statistika Matematika
+ST-S1,Statistika - Semester 1,MD101,Ilmu Pengetahuan Alam Dasar
+IF-S1,Teknik Informatika - Semester 1,IF101,Basis Data
+IF-S1,Teknik Informatika - Semester 1,IF102,Pengantar Data Science
+IF-S1,Teknik Informatika - Semester 1,MD102,Algoritma Dasar
+IF-S1,Teknik Informatika - Semester 1,MD103,Logika dan Himpunan
+MA-S3,Matematika - Semester 3,MA102,Pemodelan Matematika
+MA-S3,Matematika - Semester 3,MA101,Metode Numerik
+MA-S3,Matematika - Semester 3,MD104,Kimia Dasar

@@ -1,0 +1,91 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+BI101,Mikrobiologi,"Rizki Wijaya, M.Si.",Jumat,07:30-09:10,Ruang A101
+BI101,Mikrobiologi,"Rizki Wijaya, M.Si.",Jumat,14:50-16:30,Ruang A101
+BI101,Mikrobiologi,"Rizki Wijaya, M.Si.",Jumat,13:00-14:40,Ruang A103
+BI101,Mikrobiologi,"Rizki Wijaya, M.Si.",Senin,09:20-11:00,Ruang A103
+BI101,Mikrobiologi,"Rizki Wijaya, M.Si.",Selasa,13:00-14:40,Ruang A103
+BI101,Mikrobiologi,"Rizki Wijaya, M.Si.",Selasa,09:20-11:00,Ruang A102
+ST101,Statistika Nonparametrik,"Dr. Nina Wibowo, M.Si.",Senin,11:10-12:50,Ruang A104
+ST101,Statistika Nonparametrik,"Dr. Nina Wibowo, M.Si.",Jumat,09:20-11:00,Ruang A102
+ST101,Statistika Nonparametrik,"Dr. Nina Wibowo, M.Si.",Senin,09:20-11:00,Ruang A101
+MA101,Aljabar Linear,"Prof. Dr. Dewi Nugroho, Ph.D.",Kamis,14:50-16:30,Ruang A102
+MA101,Aljabar Linear,"Prof. Dr. Dewi Nugroho, Ph.D.",Selasa,14:50-16:30,Ruang A103
+MA101,Aljabar Linear,"Prof. Dr. Dewi Nugroho, Ph.D.",Kamis,11:10-12:50,Ruang A104
+FI101,Fisika Inti,"Hadi Firmansyah, M.P.",Rabu,07:30-09:10,Ruang A104
+FI101,Fisika Inti,"Hadi Firmansyah, M.P.",Kamis,14:50-16:30,Ruang A104
+BI102,Biologi Molekuler,"Hadi Firmansyah, M.P.",Rabu,09:20-11:00,Ruang A101
+BI102,Biologi Molekuler,"Hadi Firmansyah, M.P.",Jumat,09:20-11:00,Ruang A104
+BI102,Biologi Molekuler,"Hadi Firmansyah, M.P.",Rabu,11:10-12:50,Ruang A102
+BI102,Biologi Molekuler,"Hadi Firmansyah, M.P.",Rabu,14:50-16:30,Ruang A103
+MA102,Metode Numerik,"Dr. Nina Wibowo, M.Si.",Senin,07:30-09:10,Ruang A104
+MA102,Metode Numerik,"Dr. Nina Wibowo, M.Si.",Senin,13:00-14:40,Ruang A101
+MA102,Metode Numerik,"Dr. Nina Wibowo, M.Si.",Jumat,07:30-09:10,Ruang A104
+MA102,Metode Numerik,"Dr. Nina Wibowo, M.Si.",Kamis,09:20-11:00,Ruang A102
+MD101,Fisika Dasar,"Hadi Firmansyah, M.P.",Selasa,14:50-16:30,Ruang A104
+MD101,Fisika Dasar,"Hadi Firmansyah, M.P.",Kamis,09:20-11:00,Ruang A101
+FI102,Elektromagnetika,"Dr. Fitri Permata, M.Si.",Jumat,07:30-09:10,Ruang A103
+FI102,Elektromagnetika,"Dr. Fitri Permata, M.Si.",Selasa,14:50-16:30,Ruang A102
+FI102,Elektromagnetika,"Dr. Fitri Permata, M.Si.",Selasa,13:00-14:40,Ruang A102
+FI102,Elektromagnetika,"Dr. Fitri Permata, M.Si.",Rabu,09:20-11:00,Ruang A104
+FI102,Elektromagnetika,"Dr. Fitri Permata, M.Si.",Rabu,13:00-14:40,Ruang A101
+FI102,Elektromagnetika,"Dr. Fitri Permata, M.Si.",Jumat,14:50-16:30,Ruang A103
+KI101,Kimia Organik,"Rizki Wijaya, M.Si.",Kamis,07:30-09:10,Ruang A104
+KI101,Kimia Organik,"Rizki Wijaya, M.Si.",Rabu,11:10-12:50,Ruang A104
+KI101,Kimia Organik,"Rizki Wijaya, M.Si.",Selasa,07:30-09:10,Ruang A104
+KI101,Kimia Organik,"Rizki Wijaya, M.Si.",Kamis,11:10-12:50,Ruang A102
+KI101,Kimia Organik,"Rizki Wijaya, M.Si.",Senin,14:50-16:30,Ruang A103
+MA103,Kalkulus I,"Prof. Dr. Dewi Nugroho, Ph.D.",Rabu,09:20-11:00,Ruang A102
+MA103,Kalkulus I,"Prof. Dr. Dewi Nugroho, Ph.D.",Jumat,09:20-11:00,Ruang A103
+MA103,Kalkulus I,"Prof. Dr. Dewi Nugroho, Ph.D.",Selasa,13:00-14:40,Ruang A104
+MA103,Kalkulus I,"Prof. Dr. Dewi Nugroho, Ph.D.",Senin,11:10-12:50,Ruang A101
+FI103,Mekanika,"Hadi Firmansyah, M.P.",Selasa,09:20-11:00,Ruang A104
+FI103,Mekanika,"Hadi Firmansyah, M.P.",Senin,13:00-14:40,Ruang A102
+FI103,Mekanika,"Hadi Firmansyah, M.P.",Senin,14:50-16:30,Ruang A101
+MKU101,Pendidikan Agama,"Joko Kurniawan, M.P.",Senin,07:30-09:10,Ruang A103
+MKU101,Pendidikan Agama,"Joko Kurniawan, M.P.",Rabu,09:20-11:00,Ruang A103
+MKU101,Pendidikan Agama,"Joko Kurniawan, M.P.",Selasa,09:20-11:00,Ruang A103
+MKU101,Pendidikan Agama,"Joko Kurniawan, M.P.",Senin,09:20-11:00,Ruang A104
+MKU101,Pendidikan Agama,"Joko Kurniawan, M.P.",Jumat,14:50-16:30,Ruang A102
+MKU101,Pendidikan Agama,"Joko Kurniawan, M.P.",Jumat,11:10-12:50,Ruang A103
+MKU102,Seminar,"Siti Saputra, M.Hum.",Rabu,11:10-12:50,Ruang A101
+MKU102,Seminar,"Siti Saputra, M.Hum.",Rabu,07:30-09:10,Ruang A102
+MKU102,Seminar,"Siti Saputra, M.Hum.",Rabu,13:00-14:40,Ruang A104
+MKU102,Seminar,"Siti Saputra, M.Hum.",Jumat,11:10-12:50,Ruang A102
+MKU102,Seminar,"Siti Saputra, M.Hum.",Kamis,07:30-09:10,Ruang A102
+MKU102,Seminar,"Siti Saputra, M.Hum.",Jumat,13:00-14:40,Ruang A102
+MKU102,Seminar,"Siti Saputra, M.Hum.",Senin,11:10-12:50,Ruang A103
+KI102,Kimia Analitik,"Prof. Dr. Dewi Nugroho, Ph.D.",Rabu,14:50-16:30,Ruang A104
+KI102,Kimia Analitik,"Prof. Dr. Dewi Nugroho, Ph.D.",Senin,13:00-14:40,Ruang A103
+KI102,Kimia Analitik,"Prof. Dr. Dewi Nugroho, Ph.D.",Selasa,09:20-11:00,Ruang A101
+KI102,Kimia Analitik,"Prof. Dr. Dewi Nugroho, Ph.D.",Jumat,11:10-12:50,Ruang A104
+KI102,Kimia Analitik,"Prof. Dr. Dewi Nugroho, Ph.D.",Senin,07:30-09:10,Ruang A102
+BI103,Biokimia,"Joko Kurniawan, M.P.",Rabu,07:30-09:10,Ruang A103
+BI103,Biokimia,"Joko Kurniawan, M.P.",Selasa,07:30-09:10,Ruang A101
+BI103,Biokimia,"Joko Kurniawan, M.P.",Senin,13:00-14:40,Ruang A104
+BI103,Biokimia,"Joko Kurniawan, M.P.",Selasa,11:10-12:50,Ruang A102
+BI103,Biokimia,"Joko Kurniawan, M.P.",Kamis,13:00-14:40,Ruang A102
+BI103,Biokimia,"Joko Kurniawan, M.P.",Kamis,11:10-12:50,Ruang A103
+KI103,Kimia Material,"Dr. Nina Santoso, M.Si.",Kamis,13:00-14:40,Ruang A103
+KI103,Kimia Material,"Dr. Nina Santoso, M.Si.",Jumat,13:00-14:40,Ruang A104
+KI103,Kimia Material,"Dr. Nina Santoso, M.Si.",Jumat,07:30-09:10,Ruang A102
+KI103,Kimia Material,"Dr. Nina Santoso, M.Si.",Rabu,13:00-14:40,Ruang A102
+KI103,Kimia Material,"Dr. Nina Santoso, M.Si.",Selasa,11:10-12:50,Ruang A104
+KI103,Kimia Material,"Dr. Nina Santoso, M.Si.",Kamis,14:50-16:30,Ruang A103
+KI103,Kimia Material,"Dr. Nina Santoso, M.Si.",Jumat,09:20-11:00,Ruang A101
+ST102,Deret Waktu,"Wahyu Ramadhan, M.Si.",Rabu,07:30-09:10,Ruang A101
+ST102,Deret Waktu,"Wahyu Ramadhan, M.Si.",Selasa,14:50-16:30,Ruang A101
+ST102,Deret Waktu,"Wahyu Ramadhan, M.Si.",Jumat,11:10-12:50,Ruang A101
+ST102,Deret Waktu,"Wahyu Ramadhan, M.Si.",Selasa,11:10-12:50,Ruang A101
+ST102,Deret Waktu,"Wahyu Ramadhan, M.Si.",Kamis,09:20-11:00,Ruang A104
+ST103,Metode Survei,"Dr. Nina Wibowo, M.Si.",Rabu,14:50-16:30,Ruang A101
+ST103,Metode Survei,"Dr. Nina Wibowo, M.Si.",Senin,14:50-16:30,Ruang A104
+ST103,Metode Survei,"Dr. Nina Wibowo, M.Si.",Kamis,13:00-14:40,Ruang A101
+ST103,Metode Survei,"Dr. Nina Wibowo, M.Si.",Selasa,07:30-09:10,Ruang A102
+ST103,Metode Survei,"Dr. Nina Wibowo, M.Si.",Rabu,13:00-14:40,Ruang A103
+ST103,Metode Survei,"Dr. Nina Wibowo, M.Si.",Selasa,13:00-14:40,Ruang A101
+MD102,Algoritma Dasar,"Dr. Fitri Permata, M.Si.",Kamis,07:30-09:10,Ruang A101
+MD102,Algoritma Dasar,"Dr. Fitri Permata, M.Si.",Senin,07:30-09:10,Ruang A101
+MD102,Algoritma Dasar,"Dr. Fitri Permata, M.Si.",Jumat,13:00-14:40,Ruang A101
+FI104,Fisika Zat Padat,"Hadi Firmansyah, M.P.",Senin,11:10-12:50,Ruang A102
+FI104,Fisika Zat Padat,"Hadi Firmansyah, M.P.",Selasa,07:30-09:10,Ruang A103
+FI104,Fisika Zat Padat,"Hadi Firmansyah, M.P.",Senin,09:20-11:00,Ruang A102

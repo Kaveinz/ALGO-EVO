@@ -1,0 +1,76 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+KI101,Kimia Polimer,"Prof. Dr. Hendra Pratama, Ph.D.",Jumat,13:00-14:40,Ruang A102
+KI101,Kimia Polimer,"Prof. Dr. Hendra Pratama, Ph.D.",Rabu,13:00-14:40,Ruang A104
+KI101,Kimia Polimer,"Prof. Dr. Hendra Pratama, Ph.D.",Selasa,07:30-09:10,Ruang A101
+KI101,Kimia Polimer,"Prof. Dr. Hendra Pratama, Ph.D.",Selasa,11:10-12:50,Ruang A102
+FI101,Mekanika,"Dr. Sri Kurniawan, M.P.",Kamis,09:20-11:00,Ruang A104
+FI101,Mekanika,"Dr. Sri Kurniawan, M.P.",Jumat,13:00-14:40,Ruang A103
+FI101,Mekanika,"Dr. Sri Kurniawan, M.P.",Rabu,09:20-11:00,Ruang A104
+MD101,Bahasa Inggris,"Dr. Ratna Kusuma, M.Kom.",Selasa,11:10-12:50,Ruang A101
+MD101,Bahasa Inggris,"Dr. Ratna Kusuma, M.Kom.",Selasa,07:30-09:10,Ruang A103
+BI101,Fisiologi Tumbuhan,"Dr. Sri Kurniawan, M.P.",Jumat,07:30-09:10,Ruang A101
+BI101,Fisiologi Tumbuhan,"Dr. Sri Kurniawan, M.P.",Selasa,07:30-09:10,Ruang A104
+BI101,Fisiologi Tumbuhan,"Dr. Sri Kurniawan, M.P.",Rabu,14:50-16:30,Ruang A101
+BI101,Fisiologi Tumbuhan,"Dr. Sri Kurniawan, M.P.",Rabu,13:00-14:40,Ruang A101
+BI101,Fisiologi Tumbuhan,"Dr. Sri Kurniawan, M.P.",Rabu,11:10-12:50,Ruang A101
+BI101,Fisiologi Tumbuhan,"Dr. Sri Kurniawan, M.P.",Selasa,13:00-14:40,Ruang A102
+MD102,Biologi Dasar,"Prof. Dr. Ahmad Utami, Ph.D.",Rabu,11:10-12:50,Ruang A102
+MD102,Biologi Dasar,"Prof. Dr. Ahmad Utami, Ph.D.",Senin,07:30-09:10,Ruang A103
+MD102,Biologi Dasar,"Prof. Dr. Ahmad Utami, Ph.D.",Rabu,09:20-11:00,Ruang A103
+MD102,Biologi Dasar,"Prof. Dr. Ahmad Utami, Ph.D.",Jumat,11:10-12:50,Ruang A101
+MD102,Biologi Dasar,"Prof. Dr. Ahmad Utami, Ph.D.",Senin,14:50-16:30,Ruang A103
+MD102,Biologi Dasar,"Prof. Dr. Ahmad Utami, Ph.D.",Rabu,07:30-09:10,Ruang A101
+ST101,Statistika Nonparametrik,"Dr. Dimas Rahayu, M.Si.",Kamis,11:10-12:50,Ruang A102
+ST101,Statistika Nonparametrik,"Dr. Dimas Rahayu, M.Si.",Senin,13:00-14:40,Ruang A103
+ST101,Statistika Nonparametrik,"Dr. Dimas Rahayu, M.Si.",Rabu,14:50-16:30,Ruang A104
+ST101,Statistika Nonparametrik,"Dr. Dimas Rahayu, M.Si.",Selasa,11:10-12:50,Ruang A103
+FI102,Fisika Zat Padat,"Dr. Sri Kurniawan, M.P.",Jumat,11:10-12:50,Ruang A104
+FI102,Fisika Zat Padat,"Dr. Sri Kurniawan, M.P.",Senin,09:20-11:00,Ruang A101
+FI102,Fisika Zat Padat,"Dr. Sri Kurniawan, M.P.",Senin,14:50-16:30,Ruang A101
+FI102,Fisika Zat Padat,"Dr. Sri Kurniawan, M.P.",Kamis,07:30-09:10,Ruang A104
+FI102,Fisika Zat Padat,"Dr. Sri Kurniawan, M.P.",Jumat,09:20-11:00,Ruang A103
+KI102,Kimia Lingkungan,"Sri Maharani, M.Sc.",Kamis,14:50-16:30,Ruang A101
+KI102,Kimia Lingkungan,"Sri Maharani, M.Sc.",Jumat,14:50-16:30,Ruang A104
+KI102,Kimia Lingkungan,"Sri Maharani, M.Sc.",Jumat,07:30-09:10,Ruang A102
+KI102,Kimia Lingkungan,"Sri Maharani, M.Sc.",Senin,09:20-11:00,Ruang A104
+IF101,Pengolahan Citra Digital,"Dr. Ratna Kusuma, M.Kom.",Selasa,09:20-11:00,Ruang A102
+IF101,Pengolahan Citra Digital,"Dr. Ratna Kusuma, M.Kom.",Kamis,11:10-12:50,Ruang A104
+IF101,Pengolahan Citra Digital,"Dr. Ratna Kusuma, M.Kom.",Rabu,13:00-14:40,Ruang A103
+FI103,Fisika Modern,"Sri Maharani, M.Sc.",Selasa,09:20-11:00,Ruang A104
+FI103,Fisika Modern,"Sri Maharani, M.Sc.",Senin,11:10-12:50,Ruang A104
+FI103,Fisika Modern,"Sri Maharani, M.Sc.",Rabu,07:30-09:10,Ruang A102
+BI102,Botani,"Prof. Dr. Ayu Setiawan, M.Si.",Selasa,11:10-12:50,Ruang A104
+BI102,Botani,"Prof. Dr. Ayu Setiawan, M.Si.",Selasa,14:50-16:30,Ruang A104
+BI102,Botani,"Prof. Dr. Ayu Setiawan, M.Si.",Senin,11:10-12:50,Ruang A103
+BI102,Botani,"Prof. Dr. Ayu Setiawan, M.Si.",Kamis,14:50-16:30,Ruang A102
+BI102,Botani,"Prof. Dr. Ayu Setiawan, M.Si.",Jumat,14:50-16:30,Ruang A103
+BI102,Botani,"Prof. Dr. Ayu Setiawan, M.Si.",Jumat,11:10-12:50,Ruang A103
+BI103,Biokimia,"Prof. Dr. Ayu Setiawan, M.Si.",Kamis,09:20-11:00,Ruang A101
+BI103,Biokimia,"Prof. Dr. Ayu Setiawan, M.Si.",Senin,14:50-16:30,Ruang A104
+ST102,Komputasi Statistik,"Dr. Dimas Rahayu, M.Si.",Senin,09:20-11:00,Ruang A102
+ST102,Komputasi Statistik,"Dr. Dimas Rahayu, M.Si.",Senin,11:10-12:50,Ruang A102
+ST102,Komputasi Statistik,"Dr. Dimas Rahayu, M.Si.",Rabu,13:00-14:40,Ruang A102
+ST102,Komputasi Statistik,"Dr. Dimas Rahayu, M.Si.",Kamis,07:30-09:10,Ruang A102
+ST102,Komputasi Statistik,"Dr. Dimas Rahayu, M.Si.",Jumat,11:10-12:50,Ruang A102
+ST102,Komputasi Statistik,"Dr. Dimas Rahayu, M.Si.",Jumat,14:50-16:30,Ruang A101
+BI104,Zoologi,"Prof. Dr. Ayu Setiawan, M.Si.",Senin,07:30-09:10,Ruang A104
+BI104,Zoologi,"Prof. Dr. Ayu Setiawan, M.Si.",Jumat,09:20-11:00,Ruang A104
+ST103,Deret Waktu,"Dr. Dimas Rahayu, M.Si.",Rabu,09:20-11:00,Ruang A101
+ST103,Deret Waktu,"Dr. Dimas Rahayu, M.Si.",Selasa,13:00-14:40,Ruang A103
+ST103,Deret Waktu,"Dr. Dimas Rahayu, M.Si.",Rabu,07:30-09:10,Ruang A104
+ST103,Deret Waktu,"Dr. Dimas Rahayu, M.Si.",Jumat,13:00-14:40,Ruang A104
+MKU101,Seminar,"Prof. Dr. Hendra Pratama, Ph.D.",Senin,11:10-12:50,Ruang A101
+MKU101,Seminar,"Prof. Dr. Hendra Pratama, Ph.D.",Senin,14:50-16:30,Ruang A102
+MKU101,Seminar,"Prof. Dr. Hendra Pratama, Ph.D.",Selasa,13:00-14:40,Ruang A101
+BI105,Ekologi,"Prof. Dr. Ayu Setiawan, M.Si.",Rabu,09:20-11:00,Ruang A102
+BI105,Ekologi,"Prof. Dr. Ayu Setiawan, M.Si.",Kamis,13:00-14:40,Ruang A103
+BI105,Ekologi,"Prof. Dr. Ayu Setiawan, M.Si.",Jumat,13:00-14:40,Ruang A101
+MKU102,Kewarganegaraan,"Prof. Dr. Hendra Pratama, Ph.D.",Jumat,14:50-16:30,Ruang A102
+MKU102,Kewarganegaraan,"Prof. Dr. Hendra Pratama, Ph.D.",Kamis,07:30-09:10,Ruang A103
+MKU102,Kewarganegaraan,"Prof. Dr. Hendra Pratama, Ph.D.",Kamis,11:10-12:50,Ruang A103
+ST104,Analisis Regresi,"Dr. Ratna Kusuma, M.Kom.",Kamis,13:00-14:40,Ruang A101
+ST104,Analisis Regresi,"Dr. Ratna Kusuma, M.Kom.",Kamis,09:20-11:00,Ruang A102
+ST104,Analisis Regresi,"Dr. Ratna Kusuma, M.Kom.",Senin,07:30-09:10,Ruang A102
+IF102,Pengantar Data Science,"Prof. Dr. Ahmad Utami, Ph.D.",Selasa,13:00-14:40,Ruang A104
+IF102,Pengantar Data Science,"Prof. Dr. Ahmad Utami, Ph.D.",Kamis,13:00-14:40,Ruang A104
+IF102,Pengantar Data Science,"Prof. Dr. Ahmad Utami, Ph.D.",Senin,09:20-11:00,Ruang A103

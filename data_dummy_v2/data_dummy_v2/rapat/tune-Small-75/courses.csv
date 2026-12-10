@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MA101,Analisis Real,Matematika,D001,"Dr. Rina Rahayu, M.Sc.",3,46,1
+FI101,Fisika Komputasi,Fisika,D002,"Ayu Handoko, Ph.D.",6,51,5
+MD101,Biologi Dasar,Mata Kuliah Dasar,D001,"Dr. Rina Rahayu, M.Sc.",5,33,5
+MKU101,Metodologi Penelitian,Mata Kuliah Umum,D003,"Dr. Citra Permata, M.Si.",4,60,4
+ST101,Rancangan Percobaan,Statistika,D004,"Dr. Dewi Rahayu, M.Stat.",3,33,2
+FI102,Elektromagnetika,Fisika,D002,"Ayu Handoko, Ph.D.",6,47,4
+ST102,Analisis Regresi,Statistika,D004,"Dr. Dewi Rahayu, M.Stat.",4,58,2
+MA102,Teori Graf,Matematika,D001,"Dr. Rina Rahayu, M.Sc.",4,43,3
+MKU102,Kewarganegaraan,Mata Kuliah Umum,D003,"Dr. Citra Permata, M.Si.",6,53,5
+FI103,Gelombang,Fisika,D002,"Ayu Handoko, Ph.D.",4,22,2

@@ -1,0 +1,46 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MA101,Analisis Real,"Dr. Rina Rahayu, M.Sc.",Senin,13:00-14:40,Ruang A101
+MA101,Analisis Real,"Dr. Rina Rahayu, M.Sc.",Senin,11:10-12:50,Ruang A101
+MA101,Analisis Real,"Dr. Rina Rahayu, M.Sc.",Selasa,13:00-14:40,Ruang A102
+FI101,Fisika Komputasi,"Ayu Handoko, Ph.D.",Senin,11:10-12:50,Ruang A103
+FI101,Fisika Komputasi,"Ayu Handoko, Ph.D.",Selasa,07:30-09:10,Ruang A102
+FI101,Fisika Komputasi,"Ayu Handoko, Ph.D.",Rabu,11:10-12:50,Ruang A103
+FI101,Fisika Komputasi,"Ayu Handoko, Ph.D.",Kamis,11:10-12:50,Ruang A102
+FI101,Fisika Komputasi,"Ayu Handoko, Ph.D.",Jumat,13:00-14:40,Ruang A101
+FI101,Fisika Komputasi,"Ayu Handoko, Ph.D.",Kamis,07:30-09:10,Ruang A102
+MD101,Biologi Dasar,"Dr. Rina Rahayu, M.Sc.",Selasa,11:10-12:50,Ruang A101
+MD101,Biologi Dasar,"Dr. Rina Rahayu, M.Sc.",Selasa,07:30-09:10,Ruang A101
+MD101,Biologi Dasar,"Dr. Rina Rahayu, M.Sc.",Jumat,09:20-11:00,Ruang A101
+MD101,Biologi Dasar,"Dr. Rina Rahayu, M.Sc.",Selasa,09:20-11:00,Ruang A103
+MD101,Biologi Dasar,"Dr. Rina Rahayu, M.Sc.",Jumat,11:10-12:50,Ruang A102
+MKU101,Metodologi Penelitian,"Dr. Citra Permata, M.Si.",Senin,09:20-11:00,Ruang A103
+MKU101,Metodologi Penelitian,"Dr. Citra Permata, M.Si.",Selasa,11:10-12:50,Ruang A103
+MKU101,Metodologi Penelitian,"Dr. Citra Permata, M.Si.",Jumat,13:00-14:40,Ruang A102
+MKU101,Metodologi Penelitian,"Dr. Citra Permata, M.Si.",Kamis,13:00-14:40,Ruang A103
+ST101,Rancangan Percobaan,"Dr. Dewi Rahayu, M.Stat.",Senin,13:00-14:40,Ruang A103
+ST101,Rancangan Percobaan,"Dr. Dewi Rahayu, M.Stat.",Kamis,13:00-14:40,Ruang A101
+ST101,Rancangan Percobaan,"Dr. Dewi Rahayu, M.Stat.",Rabu,09:20-11:00,Ruang A103
+FI102,Elektromagnetika,"Ayu Handoko, Ph.D.",Jumat,11:10-12:50,Ruang A103
+FI102,Elektromagnetika,"Ayu Handoko, Ph.D.",Selasa,09:20-11:00,Ruang A102
+FI102,Elektromagnetika,"Ayu Handoko, Ph.D.",Senin,09:20-11:00,Ruang A102
+FI102,Elektromagnetika,"Ayu Handoko, Ph.D.",Kamis,13:00-14:40,Ruang A102
+FI102,Elektromagnetika,"Ayu Handoko, Ph.D.",Selasa,13:00-14:40,Ruang A103
+FI102,Elektromagnetika,"Ayu Handoko, Ph.D.",Jumat,09:20-11:00,Ruang A102
+ST102,Analisis Regresi,"Dr. Dewi Rahayu, M.Stat.",Senin,07:30-09:10,Ruang A103
+ST102,Analisis Regresi,"Dr. Dewi Rahayu, M.Stat.",Rabu,11:10-12:50,Ruang A102
+ST102,Analisis Regresi,"Dr. Dewi Rahayu, M.Stat.",Kamis,07:30-09:10,Ruang A103
+ST102,Analisis Regresi,"Dr. Dewi Rahayu, M.Stat.",Kamis,11:10-12:50,Ruang A101
+MA102,Teori Graf,"Dr. Rina Rahayu, M.Sc.",Senin,09:20-11:00,Ruang A101
+MA102,Teori Graf,"Dr. Rina Rahayu, M.Sc.",Rabu,13:00-14:40,Ruang A102
+MA102,Teori Graf,"Dr. Rina Rahayu, M.Sc.",Kamis,07:30-09:10,Ruang A101
+MA102,Teori Graf,"Dr. Rina Rahayu, M.Sc.",Rabu,07:30-09:10,Ruang A102
+MKU102,Kewarganegaraan,"Dr. Citra Permata, M.Si.",Selasa,09:20-11:00,Ruang A101
+MKU102,Kewarganegaraan,"Dr. Citra Permata, M.Si.",Kamis,09:20-11:00,Ruang A101
+MKU102,Kewarganegaraan,"Dr. Citra Permata, M.Si.",Rabu,07:30-09:10,Ruang A101
+MKU102,Kewarganegaraan,"Dr. Citra Permata, M.Si.",Rabu,11:10-12:50,Ruang A101
+MKU102,Kewarganegaraan,"Dr. Citra Permata, M.Si.",Senin,13:00-14:40,Ruang A102
+MKU102,Kewarganegaraan,"Dr. Citra Permata, M.Si.",Selasa,07:30-09:10,Ruang A103
+FI103,Gelombang,"Ayu Handoko, Ph.D.",Selasa,11:10-12:50,Ruang A102
+FI103,Gelombang,"Ayu Handoko, Ph.D.",Kamis,09:20-11:00,Ruang A103
+FI103,Gelombang,"Ayu Handoko, Ph.D.",Senin,07:30-09:10,Ruang A101
+FI103,Gelombang,"Ayu Handoko, Ph.D.",Rabu,07:30-09:10,Ruang A103

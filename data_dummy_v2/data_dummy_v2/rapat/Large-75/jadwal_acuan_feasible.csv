@@ -1,0 +1,113 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MD101,Ilmu Pengetahuan Alam Dasar,"Fajar Permata, M.P.",Rabu,14:50-16:30,Ruang A101
+MD101,Ilmu Pengetahuan Alam Dasar,"Fajar Permata, M.P.",Kamis,11:10-12:50,Ruang A101
+MD101,Ilmu Pengetahuan Alam Dasar,"Fajar Permata, M.P.",Kamis,16:40-18:20,Ruang A104
+MD101,Ilmu Pengetahuan Alam Dasar,"Fajar Permata, M.P.",Jumat,14:50-16:30,Ruang A101
+BI101,Botani,"Budi Lestari, Ph.D.",Jumat,13:00-14:40,Ruang A104
+BI101,Botani,"Budi Lestari, Ph.D.",Senin,16:40-18:20,Ruang A103
+FI101,Fisika Komputasi,"Fajar Permata, M.P.",Senin,11:10-12:50,Ruang A102
+FI101,Fisika Komputasi,"Fajar Permata, M.P.",Jumat,16:40-18:20,Ruang B101
+FI101,Fisika Komputasi,"Fajar Permata, M.P.",Selasa,13:00-14:40,Ruang A103
+FI101,Fisika Komputasi,"Fajar Permata, M.P.",Kamis,13:00-14:40,Ruang B101
+MD102,Matematika Dasar,"Dr. Ratna Santoso, M.Sc.",Selasa,13:00-14:40,Ruang A101
+MD102,Matematika Dasar,"Dr. Ratna Santoso, M.Sc.",Senin,16:40-18:20,Ruang A102
+MA101,Optimisasi,"Dr. Dimas Hidayat, M.P.",Senin,14:50-16:30,Ruang A103
+MA101,Optimisasi,"Dr. Dimas Hidayat, M.P.",Kamis,14:50-16:30,Ruang A101
+MA101,Optimisasi,"Dr. Dimas Hidayat, M.P.",Jumat,07:30-09:10,Ruang A104
+MA101,Optimisasi,"Dr. Dimas Hidayat, M.P.",Jumat,14:50-16:30,Ruang B101
+MD103,Logika dan Himpunan,"Ratna Firmansyah, Ph.D.",Jumat,16:40-18:20,Ruang A103
+MD103,Logika dan Himpunan,"Ratna Firmansyah, Ph.D.",Jumat,14:50-16:30,Ruang A103
+ST101,Rancangan Percobaan,"Ratna Firmansyah, Ph.D.",Jumat,11:10-12:50,Ruang A102
+ST101,Rancangan Percobaan,"Ratna Firmansyah, Ph.D.",Senin,14:50-16:30,Ruang B101
+ST101,Rancangan Percobaan,"Ratna Firmansyah, Ph.D.",Kamis,07:30-09:10,Ruang A101
+ST101,Rancangan Percobaan,"Ratna Firmansyah, Ph.D.",Rabu,13:00-14:40,Ruang B101
+ST102,Statistika Nonparametrik,"Hadi Utami, M.M.",Selasa,09:20-11:00,Ruang B101
+ST102,Statistika Nonparametrik,"Hadi Utami, M.M.",Selasa,11:10-12:50,Ruang B101
+ST102,Statistika Nonparametrik,"Hadi Utami, M.M.",Senin,16:40-18:20,Ruang A101
+ST102,Statistika Nonparametrik,"Hadi Utami, M.M.",Rabu,07:30-09:10,Ruang A104
+ST102,Statistika Nonparametrik,"Hadi Utami, M.M.",Senin,07:30-09:10,Ruang A102
+ST102,Statistika Nonparametrik,"Hadi Utami, M.M.",Senin,11:10-12:50,Ruang A104
+BI102,Biologi Molekuler,"Fajar Permata, M.P.",Senin,13:00-14:40,Ruang B101
+BI102,Biologi Molekuler,"Fajar Permata, M.P.",Selasa,11:10-12:50,Ruang A101
+BI102,Biologi Molekuler,"Fajar Permata, M.P.",Selasa,07:30-09:10,Ruang B101
+BI102,Biologi Molekuler,"Fajar Permata, M.P.",Jumat,09:20-11:00,Ruang A101
+BI102,Biologi Molekuler,"Fajar Permata, M.P.",Kamis,09:20-11:00,Ruang A102
+BI102,Biologi Molekuler,"Fajar Permata, M.P.",Rabu,11:10-12:50,Ruang A104
+BI103,Fisiologi Tumbuhan,"Fajar Permata, M.P.",Jumat,07:30-09:10,Ruang B101
+BI103,Fisiologi Tumbuhan,"Fajar Permata, M.P.",Senin,07:30-09:10,Ruang B101
+BI103,Fisiologi Tumbuhan,"Fajar Permata, M.P.",Jumat,11:10-12:50,Ruang A101
+MA102,Persamaan Diferensial,"Fajar Permata, M.P.",Rabu,07:30-09:10,Ruang A102
+MA102,Persamaan Diferensial,"Fajar Permata, M.P.",Selasa,14:50-16:30,Ruang A104
+MA102,Persamaan Diferensial,"Fajar Permata, M.P.",Kamis,07:30-09:10,Ruang A104
+MD104,Fisika Dasar,"Agus Susanto, Ph.D.",Kamis,14:50-16:30,Ruang A103
+MD104,Fisika Dasar,"Agus Susanto, Ph.D.",Selasa,11:10-12:50,Ruang A102
+MD104,Fisika Dasar,"Agus Susanto, Ph.D.",Rabu,09:20-11:00,Ruang B101
+MD104,Fisika Dasar,"Agus Susanto, Ph.D.",Senin,09:20-11:00,Ruang B101
+KI101,Kimia Polimer,"Budi Lestari, Ph.D.",Senin,13:00-14:40,Ruang A102
+KI101,Kimia Polimer,"Budi Lestari, Ph.D.",Kamis,13:00-14:40,Ruang A103
+KI101,Kimia Polimer,"Budi Lestari, Ph.D.",Jumat,07:30-09:10,Ruang A101
+IF101,Jaringan Komputer,"Dr. Yusuf Saputra, Ph.D.",Kamis,16:40-18:20,Ruang A103
+IF101,Jaringan Komputer,"Dr. Yusuf Saputra, Ph.D.",Rabu,09:20-11:00,Ruang A103
+IF101,Jaringan Komputer,"Dr. Yusuf Saputra, Ph.D.",Jumat,16:40-18:20,Ruang A101
+IF101,Jaringan Komputer,"Dr. Yusuf Saputra, Ph.D.",Rabu,13:00-14:40,Ruang A101
+IF101,Jaringan Komputer,"Dr. Yusuf Saputra, Ph.D.",Kamis,14:50-16:30,Ruang A102
+IF101,Jaringan Komputer,"Dr. Yusuf Saputra, Ph.D.",Jumat,11:10-12:50,Ruang A103
+MD105,Algoritma Dasar,"Dr. Yusuf Saputra, Ph.D.",Selasa,14:50-16:30,Ruang A102
+MD105,Algoritma Dasar,"Dr. Yusuf Saputra, Ph.D.",Jumat,13:00-14:40,Ruang A103
+MD105,Algoritma Dasar,"Dr. Yusuf Saputra, Ph.D.",Senin,07:30-09:10,Ruang A101
+FI102,Mekanika,"Dr. Ratna Santoso, M.Sc.",Jumat,11:10-12:50,Ruang B101
+FI102,Mekanika,"Dr. Ratna Santoso, M.Sc.",Senin,13:00-14:40,Ruang A103
+FI102,Mekanika,"Dr. Ratna Santoso, M.Sc.",Jumat,07:30-09:10,Ruang A102
+FI102,Mekanika,"Dr. Ratna Santoso, M.Sc.",Rabu,16:40-18:20,Ruang A104
+FI102,Mekanika,"Dr. Ratna Santoso, M.Sc.",Rabu,07:30-09:10,Ruang B101
+SI101,Pemodelan Proses Bisnis,"Hadi Utami, M.M.",Senin,14:50-16:30,Ruang A101
+SI101,Pemodelan Proses Bisnis,"Hadi Utami, M.M.",Rabu,16:40-18:20,Ruang A101
+SI101,Pemodelan Proses Bisnis,"Hadi Utami, M.M.",Kamis,14:50-16:30,Ruang B101
+SI101,Pemodelan Proses Bisnis,"Hadi Utami, M.M.",Kamis,09:20-11:00,Ruang A104
+MD106,Statistika Dasar,"Dr. Dimas Hidayat, M.P.",Selasa,09:20-11:00,Ruang A101
+MD106,Statistika Dasar,"Dr. Dimas Hidayat, M.P.",Kamis,09:20-11:00,Ruang A103
+MD106,Statistika Dasar,"Dr. Dimas Hidayat, M.P.",Jumat,13:00-14:40,Ruang B101
+SI102,E-Commerce,"Ratna Firmansyah, Ph.D.",Jumat,09:20-11:00,Ruang A103
+SI102,E-Commerce,"Ratna Firmansyah, Ph.D.",Kamis,11:10-12:50,Ruang B101
+SI102,E-Commerce,"Ratna Firmansyah, Ph.D.",Selasa,16:40-18:20,Ruang A103
+SI102,E-Commerce,"Ratna Firmansyah, Ph.D.",Senin,07:30-09:10,Ruang A103
+BI104,Biologi Sel,"Dr. Dimas Hidayat, M.P.",Kamis,11:10-12:50,Ruang A103
+BI104,Biologi Sel,"Dr. Dimas Hidayat, M.P.",Jumat,16:40-18:20,Ruang A104
+BI104,Biologi Sel,"Dr. Dimas Hidayat, M.P.",Kamis,07:30-09:10,Ruang A103
+BI104,Biologi Sel,"Dr. Dimas Hidayat, M.P.",Senin,09:20-11:00,Ruang A101
+MA103,Aljabar Abstrak,"Budi Lestari, Ph.D.",Senin,09:20-11:00,Ruang A103
+MA103,Aljabar Abstrak,"Budi Lestari, Ph.D.",Senin,11:10-12:50,Ruang A103
+MA103,Aljabar Abstrak,"Budi Lestari, Ph.D.",Jumat,11:10-12:50,Ruang A104
+SI103,Tata Kelola TI,"Agus Susanto, Ph.D.",Kamis,13:00-14:40,Ruang A104
+SI103,Tata Kelola TI,"Agus Susanto, Ph.D.",Senin,11:10-12:50,Ruang B101
+SI103,Tata Kelola TI,"Agus Susanto, Ph.D.",Kamis,16:40-18:20,Ruang A101
+SI103,Tata Kelola TI,"Agus Susanto, Ph.D.",Kamis,07:30-09:10,Ruang A102
+SI103,Tata Kelola TI,"Agus Susanto, Ph.D.",Selasa,14:50-16:30,Ruang A101
+MA104,Kalkulus I,"Dr. Dimas Hidayat, M.P.",Rabu,13:00-14:40,Ruang A102
+MA104,Kalkulus I,"Dr. Dimas Hidayat, M.P.",Jumat,09:20-11:00,Ruang A102
+MA104,Kalkulus I,"Dr. Dimas Hidayat, M.P.",Senin,13:00-14:40,Ruang A104
+MA104,Kalkulus I,"Dr. Dimas Hidayat, M.P.",Selasa,11:10-12:50,Ruang A103
+MA104,Kalkulus I,"Dr. Dimas Hidayat, M.P.",Selasa,07:30-09:10,Ruang A102
+MD107,Biologi Dasar,"Hadi Utami, M.M.",Senin,13:00-14:40,Ruang A101
+MD107,Biologi Dasar,"Hadi Utami, M.M.",Kamis,13:00-14:40,Ruang A102
+SI104,Audit Sistem Informasi,"Ratna Firmansyah, Ph.D.",Selasa,11:10-12:50,Ruang A104
+SI104,Audit Sistem Informasi,"Ratna Firmansyah, Ph.D.",Senin,09:20-11:00,Ruang A102
+SI104,Audit Sistem Informasi,"Ratna Firmansyah, Ph.D.",Rabu,09:20-11:00,Ruang A104
+MD108,Pengantar Teknologi Informasi,"Budi Lestari, Ph.D.",Selasa,09:20-11:00,Ruang A103
+MD108,Pengantar Teknologi Informasi,"Budi Lestari, Ph.D.",Selasa,07:30-09:10,Ruang A104
+MD108,Pengantar Teknologi Informasi,"Budi Lestari, Ph.D.",Selasa,16:40-18:20,Ruang A104
+KI102,Biokimia Dasar,"Budi Lestari, Ph.D.",Selasa,14:50-16:30,Ruang B101
+KI102,Biokimia Dasar,"Budi Lestari, Ph.D.",Kamis,16:40-18:20,Ruang B101
+KI102,Biokimia Dasar,"Budi Lestari, Ph.D.",Kamis,11:10-12:50,Ruang A104
+KI102,Biokimia Dasar,"Budi Lestari, Ph.D.",Rabu,14:50-16:30,Ruang B101
+KI102,Biokimia Dasar,"Budi Lestari, Ph.D.",Senin,14:50-16:30,Ruang A102
+IF102,Pengolahan Citra Digital,"Dr. Yusuf Saputra, Ph.D.",Kamis,07:30-09:10,Ruang B101
+IF102,Pengolahan Citra Digital,"Dr. Yusuf Saputra, Ph.D.",Jumat,09:20-11:00,Ruang B101
+IF102,Pengolahan Citra Digital,"Dr. Yusuf Saputra, Ph.D.",Selasa,13:00-14:40,Ruang A104
+IF102,Pengolahan Citra Digital,"Dr. Yusuf Saputra, Ph.D.",Jumat,07:30-09:10,Ruang A103
+IF102,Pengolahan Citra Digital,"Dr. Yusuf Saputra, Ph.D.",Kamis,09:20-11:00,Ruang A101
+MD109,Kimia Dasar,"Dr. Yusuf Saputra, Ph.D.",Rabu,14:50-16:30,Ruang A102
+MD109,Kimia Dasar,"Dr. Yusuf Saputra, Ph.D.",Selasa,09:20-11:00,Ruang A102
+ST103,Deret Waktu,"Dr. Yusuf Saputra, Ph.D.",Rabu,16:40-18:20,Ruang A102
+ST103,Deret Waktu,"Dr. Yusuf Saputra, Ph.D.",Selasa,07:30-09:10,Ruang A103
+ST103,Deret Waktu,"Dr. Yusuf Saputra, Ph.D.",Senin,09:20-11:00,Ruang A104

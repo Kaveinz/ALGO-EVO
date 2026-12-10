@@ -1,0 +1,22 @@
+curriculum_id,curriculum_name,course_id,course_name
+FI-S7,Fisika - Semester 7,FI101,Mekanika
+FI-S7,Fisika - Semester 7,FI102,Termodinamika
+FI-S7,Fisika - Semester 7,MD102,Statistika Dasar
+ST-S3,Statistika - Semester 3,ST103,Metode Survei
+ST-S3,Statistika - Semester 3,MD101,Algoritma Dasar
+ST-S3,Statistika - Semester 3,ST101,Deret Waktu
+ST-S3,Statistika - Semester 3,ST102,Analisis Regresi
+IF-S5,Teknik Informatika - Semester 5,IF103,Kecerdasan Buatan
+IF-S5,Teknik Informatika - Semester 5,IF104,Pengolahan Citra Digital
+IF-S5,Teknik Informatika - Semester 5,IF102,Sistem Operasi
+IF-S5,Teknik Informatika - Semester 5,IF101,Pemrograman Mobile
+IF-S5,Teknik Informatika - Semester 5,IF105,Pemrograman Web
+KI-S1,Kimia - Semester 1,KI102,Biokimia Dasar
+KI-S1,Kimia - Semester 1,KI104,Kimia Fisika
+KI-S1,Kimia - Semester 1,KI103,Kimia Material
+KI-S1,Kimia - Semester 1,KI101,Kimia Anorganik
+SI-S5,Sistem Informasi - Semester 5,SI103,Basis Data Lanjut
+SI-S5,Sistem Informasi - Semester 5,SI102,Business Intelligence
+SI-S5,Sistem Informasi - Semester 5,SI101,Pemodelan Proses Bisnis
+SI-S5,Sistem Informasi - Semester 5,MD101,Algoritma Dasar
+SI-S5,Sistem Informasi - Semester 5,MD102,Statistika Dasar

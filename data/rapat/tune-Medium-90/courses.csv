@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Kimia Dasar,Mata Kuliah Dasar,D001,"Dr. Putri Handoko, Ph.D.",2,46,2
+SI101,Business Intelligence,Sistem Informasi,D008,"Prof. Dr. Tony Saputra, Ph.D.",5,58,4
+MA101,Aljabar Linear,Matematika,D002,"Dr. Dewi Handoko, M.Si.",3,40,2
+ST101,Analisis Multivariat,Statistika,D003,"Fajar Kurniawan, Ph.D.",4,59,4
+FI101,Elektromagnetika,Fisika,D005,"Agus Saputra, M.Si.",5,18,3
+FI102,Fisika Zat Padat,Fisika,D002,"Dr. Dewi Handoko, M.Si.",7,34,4
+KI101,Elektrokimia,Kimia,D004,"Dr. Sri Wibowo, M.Sc.",7,17,4
+SI102,Sistem Informasi Manajemen,Sistem Informasi,D001,"Dr. Putri Handoko, Ph.D.",7,23,4
+ST102,Statistika Bayesian,Statistika,D007,"Wahyu Santoso, Ph.D.",6,58,4
+ST103,Statistika Nonparametrik,Statistika,D007,"Wahyu Santoso, Ph.D.",2,56,1
+KI102,Biokimia Dasar,Kimia,D004,"Dr. Sri Wibowo, M.Sc.",4,27,3
+MD102,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D002,"Dr. Dewi Handoko, M.Si.",2,47,1
+MA102,Kalkulus I,Matematika,D006,"Prof. Dr. Tony Wibowo, M.Si.",5,20,4
+MKU101,Seminar,Mata Kuliah Umum,D001,"Dr. Putri Handoko, Ph.D.",3,41,3
+SI103,Enterprise Resource Planning,Sistem Informasi,D003,"Fajar Kurniawan, Ph.D.",6,38,3
+MKU102,Penulisan Ilmiah,Mata Kuliah Umum,D005,"Agus Saputra, M.Si.",5,42,4
+MKU103,Metodologi Penelitian,Mata Kuliah Umum,D001,"Dr. Putri Handoko, Ph.D.",3,37,1
+KI103,Kimia Analitik,Kimia,D004,"Dr. Sri Wibowo, M.Sc.",3,44,3
+ST104,Komputasi Statistik,Statistika,D003,"Fajar Kurniawan, Ph.D.",5,39,2
+MA103,Riset Operasi,Matematika,D006,"Prof. Dr. Tony Wibowo, M.Si.",6,30,4

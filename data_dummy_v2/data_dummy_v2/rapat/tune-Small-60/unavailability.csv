@@ -1,0 +1,90 @@
+course_id,course_name,day,day_name,period,time
+ST101,Statistika Matematika,0,Senin,0,07:30-09:10
+ST101,Statistika Matematika,0,Senin,1,09:20-11:00
+ST101,Statistika Matematika,0,Senin,2,11:10-12:50
+ST101,Statistika Matematika,1,Selasa,0,07:30-09:10
+ST101,Statistika Matematika,1,Selasa,3,13:00-14:40
+ST101,Statistika Matematika,2,Rabu,2,11:10-12:50
+ST101,Statistika Matematika,3,Kamis,0,07:30-09:10
+ST101,Statistika Matematika,3,Kamis,2,11:10-12:50
+ST101,Statistika Matematika,4,Jumat,3,13:00-14:40
+SI101,Pemodelan Proses Bisnis,0,Senin,1,09:20-11:00
+SI101,Pemodelan Proses Bisnis,0,Senin,2,11:10-12:50
+SI101,Pemodelan Proses Bisnis,0,Senin,3,13:00-14:40
+SI101,Pemodelan Proses Bisnis,1,Selasa,2,11:10-12:50
+SI101,Pemodelan Proses Bisnis,1,Selasa,3,13:00-14:40
+SI101,Pemodelan Proses Bisnis,2,Rabu,2,11:10-12:50
+SI101,Pemodelan Proses Bisnis,3,Kamis,1,09:20-11:00
+SI101,Pemodelan Proses Bisnis,3,Kamis,3,13:00-14:40
+SI101,Pemodelan Proses Bisnis,4,Jumat,3,13:00-14:40
+MD101,Ilmu Pengetahuan Alam Dasar,0,Senin,0,07:30-09:10
+MD101,Ilmu Pengetahuan Alam Dasar,0,Senin,3,13:00-14:40
+MD101,Ilmu Pengetahuan Alam Dasar,1,Selasa,0,07:30-09:10
+MD101,Ilmu Pengetahuan Alam Dasar,1,Selasa,1,09:20-11:00
+MD101,Ilmu Pengetahuan Alam Dasar,1,Selasa,3,13:00-14:40
+MD101,Ilmu Pengetahuan Alam Dasar,2,Rabu,1,09:20-11:00
+MD101,Ilmu Pengetahuan Alam Dasar,2,Rabu,3,13:00-14:40
+MD101,Ilmu Pengetahuan Alam Dasar,3,Kamis,0,07:30-09:10
+MD101,Ilmu Pengetahuan Alam Dasar,4,Jumat,0,07:30-09:10
+ST102,Analisis Multivariat,0,Senin,0,07:30-09:10
+ST102,Analisis Multivariat,0,Senin,2,11:10-12:50
+ST102,Analisis Multivariat,0,Senin,3,13:00-14:40
+ST102,Analisis Multivariat,1,Selasa,0,07:30-09:10
+ST102,Analisis Multivariat,1,Selasa,2,11:10-12:50
+ST102,Analisis Multivariat,2,Rabu,1,09:20-11:00
+ST102,Analisis Multivariat,3,Kamis,0,07:30-09:10
+ST102,Analisis Multivariat,3,Kamis,1,09:20-11:00
+ST103,Deret Waktu,0,Senin,2,11:10-12:50
+ST103,Deret Waktu,0,Senin,3,13:00-14:40
+ST103,Deret Waktu,1,Selasa,1,09:20-11:00
+ST103,Deret Waktu,2,Rabu,0,07:30-09:10
+ST103,Deret Waktu,2,Rabu,1,09:20-11:00
+ST103,Deret Waktu,2,Rabu,2,11:10-12:50
+ST103,Deret Waktu,4,Jumat,1,09:20-11:00
+ST103,Deret Waktu,4,Jumat,2,11:10-12:50
+ST103,Deret Waktu,4,Jumat,3,13:00-14:40
+ST104,Data Science,0,Senin,1,09:20-11:00
+ST104,Data Science,0,Senin,2,11:10-12:50
+ST104,Data Science,0,Senin,3,13:00-14:40
+ST104,Data Science,2,Rabu,0,07:30-09:10
+ST104,Data Science,2,Rabu,2,11:10-12:50
+ST104,Data Science,3,Kamis,1,09:20-11:00
+ST104,Data Science,3,Kamis,2,11:10-12:50
+ST104,Data Science,4,Jumat,0,07:30-09:10
+ST104,Data Science,4,Jumat,1,09:20-11:00
+BI101,Biokimia,0,Senin,0,07:30-09:10
+BI101,Biokimia,0,Senin,2,11:10-12:50
+BI101,Biokimia,1,Selasa,1,09:20-11:00
+BI101,Biokimia,1,Selasa,3,13:00-14:40
+BI101,Biokimia,2,Rabu,0,07:30-09:10
+BI101,Biokimia,2,Rabu,3,13:00-14:40
+BI101,Biokimia,3,Kamis,1,09:20-11:00
+BI101,Biokimia,3,Kamis,2,11:10-12:50
+BI101,Biokimia,4,Jumat,3,13:00-14:40
+SI102,E-Commerce,0,Senin,2,11:10-12:50
+SI102,E-Commerce,0,Senin,3,13:00-14:40
+SI102,E-Commerce,1,Selasa,1,09:20-11:00
+SI102,E-Commerce,1,Selasa,2,11:10-12:50
+SI102,E-Commerce,2,Rabu,1,09:20-11:00
+SI102,E-Commerce,3,Kamis,0,07:30-09:10
+SI102,E-Commerce,3,Kamis,2,11:10-12:50
+SI102,E-Commerce,4,Jumat,1,09:20-11:00
+SI102,E-Commerce,4,Jumat,3,13:00-14:40
+BI102,Fisiologi Tumbuhan,0,Senin,0,07:30-09:10
+BI102,Fisiologi Tumbuhan,0,Senin,3,13:00-14:40
+BI102,Fisiologi Tumbuhan,1,Selasa,2,11:10-12:50
+BI102,Fisiologi Tumbuhan,2,Rabu,0,07:30-09:10
+BI102,Fisiologi Tumbuhan,2,Rabu,1,09:20-11:00
+BI102,Fisiologi Tumbuhan,3,Kamis,2,11:10-12:50
+BI102,Fisiologi Tumbuhan,4,Jumat,1,09:20-11:00
+BI102,Fisiologi Tumbuhan,4,Jumat,2,11:10-12:50
+BI102,Fisiologi Tumbuhan,4,Jumat,3,13:00-14:40
+MD102,Pengantar Teknologi Informasi,1,Selasa,0,07:30-09:10
+MD102,Pengantar Teknologi Informasi,1,Selasa,2,11:10-12:50
+MD102,Pengantar Teknologi Informasi,1,Selasa,3,13:00-14:40
+MD102,Pengantar Teknologi Informasi,2,Rabu,0,07:30-09:10
+MD102,Pengantar Teknologi Informasi,2,Rabu,1,09:20-11:00
+MD102,Pengantar Teknologi Informasi,3,Kamis,1,09:20-11:00
+MD102,Pengantar Teknologi Informasi,3,Kamis,3,13:00-14:40
+MD102,Pengantar Teknologi Informasi,4,Jumat,0,07:30-09:10
+MD102,Pengantar Teknologi Informasi,4,Jumat,2,11:10-12:50

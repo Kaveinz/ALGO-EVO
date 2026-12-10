@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D002,"Nina Handoko, Ph.D.",4,35,3
+MD102,Statistika Dasar,Mata Kuliah Dasar,D001,"Prof. Dr. Budi Purnama, Ph.D.",2,18,1
+MD103,Logika dan Himpunan,Mata Kuliah Dasar,D001,"Prof. Dr. Budi Purnama, Ph.D.",2,45,2
+MD104,Bahasa Inggris,Mata Kuliah Dasar,D004,"Dr. Maya Rahayu, M.Sc.",3,42,1
+MA101,Matematika Diskrit,Matematika,D003,"Dr. Eko Saputra, M.Si.",2,31,1
+SI101,Sistem Informasi Manajemen,Sistem Informasi,D001,"Prof. Dr. Budi Purnama, Ph.D.",2,35,2
+FI101,Elektromagnetika,Fisika,D002,"Nina Handoko, Ph.D.",3,28,3
+ST101,Deret Waktu,Statistika,D001,"Prof. Dr. Budi Purnama, Ph.D.",3,21,1
+MD105,Kimia Dasar,Mata Kuliah Dasar,D003,"Dr. Eko Saputra, M.Si.",3,28,2
+MD106,Biologi Dasar,Mata Kuliah Dasar,D001,"Prof. Dr. Budi Purnama, Ph.D.",4,22,3
+MA102,Pemodelan Matematika,Matematika,D003,"Dr. Eko Saputra, M.Si.",4,22,4
+SI102,Tata Kelola TI,Sistem Informasi,D004,"Dr. Maya Rahayu, M.Sc.",2,47,2
+SI103,Visualisasi Data,Sistem Informasi,D004,"Dr. Maya Rahayu, M.Sc.",2,31,1
+MA103,Riset Operasi,Matematika,D003,"Dr. Eko Saputra, M.Si.",3,21,1
+FI102,Fisika Komputasi,Fisika,D005,"Bambang Maharani, M.Si.",3,43,3
+FI103,Termodinamika,Fisika,D002,"Nina Handoko, Ph.D.",3,41,2
+MA104,Metode Numerik,Matematika,D004,"Dr. Maya Rahayu, M.Sc.",6,41,4
+KI101,Elektrokimia,Kimia,D002,"Nina Handoko, Ph.D.",3,29,2
+MD107,Matematika Dasar,Mata Kuliah Dasar,D001,"Prof. Dr. Budi Purnama, Ph.D.",3,51,1
+FI104,Fisika Modern,Fisika,D002,"Nina Handoko, Ph.D.",3,57,1
