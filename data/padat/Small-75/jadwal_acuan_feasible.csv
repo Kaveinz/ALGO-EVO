@@ -1,0 +1,46 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+SI101,Analisis dan Perancangan Sistem,"Prof. Dr. Ahmad Hidayat, M.M.",Kamis,09:20-11:00,Ruang A103
+SI101,Analisis dan Perancangan Sistem,"Prof. Dr. Ahmad Hidayat, M.M.",Rabu,13:00-14:40,Ruang A103
+SI101,Analisis dan Perancangan Sistem,"Prof. Dr. Ahmad Hidayat, M.M.",Jumat,07:30-09:10,Ruang A101
+SI101,Analisis dan Perancangan Sistem,"Prof. Dr. Ahmad Hidayat, M.M.",Jumat,13:00-14:40,Ruang A103
+SI101,Analisis dan Perancangan Sistem,"Prof. Dr. Ahmad Hidayat, M.M.",Selasa,07:30-09:10,Ruang A102
+SI101,Analisis dan Perancangan Sistem,"Prof. Dr. Ahmad Hidayat, M.M.",Senin,09:20-11:00,Ruang A103
+MKU101,Bahasa Indonesia,"Dr. Rina Maharani, M.Si.",Kamis,07:30-09:10,Ruang A102
+MKU101,Bahasa Indonesia,"Dr. Rina Maharani, M.Si.",Jumat,07:30-09:10,Ruang A102
+MKU101,Bahasa Indonesia,"Dr. Rina Maharani, M.Si.",Jumat,09:20-11:00,Ruang A102
+MKU101,Bahasa Indonesia,"Dr. Rina Maharani, M.Si.",Rabu,11:10-12:50,Ruang A102
+MKU101,Bahasa Indonesia,"Dr. Rina Maharani, M.Si.",Kamis,13:00-14:40,Ruang A102
+MKU102,Seminar,"Dr. Fajar Firmansyah, M.Pd.",Senin,13:00-14:40,Ruang A103
+MKU102,Seminar,"Dr. Fajar Firmansyah, M.Pd.",Kamis,11:10-12:50,Ruang A101
+MKU102,Seminar,"Dr. Fajar Firmansyah, M.Pd.",Jumat,11:10-12:50,Ruang A101
+MKU102,Seminar,"Dr. Fajar Firmansyah, M.Pd.",Kamis,09:20-11:00,Ruang A102
+MA101,Kalkulus I,"Andi Susanto, M.Sc.",Selasa,07:30-09:10,Ruang A103
+MA101,Kalkulus I,"Andi Susanto, M.Sc.",Senin,07:30-09:10,Ruang A101
+MA101,Kalkulus I,"Andi Susanto, M.Sc.",Selasa,11:10-12:50,Ruang A103
+MA101,Kalkulus I,"Andi Susanto, M.Sc.",Rabu,09:20-11:00,Ruang A103
+ST101,Analisis Data Kategorik,"Lestari Saputra, Ph.D.",Senin,09:20-11:00,Ruang A101
+ST101,Analisis Data Kategorik,"Lestari Saputra, Ph.D.",Rabu,13:00-14:40,Ruang A102
+ST101,Analisis Data Kategorik,"Lestari Saputra, Ph.D.",Jumat,11:10-12:50,Ruang A103
+ST101,Analisis Data Kategorik,"Lestari Saputra, Ph.D.",Rabu,07:30-09:10,Ruang A103
+ST101,Analisis Data Kategorik,"Lestari Saputra, Ph.D.",Rabu,11:10-12:50,Ruang A101
+ST102,Statistika Bayesian,"Lestari Saputra, Ph.D.",Selasa,13:00-14:40,Ruang A101
+ST102,Statistika Bayesian,"Lestari Saputra, Ph.D.",Selasa,11:10-12:50,Ruang A102
+ST102,Statistika Bayesian,"Lestari Saputra, Ph.D.",Jumat,07:30-09:10,Ruang A103
+ST102,Statistika Bayesian,"Lestari Saputra, Ph.D.",Senin,13:00-14:40,Ruang A101
+ST102,Statistika Bayesian,"Lestari Saputra, Ph.D.",Jumat,09:20-11:00,Ruang A101
+MA102,Metode Numerik,"Andi Susanto, M.Sc.",Kamis,07:30-09:10,Ruang A101
+MA102,Metode Numerik,"Andi Susanto, M.Sc.",Senin,13:00-14:40,Ruang A102
+MA102,Metode Numerik,"Andi Susanto, M.Sc.",Rabu,13:00-14:40,Ruang A101
+MA102,Metode Numerik,"Andi Susanto, M.Sc.",Jumat,13:00-14:40,Ruang A102
+MA102,Metode Numerik,"Andi Susanto, M.Sc.",Senin,11:10-12:50,Ruang A103
+MA102,Metode Numerik,"Andi Susanto, M.Sc.",Kamis,09:20-11:00,Ruang A101
+ST103,Data Science,"Lestari Saputra, Ph.D.",Selasa,07:30-09:10,Ruang A101
+ST103,Data Science,"Lestari Saputra, Ph.D.",Selasa,09:20-11:00,Ruang A103
+ST103,Data Science,"Lestari Saputra, Ph.D.",Senin,11:10-12:50,Ruang A102
+ST103,Data Science,"Lestari Saputra, Ph.D.",Jumat,13:00-14:40,Ruang A101
+ST103,Data Science,"Lestari Saputra, Ph.D.",Rabu,09:20-11:00,Ruang A101
+MD101,Logika dan Himpunan,"Dr. Rina Maharani, M.Si.",Kamis,11:10-12:50,Ruang A103
+MD101,Logika dan Himpunan,"Dr. Rina Maharani, M.Si.",Rabu,07:30-09:10,Ruang A102
+SI102,Audit Sistem Informasi,"Prof. Dr. Ahmad Hidayat, M.M.",Jumat,09:20-11:00,Ruang A103
+SI102,Audit Sistem Informasi,"Prof. Dr. Ahmad Hidayat, M.M.",Rabu,11:10-12:50,Ruang A103
+SI102,Audit Sistem Informasi,"Prof. Dr. Ahmad Hidayat, M.M.",Senin,11:10-12:50,Ruang A101

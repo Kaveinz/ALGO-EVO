@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+SI101,Analisis dan Perancangan Sistem,Sistem Informasi,D002,"Prof. Dr. Ahmad Hidayat, M.M.",6,58,5
+MKU101,Bahasa Indonesia,Mata Kuliah Umum,D001,"Dr. Rina Maharani, M.Si.",5,31,5
+MKU102,Seminar,Mata Kuliah Umum,D004,"Dr. Fajar Firmansyah, M.Pd.",4,46,4
+MA101,Kalkulus I,Matematika,D005,"Andi Susanto, M.Sc.",4,26,4
+ST101,Analisis Data Kategorik,Statistika,D003,"Lestari Saputra, Ph.D.",5,47,5
+ST102,Statistika Bayesian,Statistika,D003,"Lestari Saputra, Ph.D.",5,79,5
+MA102,Metode Numerik,Matematika,D005,"Andi Susanto, M.Sc.",6,21,5
+ST103,Data Science,Statistika,D003,"Lestari Saputra, Ph.D.",5,61,5
+MD101,Logika dan Himpunan,Mata Kuliah Dasar,D001,"Dr. Rina Maharani, M.Si.",2,20,1
+SI102,Audit Sistem Informasi,Sistem Informasi,D002,"Prof. Dr. Ahmad Hidayat, M.M.",3,78,3

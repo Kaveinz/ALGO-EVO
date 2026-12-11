@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D002,"Rudi Permata, Ph.D.",4,54,4
+SI101,Analisis dan Perancangan Sistem,Sistem Informasi,D002,"Rudi Permata, Ph.D.",2,32,2
+KI101,Kimia Polimer,Kimia,D001,"Prof. Dr. Fitri Santoso, Ph.D.",2,49,2
+MD102,Bahasa Inggris,Mata Kuliah Dasar,D004,"Dr. Wahyu Nugroho, Ph.D.",3,46,3
+MD103,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D004,"Dr. Wahyu Nugroho, Ph.D.",2,57,2
+SI102,Sistem Informasi Manajemen,Sistem Informasi,D002,"Rudi Permata, Ph.D.",2,83,2
+FI101,Elektromagnetika,Fisika,D001,"Prof. Dr. Fitri Santoso, Ph.D.",3,36,3
+MD104,Fisika Dasar,Mata Kuliah Dasar,D002,"Rudi Permata, Ph.D.",3,25,3
+KI102,Kimia Analitik,Kimia,D003,"Dr. Dimas Utami, M.Si.",3,48,3
+KI103,Kimia Lingkungan,Kimia,D003,"Dr. Dimas Utami, M.Si.",4,68,4
+MD105,Biologi Dasar,Mata Kuliah Dasar,D003,"Dr. Dimas Utami, M.Si.",4,34,4
+FI102,Optika,Fisika,D006,"Dewi Purnama, M.Sc.",2,50,2
+KI104,Biokimia Dasar,Kimia,D001,"Prof. Dr. Fitri Santoso, Ph.D.",2,55,2
+KI105,Elektrokimia,Kimia,D003,"Dr. Dimas Utami, M.Si.",3,20,3
+FI103,Fisika Komputasi,Fisika,D006,"Dewi Purnama, M.Sc.",3,68,3
+FI104,Termodinamika,Fisika,D001,"Prof. Dr. Fitri Santoso, Ph.D.",3,26,3
+MD106,Logika dan Himpunan,Mata Kuliah Dasar,D005,"Yusuf Wibowo, Ph.D.",6,69,5
+SI103,Audit Sistem Informasi,Sistem Informasi,D004,"Dr. Wahyu Nugroho, Ph.D.",3,47,3
+MD107,Matematika Dasar,Mata Kuliah Dasar,D004,"Dr. Wahyu Nugroho, Ph.D.",3,27,3
+KI106,Kimia Organik,Kimia,D005,"Yusuf Wibowo, Ph.D.",3,73,2

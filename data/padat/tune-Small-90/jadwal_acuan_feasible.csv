@@ -1,0 +1,55 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MKU101,Seminar,"Hadi Pratama, M.P.",Kamis,09:20-11:00,Ruang A102
+MKU101,Seminar,"Hadi Pratama, M.P.",Jumat,09:20-11:00,Ruang A103
+MKU101,Seminar,"Hadi Pratama, M.P.",Senin,13:00-14:40,Ruang A103
+MKU101,Seminar,"Hadi Pratama, M.P.",Selasa,09:20-11:00,Ruang A102
+MKU101,Seminar,"Hadi Pratama, M.P.",Selasa,13:00-14:40,Ruang A103
+BI101,Biologi Sel,"Hadi Pratama, M.P.",Senin,09:20-11:00,Ruang A101
+BI101,Biologi Sel,"Hadi Pratama, M.P.",Jumat,13:00-14:40,Ruang A103
+BI101,Biologi Sel,"Hadi Pratama, M.P.",Kamis,07:30-09:10,Ruang A103
+BI101,Biologi Sel,"Hadi Pratama, M.P.",Rabu,13:00-14:40,Ruang A101
+IF101,Pengolahan Citra Digital,"Dr. Ratna Rahayu, M.T.",Kamis,07:30-09:10,Ruang A101
+IF101,Pengolahan Citra Digital,"Dr. Ratna Rahayu, M.T.",Rabu,09:20-11:00,Ruang A103
+IF101,Pengolahan Citra Digital,"Dr. Ratna Rahayu, M.T.",Selasa,11:10-12:50,Ruang A101
+IF101,Pengolahan Citra Digital,"Dr. Ratna Rahayu, M.T.",Rabu,07:30-09:10,Ruang A103
+IF101,Pengolahan Citra Digital,"Dr. Ratna Rahayu, M.T.",Selasa,07:30-09:10,Ruang A101
+IF101,Pengolahan Citra Digital,"Dr. Ratna Rahayu, M.T.",Jumat,07:30-09:10,Ruang A102
+KI101,Elektrokimia,"Dr. Eko Wibowo, M.Si.",Jumat,11:10-12:50,Ruang A101
+KI101,Elektrokimia,"Dr. Eko Wibowo, M.Si.",Kamis,11:10-12:50,Ruang A102
+KI101,Elektrokimia,"Dr. Eko Wibowo, M.Si.",Kamis,13:00-14:40,Ruang A101
+KI101,Elektrokimia,"Dr. Eko Wibowo, M.Si.",Jumat,13:00-14:40,Ruang A102
+KI101,Elektrokimia,"Dr. Eko Wibowo, M.Si.",Jumat,09:20-11:00,Ruang A102
+KI101,Elektrokimia,"Dr. Eko Wibowo, M.Si.",Senin,11:10-12:50,Ruang A101
+KI101,Elektrokimia,"Dr. Eko Wibowo, M.Si.",Rabu,09:20-11:00,Ruang A101
+MKU102,Kewarganegaraan,"Prof. Dr. Bambang Nugroho, M.Pd.",Jumat,13:00-14:40,Ruang A101
+MKU102,Kewarganegaraan,"Prof. Dr. Bambang Nugroho, M.Pd.",Selasa,13:00-14:40,Ruang A101
+MKU102,Kewarganegaraan,"Prof. Dr. Bambang Nugroho, M.Pd.",Selasa,07:30-09:10,Ruang A103
+MKU102,Kewarganegaraan,"Prof. Dr. Bambang Nugroho, M.Pd.",Senin,07:30-09:10,Ruang A101
+BI102,Ekologi,"Citra Lestari, Ph.D.",Senin,13:00-14:40,Ruang A101
+BI102,Ekologi,"Citra Lestari, Ph.D.",Jumat,09:20-11:00,Ruang A101
+BI102,Ekologi,"Citra Lestari, Ph.D.",Senin,07:30-09:10,Ruang A103
+BI102,Ekologi,"Citra Lestari, Ph.D.",Senin,11:10-12:50,Ruang A103
+BI102,Ekologi,"Citra Lestari, Ph.D.",Kamis,13:00-14:40,Ruang A103
+BI103,Zoologi,"Citra Lestari, Ph.D.",Jumat,07:30-09:10,Ruang A101
+BI103,Zoologi,"Citra Lestari, Ph.D.",Rabu,07:30-09:10,Ruang A102
+BI103,Zoologi,"Citra Lestari, Ph.D.",Kamis,09:20-11:00,Ruang A101
+BI103,Zoologi,"Citra Lestari, Ph.D.",Selasa,07:30-09:10,Ruang A102
+BI103,Zoologi,"Citra Lestari, Ph.D.",Selasa,11:10-12:50,Ruang A102
+BI103,Zoologi,"Citra Lestari, Ph.D.",Selasa,13:00-14:40,Ruang A102
+BI103,Zoologi,"Citra Lestari, Ph.D.",Rabu,09:20-11:00,Ruang A102
+KI102,Kimia Lingkungan,"Dr. Eko Wibowo, M.Si.",Jumat,07:30-09:10,Ruang A103
+KI102,Kimia Lingkungan,"Dr. Eko Wibowo, M.Si.",Rabu,13:00-14:40,Ruang A102
+KI102,Kimia Lingkungan,"Dr. Eko Wibowo, M.Si.",Selasa,09:20-11:00,Ruang A101
+KI102,Kimia Lingkungan,"Dr. Eko Wibowo, M.Si.",Kamis,07:30-09:10,Ruang A102
+KI102,Kimia Lingkungan,"Dr. Eko Wibowo, M.Si.",Rabu,07:30-09:10,Ruang A101
+MKU103,Metodologi Penelitian,"Dr. Ratna Rahayu, M.T.",Kamis,11:10-12:50,Ruang A103
+MKU103,Metodologi Penelitian,"Dr. Ratna Rahayu, M.T.",Senin,11:10-12:50,Ruang A102
+MKU103,Metodologi Penelitian,"Dr. Ratna Rahayu, M.T.",Jumat,11:10-12:50,Ruang A102
+MKU103,Metodologi Penelitian,"Dr. Ratna Rahayu, M.T.",Senin,09:20-11:00,Ruang A103
+IF102,Jaringan Komputer,"Dr. Ahmad Lestari, Ph.D.",Senin,07:30-09:10,Ruang A102
+IF102,Jaringan Komputer,"Dr. Ahmad Lestari, Ph.D.",Kamis,09:20-11:00,Ruang A103
+IF102,Jaringan Komputer,"Dr. Ahmad Lestari, Ph.D.",Rabu,11:10-12:50,Ruang A103
+IF102,Jaringan Komputer,"Dr. Ahmad Lestari, Ph.D.",Kamis,13:00-14:40,Ruang A102
+IF102,Jaringan Komputer,"Dr. Ahmad Lestari, Ph.D.",Senin,09:20-11:00,Ruang A102
+IF102,Jaringan Komputer,"Dr. Ahmad Lestari, Ph.D.",Kamis,11:10-12:50,Ruang A101
+IF102,Jaringan Komputer,"Dr. Ahmad Lestari, Ph.D.",Senin,13:00-14:40,Ruang A102

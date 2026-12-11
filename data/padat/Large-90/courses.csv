@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+BI101,Botani,Biologi,D007,"Dr. Putri Setiawan, M.P.",4,52,3
+SI101,Enterprise Resource Planning,Sistem Informasi,D004,"Rudi Utami, Ph.D.",4,48,3
+FI101,Optika,Fisika,D006,"Nur Purnama, M.Sc.",5,26,5
+IF101,Rekayasa Perangkat Lunak,Teknik Informatika,D001,"Nina Maharani, M.T.",6,49,5
+FI102,Elektromagnetika,Fisika,D006,"Nur Purnama, M.Sc.",4,22,4
+KI101,Elektrokimia,Kimia,D005,"Dr. Tony Kusuma, M.Si.",7,35,5
+MA101,Kalkulus I,Matematika,D002,"Dr. Tony Setiawan, Ph.D.",5,48,5
+BI102,Mikrobiologi,Biologi,D007,"Dr. Putri Setiawan, M.P.",5,23,5
+FI103,Fisika Zat Padat,Fisika,D006,"Nur Purnama, M.Sc.",3,47,2
+IF102,Kecerdasan Buatan,Teknik Informatika,D001,"Nina Maharani, M.T.",5,25,5
+MA102,Persamaan Diferensial,Matematika,D003,"Budi Ramadhan, M.Si.",5,55,5
+ST101,Probabilitas,Statistika,D002,"Dr. Tony Setiawan, Ph.D.",3,49,3
+ST102,Komputasi Statistik,Statistika,D002,"Dr. Tony Setiawan, Ph.D.",4,73,3
+ST103,Deret Waktu,Statistika,D008,"Lestari Maharani, M.Kom.",5,46,5
+MD101,Biologi Dasar,Mata Kuliah Dasar,D004,"Rudi Utami, Ph.D.",2,50,2
+ST104,Statistika Matematika,Statistika,D002,"Dr. Tony Setiawan, Ph.D.",3,44,2
+BI103,Genetika,Biologi,D007,"Dr. Putri Setiawan, M.P.",5,54,5
+MA103,Matematika Diskrit,Matematika,D003,"Budi Ramadhan, M.Si.",5,29,5
+SI102,Visualisasi Data,Sistem Informasi,D008,"Lestari Maharani, M.Kom.",5,24,5
+BI104,Ekologi,Biologi,D007,"Dr. Putri Setiawan, M.P.",4,38,4
+ST105,Rancangan Percobaan,Statistika,D004,"Rudi Utami, Ph.D.",5,36,5
+SI103,Analisis dan Perancangan Sistem,Sistem Informasi,D008,"Lestari Maharani, M.Kom.",4,42,4
+FI104,Termodinamika,Fisika,D009,"Dr. Hadi Firmansyah, Ph.D.",5,76,5
+KI102,Spektroskopi,Kimia,D003,"Budi Ramadhan, M.Si.",3,21,3
+MD102,Bahasa Inggris,Mata Kuliah Dasar,D004,"Rudi Utami, Ph.D.",4,57,3
+MA104,Pemodelan Matematika,Matematika,D003,"Budi Ramadhan, M.Si.",4,63,4
+FI105,Fisika Modern,Fisika,D006,"Nur Purnama, M.Sc.",7,82,4
+IF103,Keamanan Informasi,Teknik Informatika,D001,"Nina Maharani, M.T.",5,41,4
+KI103,Kimia Material,Kimia,D005,"Dr. Tony Kusuma, M.Si.",5,43,4
+KI104,Kimia Analitik,Kimia,D005,"Dr. Tony Kusuma, M.Si.",4,71,4

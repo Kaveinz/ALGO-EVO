@@ -1,0 +1,58 @@
+course_id,course_name,day,day_name,period,time
+MKU101,Seminar,0,Senin,0,07:30-09:10
+MKU101,Seminar,0,Senin,1,09:20-11:00
+MKU101,Seminar,1,Selasa,2,11:10-12:50
+MKU101,Seminar,2,Rabu,1,09:20-11:00
+MKU101,Seminar,2,Rabu,3,13:00-14:40
+MKU101,Seminar,4,Jumat,3,13:00-14:40
+BI101,Biologi Sel,0,Senin,2,11:10-12:50
+BI101,Biologi Sel,0,Senin,3,13:00-14:40
+BI101,Biologi Sel,1,Selasa,2,11:10-12:50
+BI101,Biologi Sel,2,Rabu,0,07:30-09:10
+BI101,Biologi Sel,2,Rabu,1,09:20-11:00
+BI101,Biologi Sel,3,Kamis,2,11:10-12:50
+IF101,Pengolahan Citra Digital,0,Senin,0,07:30-09:10
+IF101,Pengolahan Citra Digital,0,Senin,1,09:20-11:00
+IF101,Pengolahan Citra Digital,0,Senin,2,11:10-12:50
+IF101,Pengolahan Citra Digital,0,Senin,3,13:00-14:40
+IF101,Pengolahan Citra Digital,1,Selasa,1,09:20-11:00
+IF101,Pengolahan Citra Digital,3,Kamis,1,09:20-11:00
+KI101,Elektrokimia,0,Senin,0,07:30-09:10
+KI101,Elektrokimia,2,Rabu,0,07:30-09:10
+KI101,Elektrokimia,2,Rabu,2,11:10-12:50
+KI101,Elektrokimia,3,Kamis,0,07:30-09:10
+KI101,Elektrokimia,3,Kamis,1,09:20-11:00
+MKU102,Kewarganegaraan,0,Senin,3,13:00-14:40
+MKU102,Kewarganegaraan,2,Rabu,1,09:20-11:00
+MKU102,Kewarganegaraan,2,Rabu,2,11:10-12:50
+MKU102,Kewarganegaraan,3,Kamis,2,11:10-12:50
+MKU102,Kewarganegaraan,4,Jumat,0,07:30-09:10
+MKU102,Kewarganegaraan,4,Jumat,2,11:10-12:50
+BI102,Ekologi,1,Selasa,0,07:30-09:10
+BI102,Ekologi,1,Selasa,2,11:10-12:50
+BI102,Ekologi,2,Rabu,0,07:30-09:10
+BI102,Ekologi,2,Rabu,2,11:10-12:50
+BI102,Ekologi,2,Rabu,3,13:00-14:40
+BI102,Ekologi,3,Kamis,0,07:30-09:10
+BI103,Zoologi,0,Senin,3,13:00-14:40
+BI103,Zoologi,3,Kamis,3,13:00-14:40
+BI103,Zoologi,4,Jumat,1,09:20-11:00
+BI103,Zoologi,4,Jumat,2,11:10-12:50
+BI103,Zoologi,4,Jumat,3,13:00-14:40
+KI102,Kimia Lingkungan,0,Senin,0,07:30-09:10
+KI102,Kimia Lingkungan,0,Senin,1,09:20-11:00
+KI102,Kimia Lingkungan,0,Senin,3,13:00-14:40
+KI102,Kimia Lingkungan,1,Selasa,0,07:30-09:10
+KI102,Kimia Lingkungan,1,Selasa,3,13:00-14:40
+KI102,Kimia Lingkungan,3,Kamis,1,09:20-11:00
+MKU103,Metodologi Penelitian,1,Selasa,0,07:30-09:10
+MKU103,Metodologi Penelitian,1,Selasa,2,11:10-12:50
+MKU103,Metodologi Penelitian,2,Rabu,3,13:00-14:40
+MKU103,Metodologi Penelitian,3,Kamis,0,07:30-09:10
+MKU103,Metodologi Penelitian,3,Kamis,1,09:20-11:00
+MKU103,Metodologi Penelitian,4,Jumat,0,07:30-09:10
+IF102,Jaringan Komputer,1,Selasa,2,11:10-12:50
+IF102,Jaringan Komputer,1,Selasa,3,13:00-14:40
+IF102,Jaringan Komputer,2,Rabu,0,07:30-09:10
+IF102,Jaringan Komputer,4,Jumat,1,09:20-11:00
+IF102,Jaringan Komputer,4,Jumat,2,11:10-12:50

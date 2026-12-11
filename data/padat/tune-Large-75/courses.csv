@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+ST101,Statistika Matematika,Statistika,D006,"Dr. Hendra Setiawan, Ph.D.",2,67,2
+SI101,Audit Sistem Informasi,Sistem Informasi,D004,"Lestari Wijaya, M.M.",4,79,4
+FI101,Fisika Modern,Fisika,D008,"Dr. Citra Nugroho, Ph.D.",5,72,5
+MD101,Kimia Dasar,Mata Kuliah Dasar,D001,"Prof. Dr. Dimas Firmansyah, Ph.D.",6,56,4
+ST102,Rancangan Percobaan,Statistika,D002,"Fajar Nugroho, M.Si.",5,35,5
+MA101,Analisis Real,Matematika,D001,"Prof. Dr. Dimas Firmansyah, Ph.D.",2,57,1
+MD102,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D009,"Dr. Fajar Permata, M.Si.",3,58,3
+SI102,Tata Kelola TI,Sistem Informasi,D004,"Lestari Wijaya, M.M.",5,57,5
+IF101,Komputasi Awan,Teknik Informatika,D003,"Dr. Siti Lestari, M.T.",7,32,4
+MD103,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D005,"Budi Utami, Ph.D.",2,73,2
+KI101,Elektrokimia,Kimia,D009,"Dr. Fajar Permata, M.Si.",5,45,5
+KI102,Kimia Polimer,Kimia,D009,"Dr. Fajar Permata, M.Si.",4,82,4
+FI102,Mekanika,Fisika,D005,"Budi Utami, Ph.D.",4,60,4
+MD104,Algoritma Dasar,Mata Kuliah Dasar,D004,"Lestari Wijaya, M.M.",3,26,3
+MA102,Matematika Diskrit,Matematika,D007,"Joko Nugroho, M.Sc.",4,75,4
+ST103,Analisis Multivariat,Statistika,D006,"Dr. Hendra Setiawan, Ph.D.",3,66,3
+MD105,Matematika Dasar,Mata Kuliah Dasar,D005,"Budi Utami, Ph.D.",4,76,4
+MA103,Optimisasi,Matematika,D007,"Joko Nugroho, M.Sc.",4,72,4
+MD106,Biologi Dasar,Mata Kuliah Dasar,D002,"Fajar Nugroho, M.Si.",3,53,3
+MD107,Logika dan Himpunan,Mata Kuliah Dasar,D003,"Dr. Siti Lestari, M.T.",2,26,1
+BI101,Zoologi,Biologi,D005,"Budi Utami, Ph.D.",3,44,2
+ST104,Deret Waktu,Statistika,D002,"Fajar Nugroho, M.Si.",3,56,3
+IF102,Pengantar Data Science,Teknik Informatika,D003,"Dr. Siti Lestari, M.T.",6,58,4
+BI102,Biologi Sel,Biologi,D001,"Prof. Dr. Dimas Firmansyah, Ph.D.",3,26,3
+SI103,Manajemen Proyek TI,Sistem Informasi,D007,"Joko Nugroho, M.Sc.",6,66,5
+IF103,Struktur Data,Teknik Informatika,D003,"Dr. Siti Lestari, M.T.",4,62,4
+MD108,Bahasa Inggris,Mata Kuliah Dasar,D006,"Dr. Hendra Setiawan, Ph.D.",2,46,1
+MD109,Statistika Dasar,Mata Kuliah Dasar,D004,"Lestari Wijaya, M.M.",3,39,3
+MKU101,Metodologi Penelitian,Mata Kuliah Umum,D001,"Prof. Dr. Dimas Firmansyah, Ph.D.",2,33,2
+MA104,Riset Operasi,Matematika,D007,"Joko Nugroho, M.Sc.",3,28,3

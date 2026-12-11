@@ -1,0 +1,43 @@
+curriculum_id,curriculum_name,course_id,course_name
+FI-S3,Fisika - Semester 3,MD109,Algoritma Dasar
+FI-S3,Fisika - Semester 3,MD106,Ilmu Pengetahuan Alam Dasar
+FI-S3,Fisika - Semester 3,FI102,Termodinamika
+FI-S3,Fisika - Semester 3,FI101,Fisika Modern
+FI-S3,Fisika - Semester 3,FI103,Optika
+FI-S3,Fisika - Semester 3,MD111,Pengantar Teknologi Informasi Lanjut
+MA-S7,Matematika - Semester 7,MD108,Fisika Dasar
+MA-S7,Matematika - Semester 7,MD105,Statistika Dasar
+MA-S7,Matematika - Semester 7,MD101,Logika dan Himpunan
+MA-S7,Matematika - Semester 7,MA101,Aljabar Linear
+MA-S7,Matematika - Semester 7,MD102,Matematika Dasar
+MA-S7,Matematika - Semester 7,MA102,Teori Graf
+IF-S7,Teknik Informatika - Semester 7,IF105,Jaringan Komputer
+IF-S7,Teknik Informatika - Semester 7,IF101,Pemrograman Web
+IF-S7,Teknik Informatika - Semester 7,MD103,Kimia Dasar
+IF-S7,Teknik Informatika - Semester 7,IF104,Sistem Operasi
+IF-S7,Teknik Informatika - Semester 7,IF102,Komputasi Awan
+IF-S7,Teknik Informatika - Semester 7,IF103,Keamanan Informasi
+BI-S1,Biologi - Semester 1,BI102,Botani
+BI-S1,Biologi - Semester 1,BI103,Biologi Molekuler
+BI-S1,Biologi - Semester 1,BI104,Ekologi
+BI-S1,Biologi - Semester 1,MD104,Biologi Dasar
+BI-S1,Biologi - Semester 1,BI101,Biologi Sel
+BI-S1,Biologi - Semester 1,BI105,Mikrobiologi
+ST-S1,Statistika - Semester 1,MD110,Pengantar Teknologi Informasi
+ST-S1,Statistika - Semester 1,ST102,Deret Waktu
+ST-S1,Statistika - Semester 1,ST101,Analisis Multivariat
+ST-S1,Statistika - Semester 1,MD107,Bahasa Inggris
+ST-S1,Statistika - Semester 1,MD102,Matematika Dasar
+ST-S1,Statistika - Semester 1,MD104,Biologi Dasar
+SI-S7,Sistem Informasi - Semester 7,SI101,Sistem Informasi Manajemen
+SI-S7,Sistem Informasi - Semester 7,MD109,Algoritma Dasar
+SI-S7,Sistem Informasi - Semester 7,MD103,Kimia Dasar
+SI-S7,Sistem Informasi - Semester 7,MD101,Logika dan Himpunan
+SI-S7,Sistem Informasi - Semester 7,MD111,Pengantar Teknologi Informasi Lanjut
+SI-S7,Sistem Informasi - Semester 7,MD107,Bahasa Inggris
+KI-S1,Kimia - Semester 1,KI101,Kimia Analitik
+KI-S1,Kimia - Semester 1,MD108,Fisika Dasar
+KI-S1,Kimia - Semester 1,MD105,Statistika Dasar
+KI-S1,Kimia - Semester 1,MD106,Ilmu Pengetahuan Alam Dasar
+KI-S1,Kimia - Semester 1,MD110,Pengantar Teknologi Informasi
+KI-S1,Kimia - Semester 1,MD104,Biologi Dasar

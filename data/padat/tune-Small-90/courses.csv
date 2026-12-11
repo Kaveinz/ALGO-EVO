@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MKU101,Seminar,Mata Kuliah Umum,D002,"Hadi Pratama, M.P.",5,60,5
+BI101,Biologi Sel,Biologi,D002,"Hadi Pratama, M.P.",4,44,3
+IF101,Pengolahan Citra Digital,Teknik Informatika,D003,"Dr. Ratna Rahayu, M.T.",6,29,4
+KI101,Elektrokimia,Kimia,D001,"Dr. Eko Wibowo, M.Si.",7,62,5
+MKU102,Kewarganegaraan,Mata Kuliah Umum,D004,"Prof. Dr. Bambang Nugroho, M.Pd.",4,60,3
+BI102,Ekologi,Biologi,D005,"Citra Lestari, Ph.D.",5,33,5
+BI103,Zoologi,Biologi,D005,"Citra Lestari, Ph.D.",7,69,5
+KI102,Kimia Lingkungan,Kimia,D001,"Dr. Eko Wibowo, M.Si.",5,33,5
+MKU103,Metodologi Penelitian,Mata Kuliah Umum,D003,"Dr. Ratna Rahayu, M.T.",4,66,3
+IF102,Jaringan Komputer,Teknik Informatika,D006,"Dr. Ahmad Lestari, Ph.D.",7,53,4

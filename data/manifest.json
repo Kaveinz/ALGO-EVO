@@ -1,8 +1,10 @@
 {
-  "generator_version": "3.2.0",
-  "tightness": "rapat",
+  "generator_version": "3.3.0",
+  "tightness": "padat",
   "sizes": [
-    "Small"
+    "Small",
+    "Medium",
+    "Large"
   ],
   "utils": [
     0.6,

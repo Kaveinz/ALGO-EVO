@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+FI101,Termodinamika,Fisika,D001,"Dr. Sri Saputra, M.Si.",2,28,2
+IF101,Pengantar Data Science,Teknik Informatika,D004,"Citra Santoso, M.Kom.",2,67,2
+BI101,Zoologi,Biologi,D001,"Dr. Sri Saputra, M.Si.",2,57,1
+KI101,Kimia Polimer,Kimia,D001,"Dr. Sri Saputra, M.Si.",3,66,2
+FI102,Gelombang,Fisika,D002,"Prof. Dr. Maya Kurniawan, Ph.D.",2,74,1
+IF102,Interaksi Manusia dan Komputer,Teknik Informatika,D005,"Tony Wibowo, M.Kom.",6,48,5
+BI102,Biologi Sel,Biologi,D002,"Prof. Dr. Maya Kurniawan, Ph.D.",4,44,4
+KI102,Kimia Analitik,Kimia,D003,"Ayu Kurniawan, M.Si.",5,50,5
+MD101,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D003,"Ayu Kurniawan, M.Si.",3,24,3
+FI103,Fisika Komputasi,Fisika,D006,"Dr. Rudi Firmansyah, M.Si.",4,60,4
+MD102,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D002,"Prof. Dr. Maya Kurniawan, Ph.D.",2,55,1
+KI103,Kimia Fisika,Kimia,D003,"Ayu Kurniawan, M.Si.",2,26,2
+MD103,Statistika Dasar,Mata Kuliah Dasar,D001,"Dr. Sri Saputra, M.Si.",2,57,1
+MD104,Fisika Dasar,Mata Kuliah Dasar,D005,"Tony Wibowo, M.Kom.",3,82,2
+MD105,Biologi Dasar,Mata Kuliah Dasar,D006,"Dr. Rudi Firmansyah, M.Si.",3,22,2
+MD106,Kimia Dasar,Mata Kuliah Dasar,D004,"Citra Santoso, M.Kom.",3,70,2
+FI104,Fisika Kuantum,Fisika,D002,"Prof. Dr. Maya Kurniawan, Ph.D.",2,50,2
+MA101,Aljabar Linear,Matematika,D004,"Citra Santoso, M.Kom.",4,81,4
+IF103,Kecerdasan Buatan,Teknik Informatika,D004,"Citra Santoso, M.Kom.",3,53,2
+MD107,Matematika Dasar,Mata Kuliah Dasar,D003,"Ayu Kurniawan, M.Si.",3,51,3

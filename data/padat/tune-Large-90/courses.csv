@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+BI101,Fisiologi Tumbuhan,Biologi,D005,"Dr. Nur Wibowo, M.P.",6,67,4
+MD101,Logika dan Himpunan,Mata Kuliah Dasar,D002,"Prof. Dr. Rina Lestari, M.Kom.",2,79,2
+FI101,Fisika Kuantum,Fisika,D008,"Rina Wijaya, Ph.D.",7,72,4
+MD102,Matematika Dasar,Mata Kuliah Dasar,D007,"Dr. Hendra Kusuma, M.Si.",2,56,1
+MKU101,Penulisan Ilmiah,Mata Kuliah Umum,D004,"Nina Purnama, M.Sc.",4,35,4
+IF101,Kecerdasan Buatan,Teknik Informatika,D002,"Prof. Dr. Rina Lestari, M.Kom.",7,57,5
+MD103,Bahasa Inggris,Mata Kuliah Dasar,D004,"Nina Purnama, M.Sc.",2,58,1
+MA101,Aljabar Abstrak,Matematika,D007,"Dr. Hendra Kusuma, M.Si.",7,57,5
+MA102,Teori Graf,Matematika,D004,"Nina Purnama, M.Sc.",5,32,5
+SI101,Analisis dan Perancangan Sistem,Sistem Informasi,D001,"Indah Purnama, M.M.",7,73,5
+SI102,Manajemen Proyek TI,Sistem Informasi,D001,"Indah Purnama, M.M.",3,45,3
+KI101,Kimia Fisika,Kimia,D003,"Hadi Maharani, M.Sc.",5,82,5
+ST101,Statistika Nonparametrik,Statistika,D006,"Dr. Budi Setiawan, Ph.D.",7,60,4
+KI102,Biokimia Dasar,Kimia,D003,"Hadi Maharani, M.Sc.",4,26,4
+KI103,Kimia Analitik,Kimia,D003,"Hadi Maharani, M.Sc.",4,75,4
+MKU102,Kewarganegaraan,Mata Kuliah Umum,D007,"Dr. Hendra Kusuma, M.Si.",2,66,2
+FI102,Fisika Zat Padat,Fisika,D008,"Rina Wijaya, Ph.D.",5,76,5
+BI102,Bioinformatika,Biologi,D005,"Dr. Nur Wibowo, M.P.",7,72,5
+FI103,Elektromagnetika,Fisika,D008,"Rina Wijaya, Ph.D.",5,53,5
+MD104,Fisika Dasar,Mata Kuliah Dasar,D003,"Hadi Maharani, M.Sc.",4,26,4
+MD105,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D005,"Dr. Nur Wibowo, M.P.",3,44,3
+SI103,Business Intelligence,Sistem Informasi,D001,"Indah Purnama, M.M.",6,56,5
+MKU103,Metodologi Penelitian,Mata Kuliah Umum,D007,"Dr. Hendra Kusuma, M.Si.",4,58,4
+MD106,Kimia Dasar,Mata Kuliah Dasar,D002,"Prof. Dr. Rina Lestari, M.Kom.",3,26,3
+ST102,Analisis Multivariat,Statistika,D001,"Indah Purnama, M.M.",3,66,2
+SI104,Basis Data Lanjut,Sistem Informasi,D009,"Rizki Nugroho, M.M.",6,62,4
+MD107,Biologi Dasar,Mata Kuliah Dasar,D008,"Rina Wijaya, Ph.D.",3,46,3
+IF102,Machine Learning,Teknik Informatika,D002,"Prof. Dr. Rina Lestari, M.Kom.",4,39,4
+KI104,Elektrokimia,Kimia,D010,"Prof. Dr. Agus Rahayu, M.Si.",3,33,2
+ST103,Statistika Bayesian,Statistika,D004,"Nina Purnama, M.Sc.",5,28,5

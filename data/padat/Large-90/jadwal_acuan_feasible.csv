@@ -1,0 +1,136 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+BI101,Botani,"Dr. Putri Setiawan, M.P.",Senin,07:30-09:10,Ruang A101
+BI101,Botani,"Dr. Putri Setiawan, M.P.",Kamis,07:30-09:10,Ruang A103
+BI101,Botani,"Dr. Putri Setiawan, M.P.",Selasa,16:40-18:20,Ruang A101
+BI101,Botani,"Dr. Putri Setiawan, M.P.",Jumat,09:20-11:00,Ruang B101
+SI101,Enterprise Resource Planning,"Rudi Utami, Ph.D.",Kamis,09:20-11:00,Ruang A102
+SI101,Enterprise Resource Planning,"Rudi Utami, Ph.D.",Rabu,09:20-11:00,Ruang A104
+SI101,Enterprise Resource Planning,"Rudi Utami, Ph.D.",Selasa,11:10-12:50,Ruang B101
+SI101,Enterprise Resource Planning,"Rudi Utami, Ph.D.",Selasa,09:20-11:00,Ruang B101
+FI101,Optika,"Nur Purnama, M.Sc.",Rabu,13:00-14:40,Ruang A104
+FI101,Optika,"Nur Purnama, M.Sc.",Selasa,11:10-12:50,Ruang A101
+FI101,Optika,"Nur Purnama, M.Sc.",Jumat,16:40-18:20,Ruang B101
+FI101,Optika,"Nur Purnama, M.Sc.",Senin,11:10-12:50,Ruang A101
+FI101,Optika,"Nur Purnama, M.Sc.",Kamis,09:20-11:00,Ruang A101
+IF101,Rekayasa Perangkat Lunak,"Nina Maharani, M.T.",Selasa,16:40-18:20,Ruang B101
+IF101,Rekayasa Perangkat Lunak,"Nina Maharani, M.T.",Jumat,09:20-11:00,Ruang A104
+IF101,Rekayasa Perangkat Lunak,"Nina Maharani, M.T.",Selasa,07:30-09:10,Ruang A101
+IF101,Rekayasa Perangkat Lunak,"Nina Maharani, M.T.",Kamis,09:20-11:00,Ruang A104
+IF101,Rekayasa Perangkat Lunak,"Nina Maharani, M.T.",Jumat,11:10-12:50,Ruang A102
+IF101,Rekayasa Perangkat Lunak,"Nina Maharani, M.T.",Jumat,07:30-09:10,Ruang B101
+FI102,Elektromagnetika,"Nur Purnama, M.Sc.",Jumat,13:00-14:40,Ruang A102
+FI102,Elektromagnetika,"Nur Purnama, M.Sc.",Selasa,13:00-14:40,Ruang A102
+FI102,Elektromagnetika,"Nur Purnama, M.Sc.",Kamis,14:50-16:30,Ruang A101
+FI102,Elektromagnetika,"Nur Purnama, M.Sc.",Selasa,14:50-16:30,Ruang A101
+KI101,Elektrokimia,"Dr. Tony Kusuma, M.Si.",Selasa,16:40-18:20,Ruang A102
+KI101,Elektrokimia,"Dr. Tony Kusuma, M.Si.",Kamis,11:10-12:50,Ruang A101
+KI101,Elektrokimia,"Dr. Tony Kusuma, M.Si.",Senin,11:10-12:50,Ruang A104
+KI101,Elektrokimia,"Dr. Tony Kusuma, M.Si.",Rabu,11:10-12:50,Ruang A103
+KI101,Elektrokimia,"Dr. Tony Kusuma, M.Si.",Jumat,14:50-16:30,Ruang B101
+KI101,Elektrokimia,"Dr. Tony Kusuma, M.Si.",Senin,13:00-14:40,Ruang B101
+KI101,Elektrokimia,"Dr. Tony Kusuma, M.Si.",Selasa,09:20-11:00,Ruang A101
+MA101,Kalkulus I,"Dr. Tony Setiawan, Ph.D.",Senin,13:00-14:40,Ruang A104
+MA101,Kalkulus I,"Dr. Tony Setiawan, Ph.D.",Rabu,13:00-14:40,Ruang A102
+MA101,Kalkulus I,"Dr. Tony Setiawan, Ph.D.",Selasa,07:30-09:10,Ruang B101
+MA101,Kalkulus I,"Dr. Tony Setiawan, Ph.D.",Jumat,13:00-14:40,Ruang A103
+MA101,Kalkulus I,"Dr. Tony Setiawan, Ph.D.",Kamis,07:30-09:10,Ruang A102
+BI102,Mikrobiologi,"Dr. Putri Setiawan, M.P.",Senin,16:40-18:20,Ruang A104
+BI102,Mikrobiologi,"Dr. Putri Setiawan, M.P.",Kamis,11:10-12:50,Ruang A102
+BI102,Mikrobiologi,"Dr. Putri Setiawan, M.P.",Jumat,16:40-18:20,Ruang A103
+BI102,Mikrobiologi,"Dr. Putri Setiawan, M.P.",Rabu,14:50-16:30,Ruang A101
+BI102,Mikrobiologi,"Dr. Putri Setiawan, M.P.",Rabu,09:20-11:00,Ruang A102
+FI103,Fisika Zat Padat,"Nur Purnama, M.Sc.",Jumat,09:20-11:00,Ruang A103
+FI103,Fisika Zat Padat,"Nur Purnama, M.Sc.",Selasa,07:30-09:10,Ruang A104
+FI103,Fisika Zat Padat,"Nur Purnama, M.Sc.",Senin,14:50-16:30,Ruang A104
+IF102,Kecerdasan Buatan,"Nina Maharani, M.T.",Senin,07:30-09:10,Ruang A103
+IF102,Kecerdasan Buatan,"Nina Maharani, M.T.",Senin,09:20-11:00,Ruang A102
+IF102,Kecerdasan Buatan,"Nina Maharani, M.T.",Kamis,16:40-18:20,Ruang A103
+IF102,Kecerdasan Buatan,"Nina Maharani, M.T.",Selasa,11:10-12:50,Ruang A103
+IF102,Kecerdasan Buatan,"Nina Maharani, M.T.",Selasa,14:50-16:30,Ruang B101
+MA102,Persamaan Diferensial,"Budi Ramadhan, M.Si.",Jumat,14:50-16:30,Ruang A102
+MA102,Persamaan Diferensial,"Budi Ramadhan, M.Si.",Selasa,14:50-16:30,Ruang A104
+MA102,Persamaan Diferensial,"Budi Ramadhan, M.Si.",Selasa,16:40-18:20,Ruang A103
+MA102,Persamaan Diferensial,"Budi Ramadhan, M.Si.",Kamis,11:10-12:50,Ruang A103
+MA102,Persamaan Diferensial,"Budi Ramadhan, M.Si.",Senin,11:10-12:50,Ruang B101
+ST101,Probabilitas,"Dr. Tony Setiawan, Ph.D.",Kamis,11:10-12:50,Ruang B101
+ST101,Probabilitas,"Dr. Tony Setiawan, Ph.D.",Kamis,09:20-11:00,Ruang B101
+ST101,Probabilitas,"Dr. Tony Setiawan, Ph.D.",Rabu,09:20-11:00,Ruang A101
+ST102,Komputasi Statistik,"Dr. Tony Setiawan, Ph.D.",Rabu,11:10-12:50,Ruang A104
+ST102,Komputasi Statistik,"Dr. Tony Setiawan, Ph.D.",Senin,07:30-09:10,Ruang B101
+ST102,Komputasi Statistik,"Dr. Tony Setiawan, Ph.D.",Kamis,13:00-14:40,Ruang A101
+ST102,Komputasi Statistik,"Dr. Tony Setiawan, Ph.D.",Selasa,13:00-14:40,Ruang A101
+ST103,Deret Waktu,"Lestari Maharani, M.Kom.",Kamis,16:40-18:20,Ruang B101
+ST103,Deret Waktu,"Lestari Maharani, M.Kom.",Selasa,11:10-12:50,Ruang A102
+ST103,Deret Waktu,"Lestari Maharani, M.Kom.",Jumat,16:40-18:20,Ruang A104
+ST103,Deret Waktu,"Lestari Maharani, M.Kom.",Selasa,16:40-18:20,Ruang A104
+ST103,Deret Waktu,"Lestari Maharani, M.Kom.",Jumat,09:20-11:00,Ruang A102
+MD101,Biologi Dasar,"Rudi Utami, Ph.D.",Rabu,13:00-14:40,Ruang A103
+MD101,Biologi Dasar,"Rudi Utami, Ph.D.",Selasa,14:50-16:30,Ruang A103
+ST104,Statistika Matematika,"Dr. Tony Setiawan, Ph.D.",Kamis,14:50-16:30,Ruang A104
+ST104,Statistika Matematika,"Dr. Tony Setiawan, Ph.D.",Jumat,07:30-09:10,Ruang A104
+ST104,Statistika Matematika,"Dr. Tony Setiawan, Ph.D.",Jumat,14:50-16:30,Ruang A103
+BI103,Genetika,"Dr. Putri Setiawan, M.P.",Jumat,14:50-16:30,Ruang A101
+BI103,Genetika,"Dr. Putri Setiawan, M.P.",Kamis,13:00-14:40,Ruang A102
+BI103,Genetika,"Dr. Putri Setiawan, M.P.",Selasa,07:30-09:10,Ruang A103
+BI103,Genetika,"Dr. Putri Setiawan, M.P.",Kamis,16:40-18:20,Ruang A102
+BI103,Genetika,"Dr. Putri Setiawan, M.P.",Rabu,16:40-18:20,Ruang A101
+MA103,Matematika Diskrit,"Budi Ramadhan, M.Si.",Jumat,16:40-18:20,Ruang A102
+MA103,Matematika Diskrit,"Budi Ramadhan, M.Si.",Selasa,11:10-12:50,Ruang A104
+MA103,Matematika Diskrit,"Budi Ramadhan, M.Si.",Kamis,09:20-11:00,Ruang A103
+MA103,Matematika Diskrit,"Budi Ramadhan, M.Si.",Selasa,09:20-11:00,Ruang A103
+MA103,Matematika Diskrit,"Budi Ramadhan, M.Si.",Senin,14:50-16:30,Ruang B101
+SI102,Visualisasi Data,"Lestari Maharani, M.Kom.",Senin,14:50-16:30,Ruang A102
+SI102,Visualisasi Data,"Lestari Maharani, M.Kom.",Rabu,16:40-18:20,Ruang A102
+SI102,Visualisasi Data,"Lestari Maharani, M.Kom.",Jumat,11:10-12:50,Ruang A104
+SI102,Visualisasi Data,"Lestari Maharani, M.Kom.",Selasa,14:50-16:30,Ruang A102
+SI102,Visualisasi Data,"Lestari Maharani, M.Kom.",Kamis,14:50-16:30,Ruang B101
+BI104,Ekologi,"Dr. Putri Setiawan, M.P.",Selasa,13:00-14:40,Ruang B101
+BI104,Ekologi,"Dr. Putri Setiawan, M.P.",Senin,09:20-11:00,Ruang A101
+BI104,Ekologi,"Dr. Putri Setiawan, M.P.",Senin,13:00-14:40,Ruang A103
+BI104,Ekologi,"Dr. Putri Setiawan, M.P.",Jumat,07:30-09:10,Ruang A101
+ST105,Rancangan Percobaan,"Rudi Utami, Ph.D.",Senin,11:10-12:50,Ruang A103
+ST105,Rancangan Percobaan,"Rudi Utami, Ph.D.",Selasa,07:30-09:10,Ruang A102
+ST105,Rancangan Percobaan,"Rudi Utami, Ph.D.",Rabu,14:50-16:30,Ruang A103
+ST105,Rancangan Percobaan,"Rudi Utami, Ph.D.",Senin,14:50-16:30,Ruang A101
+ST105,Rancangan Percobaan,"Rudi Utami, Ph.D.",Jumat,13:00-14:40,Ruang B101
+SI103,Analisis dan Perancangan Sistem,"Lestari Maharani, M.Kom.",Kamis,13:00-14:40,Ruang A104
+SI103,Analisis dan Perancangan Sistem,"Lestari Maharani, M.Kom.",Senin,09:20-11:00,Ruang A104
+SI103,Analisis dan Perancangan Sistem,"Lestari Maharani, M.Kom.",Senin,11:10-12:50,Ruang A102
+SI103,Analisis dan Perancangan Sistem,"Lestari Maharani, M.Kom.",Kamis,07:30-09:10,Ruang B101
+FI104,Termodinamika,"Dr. Hadi Firmansyah, Ph.D.",Jumat,11:10-12:50,Ruang A101
+FI104,Termodinamika,"Dr. Hadi Firmansyah, Ph.D.",Rabu,07:30-09:10,Ruang A104
+FI104,Termodinamika,"Dr. Hadi Firmansyah, Ph.D.",Senin,16:40-18:20,Ruang A101
+FI104,Termodinamika,"Dr. Hadi Firmansyah, Ph.D.",Rabu,09:20-11:00,Ruang B101
+FI104,Termodinamika,"Dr. Hadi Firmansyah, Ph.D.",Jumat,14:50-16:30,Ruang A104
+KI102,Spektroskopi,"Budi Ramadhan, M.Si.",Kamis,16:40-18:20,Ruang A101
+KI102,Spektroskopi,"Budi Ramadhan, M.Si.",Senin,16:40-18:20,Ruang A103
+KI102,Spektroskopi,"Budi Ramadhan, M.Si.",Jumat,09:20-11:00,Ruang A101
+MD102,Bahasa Inggris,"Rudi Utami, Ph.D.",Senin,07:30-09:10,Ruang A104
+MD102,Bahasa Inggris,"Rudi Utami, Ph.D.",Senin,16:40-18:20,Ruang A102
+MD102,Bahasa Inggris,"Rudi Utami, Ph.D.",Jumat,07:30-09:10,Ruang A103
+MD102,Bahasa Inggris,"Rudi Utami, Ph.D.",Rabu,07:30-09:10,Ruang A102
+MA104,Pemodelan Matematika,"Budi Ramadhan, M.Si.",Jumat,11:10-12:50,Ruang B101
+MA104,Pemodelan Matematika,"Budi Ramadhan, M.Si.",Rabu,14:50-16:30,Ruang A102
+MA104,Pemodelan Matematika,"Budi Ramadhan, M.Si.",Selasa,13:00-14:40,Ruang A104
+MA104,Pemodelan Matematika,"Budi Ramadhan, M.Si.",Rabu,16:40-18:20,Ruang B101
+FI105,Fisika Modern,"Nur Purnama, M.Sc.",Kamis,13:00-14:40,Ruang A103
+FI105,Fisika Modern,"Nur Purnama, M.Sc.",Rabu,16:40-18:20,Ruang A104
+FI105,Fisika Modern,"Nur Purnama, M.Sc.",Rabu,14:50-16:30,Ruang A104
+FI105,Fisika Modern,"Nur Purnama, M.Sc.",Rabu,11:10-12:50,Ruang B101
+FI105,Fisika Modern,"Nur Purnama, M.Sc.",Jumat,07:30-09:10,Ruang A102
+FI105,Fisika Modern,"Nur Purnama, M.Sc.",Kamis,07:30-09:10,Ruang A104
+FI105,Fisika Modern,"Nur Purnama, M.Sc.",Senin,13:00-14:40,Ruang A102
+IF103,Keamanan Informasi,"Nina Maharani, M.T.",Senin,16:40-18:20,Ruang B101
+IF103,Keamanan Informasi,"Nina Maharani, M.T.",Rabu,13:00-14:40,Ruang B101
+IF103,Keamanan Informasi,"Nina Maharani, M.T.",Selasa,13:00-14:40,Ruang A103
+IF103,Keamanan Informasi,"Nina Maharani, M.T.",Rabu,11:10-12:50,Ruang A101
+IF103,Keamanan Informasi,"Nina Maharani, M.T.",Kamis,14:50-16:30,Ruang A102
+KI103,Kimia Material,"Dr. Tony Kusuma, M.Si.",Rabu,09:20-11:00,Ruang A103
+KI103,Kimia Material,"Dr. Tony Kusuma, M.Si.",Senin,09:20-11:00,Ruang A103
+KI103,Kimia Material,"Dr. Tony Kusuma, M.Si.",Rabu,07:30-09:10,Ruang B101
+KI103,Kimia Material,"Dr. Tony Kusuma, M.Si.",Rabu,16:40-18:20,Ruang A103
+KI103,Kimia Material,"Dr. Tony Kusuma, M.Si.",Jumat,16:40-18:20,Ruang A101
+KI104,Kimia Analitik,"Dr. Tony Kusuma, M.Si.",Senin,07:30-09:10,Ruang A102
+KI104,Kimia Analitik,"Dr. Tony Kusuma, M.Si.",Jumat,13:00-14:40,Ruang A104
+KI104,Kimia Analitik,"Dr. Tony Kusuma, M.Si.",Rabu,14:50-16:30,Ruang B101
+KI104,Kimia Analitik,"Dr. Tony Kusuma, M.Si.",Kamis,14:50-16:30,Ruang A103

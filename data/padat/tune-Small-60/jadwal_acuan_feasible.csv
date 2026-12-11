@@ -1,0 +1,37 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+SI101,Enterprise Resource Planning,"Dr. Maya Rahayu, M.Kom.",Selasa,11:10-12:50,Ruang A101
+SI101,Enterprise Resource Planning,"Dr. Maya Rahayu, M.Kom.",Kamis,09:20-11:00,Ruang A102
+SI101,Enterprise Resource Planning,"Dr. Maya Rahayu, M.Kom.",Selasa,09:20-11:00,Ruang A103
+SI101,Enterprise Resource Planning,"Dr. Maya Rahayu, M.Kom.",Rabu,09:20-11:00,Ruang A102
+ST101,Metode Survei,"Dr. Eko Kurniawan, M.Stat.",Jumat,09:20-11:00,Ruang A103
+ST101,Metode Survei,"Dr. Eko Kurniawan, M.Stat.",Kamis,07:30-09:10,Ruang A103
+ST101,Metode Survei,"Dr. Eko Kurniawan, M.Stat.",Senin,07:30-09:10,Ruang A102
+MD101,Bahasa Inggris,"Dr. Eko Kurniawan, M.Stat.",Selasa,11:10-12:50,Ruang A103
+MD101,Bahasa Inggris,"Dr. Eko Kurniawan, M.Stat.",Senin,11:10-12:50,Ruang A103
+MD101,Bahasa Inggris,"Dr. Eko Kurniawan, M.Stat.",Jumat,11:10-12:50,Ruang A103
+SI102,Business Intelligence,"Dr. Maya Rahayu, M.Kom.",Senin,09:20-11:00,Ruang A101
+SI102,Business Intelligence,"Dr. Maya Rahayu, M.Kom.",Selasa,13:00-14:40,Ruang A103
+SI102,Business Intelligence,"Dr. Maya Rahayu, M.Kom.",Jumat,07:30-09:10,Ruang A101
+SI102,Business Intelligence,"Dr. Maya Rahayu, M.Kom.",Rabu,07:30-09:10,Ruang A103
+SI102,Business Intelligence,"Dr. Maya Rahayu, M.Kom.",Rabu,11:10-12:50,Ruang A102
+SI103,Pemodelan Proses Bisnis,"Dr. Maya Rahayu, M.Kom.",Senin,07:30-09:10,Ruang A101
+SI103,Pemodelan Proses Bisnis,"Dr. Maya Rahayu, M.Kom.",Selasa,07:30-09:10,Ruang A102
+SI103,Pemodelan Proses Bisnis,"Dr. Maya Rahayu, M.Kom.",Kamis,11:10-12:50,Ruang A102
+SI104,Sistem Informasi Manajemen,"Dr. Maya Rahayu, M.Kom.",Jumat,11:10-12:50,Ruang A101
+SI104,Sistem Informasi Manajemen,"Dr. Maya Rahayu, M.Kom.",Kamis,07:30-09:10,Ruang A101
+SI104,Sistem Informasi Manajemen,"Dr. Maya Rahayu, M.Kom.",Jumat,13:00-14:40,Ruang A102
+BI101,Mikrobiologi,"Nina Handoko, M.P.",Kamis,13:00-14:40,Ruang A102
+BI101,Mikrobiologi,"Nina Handoko, M.P.",Rabu,11:10-12:50,Ruang A101
+BI101,Mikrobiologi,"Nina Handoko, M.P.",Senin,13:00-14:40,Ruang A101
+BI101,Mikrobiologi,"Nina Handoko, M.P.",Jumat,09:20-11:00,Ruang A102
+ST102,Statistika Bayesian,"Dr. Eko Kurniawan, M.Stat.",Kamis,13:00-14:40,Ruang A101
+ST102,Statistika Bayesian,"Dr. Eko Kurniawan, M.Stat.",Rabu,13:00-14:40,Ruang A103
+ST102,Statistika Bayesian,"Dr. Eko Kurniawan, M.Stat.",Jumat,07:30-09:10,Ruang A102
+ST102,Statistika Bayesian,"Dr. Eko Kurniawan, M.Stat.",Rabu,07:30-09:10,Ruang A102
+BI102,Biokimia,"Nina Handoko, M.P.",Selasa,13:00-14:40,Ruang A101
+BI102,Biokimia,"Nina Handoko, M.P.",Kamis,09:20-11:00,Ruang A103
+BI102,Biokimia,"Nina Handoko, M.P.",Jumat,07:30-09:10,Ruang A103
+MD102,Fisika Dasar,"Dr. Eko Kurniawan, M.Stat.",Kamis,11:10-12:50,Ruang A101
+MD102,Fisika Dasar,"Dr. Eko Kurniawan, M.Stat.",Selasa,09:20-11:00,Ruang A101
+MD102,Fisika Dasar,"Dr. Eko Kurniawan, M.Stat.",Senin,09:20-11:00,Ruang A102
+MD102,Fisika Dasar,"Dr. Eko Kurniawan, M.Stat.",Jumat,13:00-14:40,Ruang A101

@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+FI101,Fisika Modern,Fisika,D005,"Dr. Hendra Firmansyah, M.Sc.",3,52,3
+MD101,Logika dan Himpunan,Mata Kuliah Dasar,D003,"Dr. Rudi Susanto, Ph.D.",3,48,3
+BI101,Biologi Sel,Biologi,D003,"Dr. Rudi Susanto, Ph.D.",2,26,2
+IF101,Pemrograman Web,Teknik Informatika,D007,"Joko Setiawan, M.T.",3,49,3
+IF102,Komputasi Awan,Teknik Informatika,D009,"Dr. Ahmad Wijaya, M.Kom.",2,22,2
+IF103,Keamanan Informasi,Teknik Informatika,D009,"Dr. Ahmad Wijaya, M.Kom.",2,35,1
+ST101,Analisis Multivariat,Statistika,D002,"Dr. Wahyu Utami, M.Sc.",3,48,3
+MD102,Matematika Dasar,Mata Kuliah Dasar,D006,"Dr. Yusuf Wijaya, M.Sc.",3,23,3
+FI102,Termodinamika,Fisika,D005,"Dr. Hendra Firmansyah, M.Sc.",3,47,3
+SI101,Sistem Informasi Manajemen,Sistem Informasi,D001,"Bambang Utami, M.Kom.",2,25,2
+MA101,Aljabar Linear,Matematika,D002,"Dr. Wahyu Utami, M.Sc.",3,55,2
+KI101,Kimia Analitik,Kimia,D005,"Dr. Hendra Firmansyah, M.Sc.",2,49,2
+MD103,Kimia Dasar,Mata Kuliah Dasar,D004,"Ahmad Purnama, M.Kom.",3,73,3
+FI103,Optika,Fisika,D006,"Dr. Yusuf Wijaya, M.Sc.",3,46,2
+MD104,Biologi Dasar,Mata Kuliah Dasar,D004,"Ahmad Purnama, M.Kom.",2,50,2
+MD105,Statistika Dasar,Mata Kuliah Dasar,D006,"Dr. Yusuf Wijaya, M.Sc.",5,44,5
+BI102,Botani,Biologi,D008,"Dr. Rudi Hidayat, Ph.D.",5,54,4
+BI103,Biologi Molekuler,Biologi,D008,"Dr. Rudi Hidayat, Ph.D.",2,29,2
+MD106,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D002,"Dr. Wahyu Utami, M.Sc.",4,24,4
+ST102,Deret Waktu,Statistika,D007,"Joko Setiawan, M.T.",3,38,3
+MD107,Bahasa Inggris,Mata Kuliah Dasar,D007,"Joko Setiawan, M.T.",2,36,2
+IF104,Sistem Operasi,Teknik Informatika,D004,"Ahmad Purnama, M.Kom.",3,42,3
+MD108,Fisika Dasar,Mata Kuliah Dasar,D003,"Dr. Rudi Susanto, Ph.D.",5,76,5
+MD109,Algoritma Dasar,Mata Kuliah Dasar,D001,"Bambang Utami, M.Kom.",6,21,5
+MA102,Teori Graf,Matematika,D002,"Dr. Wahyu Utami, M.Sc.",2,57,2
+MD110,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D007,"Joko Setiawan, M.T.",3,63,2
+MD111,Pengantar Teknologi Informasi Lanjut,Mata Kuliah Dasar,D006,"Dr. Yusuf Wijaya, M.Sc.",2,82,1
+IF105,Jaringan Komputer,Teknik Informatika,D004,"Ahmad Purnama, M.Kom.",5,41,5
+BI104,Ekologi,Biologi,D008,"Dr. Rudi Hidayat, Ph.D.",2,43,1
+BI105,Mikrobiologi,Biologi,D003,"Dr. Rudi Susanto, Ph.D.",2,71,1

@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MKU101,Metodologi Penelitian,Mata Kuliah Umum,D002,"Citra Setiawan, M.Kom.",3,60,2
+FI101,Fisika Inti,Fisika,D003,"Dewi Rahayu, M.Sc.",6,44,5
+SI101,Audit Sistem Informasi,Sistem Informasi,D001,"Prof. Dr. Fajar Susanto, M.Kom.",5,29,5
+KI101,Kimia Lingkungan,Kimia,D004,"Dr. Yusuf Santoso, M.Si.",4,62,3
+SI102,Sistem Informasi Manajemen,Sistem Informasi,D001,"Prof. Dr. Fajar Susanto, M.Kom.",3,60,3
+FI102,Fisika Modern,Fisika,D003,"Dewi Rahayu, M.Sc.",6,33,5
+SI103,Business Intelligence,Sistem Informasi,D002,"Citra Setiawan, M.Kom.",4,69,4
+MKU102,Kewarganegaraan,Mata Kuliah Umum,D001,"Prof. Dr. Fajar Susanto, M.Kom.",4,33,3
+KI102,Kimia Anorganik,Kimia,D004,"Dr. Yusuf Santoso, M.Si.",6,66,4
+FI103,Elektromagnetika,Fisika,D003,"Dewi Rahayu, M.Sc.",4,53,4

@@ -1,0 +1,37 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+BI101,Botani,"Dr. Putri Maharani, Ph.D.",Kamis,07:30-09:10,Ruang A102
+BI101,Botani,"Dr. Putri Maharani, Ph.D.",Rabu,09:20-11:00,Ruang A103
+BI101,Botani,"Dr. Putri Maharani, Ph.D.",Kamis,13:00-14:40,Ruang A101
+BI101,Botani,"Dr. Putri Maharani, Ph.D.",Kamis,11:10-12:50,Ruang A101
+FI101,Elektromagnetika,"Dr. Lestari Hidayat, Ph.D.",Kamis,13:00-14:40,Ruang A103
+FI101,Elektromagnetika,"Dr. Lestari Hidayat, Ph.D.",Selasa,11:10-12:50,Ruang A101
+FI101,Elektromagnetika,"Dr. Lestari Hidayat, Ph.D.",Selasa,07:30-09:10,Ruang A101
+FI101,Elektromagnetika,"Dr. Lestari Hidayat, Ph.D.",Kamis,09:20-11:00,Ruang A102
+BI102,Bioinformatika,"Dr. Putri Maharani, Ph.D.",Senin,13:00-14:40,Ruang A102
+BI102,Bioinformatika,"Dr. Putri Maharani, Ph.D.",Jumat,13:00-14:40,Ruang A102
+BI103,Biologi Sel,"Dr. Putri Maharani, Ph.D.",Jumat,09:20-11:00,Ruang A103
+BI103,Biologi Sel,"Dr. Putri Maharani, Ph.D.",Senin,11:10-12:50,Ruang A102
+BI103,Biologi Sel,"Dr. Putri Maharani, Ph.D.",Selasa,09:20-11:00,Ruang A103
+BI103,Biologi Sel,"Dr. Putri Maharani, Ph.D.",Selasa,07:30-09:10,Ruang A103
+BI103,Biologi Sel,"Dr. Putri Maharani, Ph.D.",Rabu,11:10-12:50,Ruang A103
+MKU101,Pendidikan Agama,"Dr. Sri Saputra, M.Kom.",Kamis,13:00-14:40,Ruang A102
+MKU101,Pendidikan Agama,"Dr. Sri Saputra, M.Kom.",Senin,11:10-12:50,Ruang A103
+MKU101,Pendidikan Agama,"Dr. Sri Saputra, M.Kom.",Selasa,11:10-12:50,Ruang A102
+SI101,Sistem Informasi Manajemen,"Dr. Sri Saputra, M.Kom.",Kamis,09:20-11:00,Ruang A103
+SI101,Sistem Informasi Manajemen,"Dr. Sri Saputra, M.Kom.",Jumat,13:00-14:40,Ruang A103
+SI102,Enterprise Resource Planning,"Ahmad Nugroho, M.M.",Senin,11:10-12:50,Ruang A101
+SI102,Enterprise Resource Planning,"Ahmad Nugroho, M.M.",Kamis,11:10-12:50,Ruang A103
+SI102,Enterprise Resource Planning,"Ahmad Nugroho, M.M.",Rabu,13:00-14:40,Ruang A103
+SI102,Enterprise Resource Planning,"Ahmad Nugroho, M.M.",Kamis,07:30-09:10,Ruang A103
+FI102,Fisika Zat Padat,"Dr. Lestari Hidayat, Ph.D.",Senin,13:00-14:40,Ruang A103
+FI102,Fisika Zat Padat,"Dr. Lestari Hidayat, Ph.D.",Senin,09:20-11:00,Ruang A103
+FI102,Fisika Zat Padat,"Dr. Lestari Hidayat, Ph.D.",Rabu,11:10-12:50,Ruang A102
+FI102,Fisika Zat Padat,"Dr. Lestari Hidayat, Ph.D.",Kamis,11:10-12:50,Ruang A102
+FI102,Fisika Zat Padat,"Dr. Lestari Hidayat, Ph.D.",Rabu,07:30-09:10,Ruang A102
+SI103,Penambangan Data,"Dr. Sri Saputra, M.Kom.",Rabu,11:10-12:50,Ruang A101
+SI103,Penambangan Data,"Dr. Sri Saputra, M.Kom.",Senin,13:00-14:40,Ruang A101
+SI103,Penambangan Data,"Dr. Sri Saputra, M.Kom.",Selasa,09:20-11:00,Ruang A102
+SI103,Penambangan Data,"Dr. Sri Saputra, M.Kom.",Senin,09:20-11:00,Ruang A101
+MD101,Bahasa Inggris,"Dr. Sri Saputra, M.Kom.",Jumat,07:30-09:10,Ruang A101
+MD101,Bahasa Inggris,"Dr. Sri Saputra, M.Kom.",Jumat,09:20-11:00,Ruang A101
+MD101,Bahasa Inggris,"Dr. Sri Saputra, M.Kom.",Rabu,09:20-11:00,Ruang A102

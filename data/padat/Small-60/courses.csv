@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+BI101,Botani,Biologi,D002,"Dr. Putri Maharani, Ph.D.",4,58,3
+FI101,Elektromagnetika,Fisika,D001,"Dr. Lestari Hidayat, Ph.D.",4,31,3
+BI102,Bioinformatika,Biologi,D002,"Dr. Putri Maharani, Ph.D.",2,46,2
+BI103,Biologi Sel,Biologi,D002,"Dr. Putri Maharani, Ph.D.",5,26,5
+MKU101,Pendidikan Agama,Mata Kuliah Umum,D003,"Dr. Sri Saputra, M.Kom.",3,47,2
+SI101,Sistem Informasi Manajemen,Sistem Informasi,D003,"Dr. Sri Saputra, M.Kom.",2,79,2
+SI102,Enterprise Resource Planning,Sistem Informasi,D004,"Ahmad Nugroho, M.M.",4,21,4
+FI102,Fisika Zat Padat,Fisika,D001,"Dr. Lestari Hidayat, Ph.D.",5,61,5
+SI103,Penambangan Data,Sistem Informasi,D003,"Dr. Sri Saputra, M.Kom.",4,20,3
+MD101,Bahasa Inggris,Mata Kuliah Dasar,D003,"Dr. Sri Saputra, M.Kom.",3,78,2

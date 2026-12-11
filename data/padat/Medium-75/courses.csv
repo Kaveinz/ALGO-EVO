@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+KI101,Kimia Material,Kimia,D003,"Dr. Lestari Wibowo, Ph.D.",2,28,2
+KI102,Kimia Polimer,Kimia,D003,"Dr. Lestari Wibowo, Ph.D.",2,67,2
+ST101,Probabilitas,Statistika,D001,"Dr. Ahmad Kurniawan, M.Si.",3,57,3
+IF101,Machine Learning,Teknik Informatika,D004,"Prof. Dr. Wahyu Utami, Ph.D.",4,66,3
+MD101,Biologi Dasar,Mata Kuliah Dasar,D003,"Dr. Lestari Wibowo, Ph.D.",3,74,3
+IF102,Pemrograman Web,Teknik Informatika,D004,"Prof. Dr. Wahyu Utami, Ph.D.",2,48,1
+KI103,Kimia Anorganik,Kimia,D002,"Dr. Ayu Ramadhan, Ph.D.",3,44,3
+MKU101,Metodologi Penelitian,Mata Kuliah Umum,D001,"Dr. Ahmad Kurniawan, M.Si.",3,50,3
+KI104,Kimia Fisika,Kimia,D003,"Dr. Lestari Wibowo, Ph.D.",4,24,4
+MA101,Kalkulus II,Matematika,D005,"Hadi Ramadhan, Ph.D.",7,60,5
+MA102,Aljabar Abstrak,Matematika,D002,"Dr. Ayu Ramadhan, Ph.D.",6,55,4
+MKU102,Pendidikan Agama,Mata Kuliah Umum,D005,"Hadi Ramadhan, Ph.D.",3,26,3
+SI101,Manajemen Proyek TI,Sistem Informasi,D006,"Siti Saputra, M.M.",4,57,4
+ST102,Statistika Bayesian,Statistika,D001,"Dr. Ahmad Kurniawan, M.Si.",7,82,5
+SI102,Basis Data Lanjut,Sistem Informasi,D006,"Siti Saputra, M.M.",5,22,5
+MD102,Fisika Dasar,Mata Kuliah Dasar,D004,"Prof. Dr. Wahyu Utami, Ph.D.",4,70,3
+ST103,Analisis Multivariat,Statistika,D001,"Dr. Ahmad Kurniawan, M.Si.",4,50,4
+MD103,Matematika Dasar,Mata Kuliah Dasar,D002,"Dr. Ayu Ramadhan, Ph.D.",4,81,3
+SI103,Sistem Informasi Manajemen,Sistem Informasi,D006,"Siti Saputra, M.M.",2,53,2
+IF103,Rekayasa Perangkat Lunak,Teknik Informatika,D004,"Prof. Dr. Wahyu Utami, Ph.D.",3,51,3

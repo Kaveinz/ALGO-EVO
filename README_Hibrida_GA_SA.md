@@ -23,7 +23,7 @@ python hibrida_ga_sa_cbctt.py --mode menengah --tuning # tuning 12 konfigurasi d
 Opsi berguna:
 - `--runs N`, `--budget C` — override jumlah run dan anggaran (`anggaran = C x |L|`).
 - `--scenarios A,C` — jalankan sebagian skenario saja.
-- `--tightness longgar|sedang|rapat` — kerapatan konflik data dummy.
+- `--tightness santai|padat|sangat_padat` — kerapatan/realisme data dummy.
 - `--no-export` — jangan menulis CSV data dummy.
 - `--tune-runs`, `--tune-budget` — setelan tuning.
 
@@ -82,7 +82,7 @@ Keluaran ITC: `results/itc_ringkasan.csv` (kolom `best_known` dan `gap_S_best`),
 6. Generator dirapikan (ukuran kurikulum & beban dosen dibatasi) agar tingkat
    kesulitan lebih terkendali; batasan soft (kapasitas ruang S1, minimum hari S2,
    dsb.) dibuat bertekanan agar soft cost non-trivial dan menyebar, bukan ~0-2.
-   Kerapatan diatur per `TIGHTNESS` (longgar/sedang/rapat).
+   Kerapatan diatur per `TIGHTNESS` (santai/padat/sangat_padat).
 
 ## Catatan ciri data
 Kesulitan instance naik seiring utilisasi karena **slot (periode x ruang) makin sempit**
@@ -93,8 +93,10 @@ menunjukkan batas atas tiap komponen soft; pada data ini **S1 (kapasitas ruang)*
 umumnya dominan — ini wajar karena ruang memang sempit (bandingkan ITC `comp05`).
 
 Kerapatan/realisme diatur lewat `TIGHTNESS` (lihat komentar di skrip):
-`--tightness longgar|sedang|rapat`. Semakin "rapat", kapasitas ruang makin ketat
+`--tightness santai|padat|sangat_padat`. Semakin "padat", kapasitas ruang makin ketat
 (`cap_lo`/`cap_hi`), kelas makin besar (`students_hi`), dan konflik makin padat.
+Kapasitas ruang & ukuran kelas **ditetapkan per ukuran** (sama untuk 60/75/90%),
+sehingga kesulitan naik **monoton** terhadap utilisasi (60 < 75 < 90).
 Turunkan `students_hi` / naikkan `cap_lo` bila ingin data lebih longgar.
 
 `konflik_per_course` bisa menurun pada utilisasi tinggi — sifat struktural

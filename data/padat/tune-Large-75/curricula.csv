@@ -1,0 +1,40 @@
+curriculum_id,curriculum_name,course_id,course_name
+IF-S7,Teknik Informatika - Semester 7,IF101,Komputasi Awan
+IF-S7,Teknik Informatika - Semester 7,IF102,Pengantar Data Science
+IF-S7,Teknik Informatika - Semester 7,IF103,Struktur Data
+IF-S7,Teknik Informatika - Semester 7,MD102,Ilmu Pengetahuan Alam Dasar
+IF-S7,Teknik Informatika - Semester 7,MD103,Pengantar Teknologi Informasi
+SI-S3,Sistem Informasi - Semester 3,SI103,Manajemen Proyek TI
+SI-S3,Sistem Informasi - Semester 3,SI102,Tata Kelola TI
+SI-S3,Sistem Informasi - Semester 3,SI101,Audit Sistem Informasi
+SI-S3,Sistem Informasi - Semester 3,MD108,Bahasa Inggris
+SI-S3,Sistem Informasi - Semester 3,MD107,Logika dan Himpunan
+ST-S7,Statistika - Semester 7,MD101,Kimia Dasar
+ST-S7,Statistika - Semester 7,ST102,Rancangan Percobaan
+ST-S7,Statistika - Semester 7,MD109,Statistika Dasar
+ST-S7,Statistika - Semester 7,ST103,Analisis Multivariat
+ST-S7,Statistika - Semester 7,ST104,Deret Waktu
+ST-S7,Statistika - Semester 7,ST101,Statistika Matematika
+KI-S3,Kimia - Semester 3,KI101,Elektrokimia
+KI-S3,Kimia - Semester 3,KI102,Kimia Polimer
+KI-S3,Kimia - Semester 3,MD106,Biologi Dasar
+KI-S3,Kimia - Semester 3,MD104,Algoritma Dasar
+KI-S3,Kimia - Semester 3,MD103,Pengantar Teknologi Informasi
+FI-S7,Fisika - Semester 7,FI101,Fisika Modern
+FI-S7,Fisika - Semester 7,FI102,Mekanika
+FI-S7,Fisika - Semester 7,MD105,Matematika Dasar
+FI-S7,Fisika - Semester 7,MD104,Algoritma Dasar
+FI-S7,Fisika - Semester 7,MD106,Biologi Dasar
+FI-S7,Fisika - Semester 7,MD108,Bahasa Inggris
+MA-S7,Matematika - Semester 7,MA102,Matematika Diskrit
+MA-S7,Matematika - Semester 7,MA103,Optimisasi
+MA-S7,Matematika - Semester 7,MA104,Riset Operasi
+MA-S7,Matematika - Semester 7,MA101,Analisis Real
+MA-S7,Matematika - Semester 7,MD107,Logika dan Himpunan
+MA-S7,Matematika - Semester 7,MD108,Bahasa Inggris
+BI-S5,Biologi - Semester 5,BI102,Biologi Sel
+BI-S5,Biologi - Semester 5,BI101,Zoologi
+BI-S5,Biologi - Semester 5,MD101,Kimia Dasar
+BI-S5,Biologi - Semester 5,MD105,Matematika Dasar
+BI-S5,Biologi - Semester 5,MD109,Statistika Dasar
+BI-S5,Biologi - Semester 5,MD102,Ilmu Pengetahuan Alam Dasar

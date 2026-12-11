@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+BI101,Fisiologi Tumbuhan,Biologi,D003,"Nur Purnama, Ph.D.",4,54,4
+MA101,Kalkulus I,Matematika,D002,"Dimas Firmansyah, M.Sc.",3,32,3
+MD101,Logika dan Himpunan,Mata Kuliah Dasar,D001,"Dr. Andi Utami, M.Si.",2,49,2
+IF101,Rekayasa Perangkat Lunak,Teknik Informatika,D005,"Indah Purnama, Ph.D.",6,46,5
+BI102,Bioinformatika,Biologi,D003,"Nur Purnama, Ph.D.",6,57,5
+SI101,Manajemen Proyek TI,Sistem Informasi,D004,"Dr. Hendra Utami, Ph.D.",4,83,4
+MA102,Metode Numerik,Matematika,D001,"Dr. Andi Utami, M.Si.",5,36,5
+BI103,Genetika,Biologi,D003,"Nur Purnama, Ph.D.",4,25,4
+MA103,Kalkulus II,Matematika,D006,"Indah Firmansyah, M.Si.",3,48,3
+MKU101,Metodologi Penelitian,Mata Kuliah Umum,D001,"Dr. Andi Utami, M.Si.",3,68,2
+IF102,Interaksi Manusia dan Komputer,Teknik Informatika,D005,"Indah Purnama, Ph.D.",6,34,4
+SI102,Enterprise Resource Planning,Sistem Informasi,D005,"Indah Purnama, Ph.D.",2,50,1
+SI103,Visualisasi Data,Sistem Informasi,D004,"Dr. Hendra Utami, Ph.D.",6,55,5
+MD102,Fisika Dasar,Mata Kuliah Dasar,D005,"Indah Purnama, Ph.D.",2,20,2
+SI104,Pemodelan Proses Bisnis,Sistem Informasi,D004,"Dr. Hendra Utami, Ph.D.",4,68,4
+FI101,Termodinamika,Fisika,D006,"Indah Firmansyah, M.Si.",3,26,2
+FI102,Elektromagnetika,Fisika,D001,"Dr. Andi Utami, M.Si.",3,69,3
+FI103,Fisika Modern,Fisika,D002,"Dimas Firmansyah, M.Sc.",3,47,3
+IF103,Machine Learning,Teknik Informatika,D004,"Dr. Hendra Utami, Ph.D.",3,27,3
+MKU102,Pendidikan Pancasila,Mata Kuliah Umum,D002,"Dimas Firmansyah, M.Sc.",3,73,3

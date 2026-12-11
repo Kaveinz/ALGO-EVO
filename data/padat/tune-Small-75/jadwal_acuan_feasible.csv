@@ -1,0 +1,46 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MKU101,Metodologi Penelitian,"Citra Setiawan, M.Kom.",Senin,13:00-14:40,Ruang A101
+MKU101,Metodologi Penelitian,"Citra Setiawan, M.Kom.",Senin,11:10-12:50,Ruang A101
+MKU101,Metodologi Penelitian,"Citra Setiawan, M.Kom.",Selasa,13:00-14:40,Ruang A102
+FI101,Fisika Inti,"Dewi Rahayu, M.Sc.",Senin,11:10-12:50,Ruang A103
+FI101,Fisika Inti,"Dewi Rahayu, M.Sc.",Selasa,07:30-09:10,Ruang A102
+FI101,Fisika Inti,"Dewi Rahayu, M.Sc.",Rabu,11:10-12:50,Ruang A103
+FI101,Fisika Inti,"Dewi Rahayu, M.Sc.",Kamis,11:10-12:50,Ruang A102
+FI101,Fisika Inti,"Dewi Rahayu, M.Sc.",Jumat,13:00-14:40,Ruang A101
+FI101,Fisika Inti,"Dewi Rahayu, M.Sc.",Kamis,07:30-09:10,Ruang A102
+SI101,Audit Sistem Informasi,"Prof. Dr. Fajar Susanto, M.Kom.",Selasa,11:10-12:50,Ruang A101
+SI101,Audit Sistem Informasi,"Prof. Dr. Fajar Susanto, M.Kom.",Selasa,07:30-09:10,Ruang A101
+SI101,Audit Sistem Informasi,"Prof. Dr. Fajar Susanto, M.Kom.",Jumat,09:20-11:00,Ruang A101
+SI101,Audit Sistem Informasi,"Prof. Dr. Fajar Susanto, M.Kom.",Selasa,09:20-11:00,Ruang A103
+SI101,Audit Sistem Informasi,"Prof. Dr. Fajar Susanto, M.Kom.",Jumat,11:10-12:50,Ruang A102
+KI101,Kimia Lingkungan,"Dr. Yusuf Santoso, M.Si.",Senin,09:20-11:00,Ruang A103
+KI101,Kimia Lingkungan,"Dr. Yusuf Santoso, M.Si.",Selasa,11:10-12:50,Ruang A103
+KI101,Kimia Lingkungan,"Dr. Yusuf Santoso, M.Si.",Jumat,13:00-14:40,Ruang A102
+KI101,Kimia Lingkungan,"Dr. Yusuf Santoso, M.Si.",Kamis,13:00-14:40,Ruang A103
+SI102,Sistem Informasi Manajemen,"Prof. Dr. Fajar Susanto, M.Kom.",Senin,13:00-14:40,Ruang A103
+SI102,Sistem Informasi Manajemen,"Prof. Dr. Fajar Susanto, M.Kom.",Kamis,13:00-14:40,Ruang A101
+SI102,Sistem Informasi Manajemen,"Prof. Dr. Fajar Susanto, M.Kom.",Rabu,09:20-11:00,Ruang A103
+FI102,Fisika Modern,"Dewi Rahayu, M.Sc.",Jumat,11:10-12:50,Ruang A103
+FI102,Fisika Modern,"Dewi Rahayu, M.Sc.",Selasa,09:20-11:00,Ruang A102
+FI102,Fisika Modern,"Dewi Rahayu, M.Sc.",Senin,09:20-11:00,Ruang A102
+FI102,Fisika Modern,"Dewi Rahayu, M.Sc.",Kamis,13:00-14:40,Ruang A102
+FI102,Fisika Modern,"Dewi Rahayu, M.Sc.",Selasa,13:00-14:40,Ruang A103
+FI102,Fisika Modern,"Dewi Rahayu, M.Sc.",Jumat,09:20-11:00,Ruang A102
+SI103,Business Intelligence,"Citra Setiawan, M.Kom.",Senin,07:30-09:10,Ruang A103
+SI103,Business Intelligence,"Citra Setiawan, M.Kom.",Rabu,11:10-12:50,Ruang A102
+SI103,Business Intelligence,"Citra Setiawan, M.Kom.",Kamis,07:30-09:10,Ruang A103
+SI103,Business Intelligence,"Citra Setiawan, M.Kom.",Kamis,11:10-12:50,Ruang A101
+MKU102,Kewarganegaraan,"Prof. Dr. Fajar Susanto, M.Kom.",Senin,09:20-11:00,Ruang A101
+MKU102,Kewarganegaraan,"Prof. Dr. Fajar Susanto, M.Kom.",Rabu,13:00-14:40,Ruang A102
+MKU102,Kewarganegaraan,"Prof. Dr. Fajar Susanto, M.Kom.",Kamis,07:30-09:10,Ruang A101
+MKU102,Kewarganegaraan,"Prof. Dr. Fajar Susanto, M.Kom.",Rabu,07:30-09:10,Ruang A102
+KI102,Kimia Anorganik,"Dr. Yusuf Santoso, M.Si.",Selasa,09:20-11:00,Ruang A101
+KI102,Kimia Anorganik,"Dr. Yusuf Santoso, M.Si.",Kamis,09:20-11:00,Ruang A101
+KI102,Kimia Anorganik,"Dr. Yusuf Santoso, M.Si.",Rabu,07:30-09:10,Ruang A101
+KI102,Kimia Anorganik,"Dr. Yusuf Santoso, M.Si.",Rabu,11:10-12:50,Ruang A101
+KI102,Kimia Anorganik,"Dr. Yusuf Santoso, M.Si.",Senin,13:00-14:40,Ruang A102
+KI102,Kimia Anorganik,"Dr. Yusuf Santoso, M.Si.",Selasa,07:30-09:10,Ruang A103
+FI103,Elektromagnetika,"Dewi Rahayu, M.Sc.",Selasa,11:10-12:50,Ruang A102
+FI103,Elektromagnetika,"Dewi Rahayu, M.Sc.",Kamis,09:20-11:00,Ruang A103
+FI103,Elektromagnetika,"Dewi Rahayu, M.Sc.",Senin,07:30-09:10,Ruang A101
+FI103,Elektromagnetika,"Dewi Rahayu, M.Sc.",Rabu,07:30-09:10,Ruang A103

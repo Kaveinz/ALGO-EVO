@@ -1,0 +1,61 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MD101,Ilmu Pengetahuan Alam Dasar,"Rudi Permata, Ph.D.",Selasa,13:00-14:40,Ruang A104
+MD101,Ilmu Pengetahuan Alam Dasar,"Rudi Permata, Ph.D.",Kamis,09:20-11:00,Ruang A101
+MD101,Ilmu Pengetahuan Alam Dasar,"Rudi Permata, Ph.D.",Selasa,09:20-11:00,Ruang A104
+MD101,Ilmu Pengetahuan Alam Dasar,"Rudi Permata, Ph.D.",Kamis,11:10-12:50,Ruang A103
+SI101,Analisis dan Perancangan Sistem,"Rudi Permata, Ph.D.",Senin,14:50-16:30,Ruang A103
+SI101,Analisis dan Perancangan Sistem,"Rudi Permata, Ph.D.",Kamis,07:30-09:10,Ruang A101
+KI101,Kimia Polimer,"Prof. Dr. Fitri Santoso, Ph.D.",Senin,13:00-14:40,Ruang A103
+KI101,Kimia Polimer,"Prof. Dr. Fitri Santoso, Ph.D.",Kamis,11:10-12:50,Ruang A101
+MD102,Bahasa Inggris,"Dr. Wahyu Nugroho, Ph.D.",Jumat,09:20-11:00,Ruang A103
+MD102,Bahasa Inggris,"Dr. Wahyu Nugroho, Ph.D.",Rabu,14:50-16:30,Ruang A104
+MD102,Bahasa Inggris,"Dr. Wahyu Nugroho, Ph.D.",Selasa,13:00-14:40,Ruang A102
+MD103,Pengantar Teknologi Informasi,"Dr. Wahyu Nugroho, Ph.D.",Selasa,09:20-11:00,Ruang A101
+MD103,Pengantar Teknologi Informasi,"Dr. Wahyu Nugroho, Ph.D.",Kamis,09:20-11:00,Ruang A104
+SI102,Sistem Informasi Manajemen,"Rudi Permata, Ph.D.",Selasa,14:50-16:30,Ruang A103
+SI102,Sistem Informasi Manajemen,"Rudi Permata, Ph.D.",Rabu,14:50-16:30,Ruang A102
+FI101,Elektromagnetika,"Prof. Dr. Fitri Santoso, Ph.D.",Selasa,07:30-09:10,Ruang A101
+FI101,Elektromagnetika,"Prof. Dr. Fitri Santoso, Ph.D.",Selasa,14:50-16:30,Ruang A104
+FI101,Elektromagnetika,"Prof. Dr. Fitri Santoso, Ph.D.",Jumat,09:20-11:00,Ruang A104
+MD104,Fisika Dasar,"Rudi Permata, Ph.D.",Senin,07:30-09:10,Ruang A101
+MD104,Fisika Dasar,"Rudi Permata, Ph.D.",Rabu,11:10-12:50,Ruang A101
+MD104,Fisika Dasar,"Rudi Permata, Ph.D.",Senin,09:20-11:00,Ruang A103
+KI102,Kimia Analitik,"Dr. Dimas Utami, M.Si.",Kamis,13:00-14:40,Ruang A102
+KI102,Kimia Analitik,"Dr. Dimas Utami, M.Si.",Rabu,07:30-09:10,Ruang A102
+KI102,Kimia Analitik,"Dr. Dimas Utami, M.Si.",Rabu,13:00-14:40,Ruang A102
+KI103,Kimia Lingkungan,"Dr. Dimas Utami, M.Si.",Kamis,09:20-11:00,Ruang A103
+KI103,Kimia Lingkungan,"Dr. Dimas Utami, M.Si.",Jumat,11:10-12:50,Ruang A101
+KI103,Kimia Lingkungan,"Dr. Dimas Utami, M.Si.",Selasa,09:20-11:00,Ruang A103
+KI103,Kimia Lingkungan,"Dr. Dimas Utami, M.Si.",Selasa,07:30-09:10,Ruang A104
+MD105,Biologi Dasar,"Dr. Dimas Utami, M.Si.",Senin,11:10-12:50,Ruang A101
+MD105,Biologi Dasar,"Dr. Dimas Utami, M.Si.",Rabu,09:20-11:00,Ruang A104
+MD105,Biologi Dasar,"Dr. Dimas Utami, M.Si.",Senin,13:00-14:40,Ruang A102
+MD105,Biologi Dasar,"Dr. Dimas Utami, M.Si.",Kamis,07:30-09:10,Ruang A104
+FI102,Optika,"Dewi Purnama, M.Sc.",Kamis,07:30-09:10,Ruang A102
+FI102,Optika,"Dewi Purnama, M.Sc.",Senin,09:20-11:00,Ruang A102
+KI104,Biokimia Dasar,"Prof. Dr. Fitri Santoso, Ph.D.",Senin,07:30-09:10,Ruang A103
+KI104,Biokimia Dasar,"Prof. Dr. Fitri Santoso, Ph.D.",Senin,11:10-12:50,Ruang A104
+KI105,Elektrokimia,"Dr. Dimas Utami, M.Si.",Senin,09:20-11:00,Ruang A104
+KI105,Elektrokimia,"Dr. Dimas Utami, M.Si.",Rabu,14:50-16:30,Ruang A101
+KI105,Elektrokimia,"Dr. Dimas Utami, M.Si.",Selasa,13:00-14:40,Ruang A101
+FI103,Fisika Komputasi,"Dewi Purnama, M.Sc.",Rabu,13:00-14:40,Ruang A104
+FI103,Fisika Komputasi,"Dewi Purnama, M.Sc.",Kamis,13:00-14:40,Ruang A103
+FI103,Fisika Komputasi,"Dewi Purnama, M.Sc.",Senin,07:30-09:10,Ruang A102
+FI104,Termodinamika,"Prof. Dr. Fitri Santoso, Ph.D.",Rabu,14:50-16:30,Ruang A103
+FI104,Termodinamika,"Prof. Dr. Fitri Santoso, Ph.D.",Rabu,11:10-12:50,Ruang A103
+FI104,Termodinamika,"Prof. Dr. Fitri Santoso, Ph.D.",Senin,14:50-16:30,Ruang A104
+MD106,Logika dan Himpunan,"Yusuf Wibowo, Ph.D.",Selasa,14:50-16:30,Ruang A102
+MD106,Logika dan Himpunan,"Yusuf Wibowo, Ph.D.",Jumat,14:50-16:30,Ruang A101
+MD106,Logika dan Himpunan,"Yusuf Wibowo, Ph.D.",Rabu,13:00-14:40,Ruang A103
+MD106,Logika dan Himpunan,"Yusuf Wibowo, Ph.D.",Kamis,14:50-16:30,Ruang A102
+MD106,Logika dan Himpunan,"Yusuf Wibowo, Ph.D.",Jumat,11:10-12:50,Ruang A102
+MD106,Logika dan Himpunan,"Yusuf Wibowo, Ph.D.",Kamis,11:10-12:50,Ruang A104
+SI103,Audit Sistem Informasi,"Dr. Wahyu Nugroho, Ph.D.",Rabu,09:20-11:00,Ruang A103
+SI103,Audit Sistem Informasi,"Dr. Wahyu Nugroho, Ph.D.",Senin,07:30-09:10,Ruang A104
+SI103,Audit Sistem Informasi,"Dr. Wahyu Nugroho, Ph.D.",Rabu,13:00-14:40,Ruang A101
+MD107,Matematika Dasar,"Dr. Wahyu Nugroho, Ph.D.",Jumat,07:30-09:10,Ruang A101
+MD107,Matematika Dasar,"Dr. Wahyu Nugroho, Ph.D.",Rabu,07:30-09:10,Ruang A103
+MD107,Matematika Dasar,"Dr. Wahyu Nugroho, Ph.D.",Selasa,11:10-12:50,Ruang A102
+KI106,Kimia Organik,"Yusuf Wibowo, Ph.D.",Jumat,13:00-14:40,Ruang A101
+KI106,Kimia Organik,"Yusuf Wibowo, Ph.D.",Jumat,07:30-09:10,Ruang A103
+KI106,Kimia Organik,"Yusuf Wibowo, Ph.D.",Kamis,07:30-09:10,Ruang A103

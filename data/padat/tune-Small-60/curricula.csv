@@ -1,0 +1,13 @@
+curriculum_id,curriculum_name,course_id,course_name
+SI-S1,Sistem Informasi - Semester 1,SI102,Business Intelligence
+SI-S1,Sistem Informasi - Semester 1,SI101,Enterprise Resource Planning
+SI-S1,Sistem Informasi - Semester 1,SI104,Sistem Informasi Manajemen
+SI-S1,Sistem Informasi - Semester 1,SI103,Pemodelan Proses Bisnis
+BI-S5,Biologi - Semester 5,BI101,Mikrobiologi
+BI-S5,Biologi - Semester 5,MD102,Fisika Dasar
+BI-S5,Biologi - Semester 5,MD101,Bahasa Inggris
+BI-S5,Biologi - Semester 5,BI102,Biokimia
+ST-S7,Statistika - Semester 7,ST102,Statistika Bayesian
+ST-S7,Statistika - Semester 7,ST101,Metode Survei
+ST-S7,Statistika - Semester 7,MD102,Fisika Dasar
+ST-S7,Statistika - Semester 7,MD101,Bahasa Inggris

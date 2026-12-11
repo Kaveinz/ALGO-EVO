@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+BI101,Genetika,Biologi,D003,"Prof. Dr. Nur Santoso, Ph.D.",4,52,4
+MD101,Logika dan Himpunan,Mata Kuliah Dasar,D001,"Nur Setiawan, Ph.D.",2,48,1
+MA101,Matematika Diskrit,Matematika,D002,"Indah Lestari, M.Si.",4,26,3
+MD102,Bahasa Inggris,Mata Kuliah Dasar,D003,"Prof. Dr. Nur Santoso, Ph.D.",2,49,2
+SI101,Pemodelan Proses Bisnis,Sistem Informasi,D002,"Indah Lestari, M.Si.",4,22,4
+ST101,Statistika Bayesian,Statistika,D005,"Dr. Fajar Permata, M.Kom.",2,35,2
+BI102,Ekologi,Biologi,D001,"Nur Setiawan, Ph.D.",4,48,3
+IF101,Struktur Data,Teknik Informatika,D004,"Dr. Dewi Utami, Ph.D.",6,23,4
+MD103,Algoritma Dasar,Mata Kuliah Dasar,D008,"Eko Wijaya, M.Sc.",6,47,5
+MA102,Pemodelan Matematika,Matematika,D007,"Dr. Putri Firmansyah, M.Kom.",3,25,3
+MD104,Kimia Dasar,Mata Kuliah Dasar,D007,"Dr. Putri Firmansyah, M.Kom.",3,55,2
+KI101,Kimia Fisika,Kimia,D001,"Nur Setiawan, Ph.D.",4,49,4
+BI103,Botani,Biologi,D003,"Prof. Dr. Nur Santoso, Ph.D.",3,73,2
+MD105,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D008,"Eko Wijaya, M.Sc.",6,46,5
+MD106,Fisika Dasar,Mata Kuliah Dasar,D002,"Indah Lestari, M.Si.",3,50,3
+KI102,Kimia Anorganik,Kimia,D006,"Indah Kusuma, Ph.D.",5,44,5
+ST102,Probabilitas,Statistika,D004,"Dr. Dewi Utami, Ph.D.",4,54,4
+KI103,Spektroskopi,Kimia,D006,"Indah Kusuma, Ph.D.",3,29,3
+KI104,Kimia Material,Kimia,D006,"Indah Kusuma, Ph.D.",4,24,4
+SI102,Audit Sistem Informasi,Sistem Informasi,D004,"Dr. Dewi Utami, Ph.D.",4,38,4
+ST103,Statistika Nonparametrik,Statistika,D005,"Dr. Fajar Permata, M.Kom.",3,36,3
+KI105,Kimia Organik,Kimia,D006,"Indah Kusuma, Ph.D.",5,42,4
+MD107,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D009,"Putri Ramadhan, M.Pd.",5,76,5
+IF102,Keamanan Informasi,Teknik Informatika,D007,"Dr. Putri Firmansyah, M.Kom.",2,21,1
+BI104,Biologi Molekuler,Biologi,D003,"Prof. Dr. Nur Santoso, Ph.D.",3,57,3
+BI105,Zoologi,Biologi,D001,"Nur Setiawan, Ph.D.",3,63,3
+MA103,Riset Operasi,Matematika,D005,"Dr. Fajar Permata, M.Kom.",5,82,5
+IF103,Pemrograman Mobile,Teknik Informatika,D005,"Dr. Fajar Permata, M.Kom.",5,41,4
+MD108,Matematika Dasar,Mata Kuliah Dasar,D002,"Indah Lestari, M.Si.",2,43,1
+IF104,Basis Data,Teknik Informatika,D007,"Dr. Putri Firmansyah, M.Kom.",3,71,3

@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+SI101,Enterprise Resource Planning,Sistem Informasi,D001,"Dr. Maya Rahayu, M.Kom.",4,60,4
+ST101,Metode Survei,Statistika,D002,"Dr. Eko Kurniawan, M.Stat.",3,44,3
+MD101,Bahasa Inggris,Mata Kuliah Dasar,D002,"Dr. Eko Kurniawan, M.Stat.",3,29,2
+SI102,Business Intelligence,Sistem Informasi,D001,"Dr. Maya Rahayu, M.Kom.",5,62,5
+SI103,Pemodelan Proses Bisnis,Sistem Informasi,D001,"Dr. Maya Rahayu, M.Kom.",3,60,3
+SI104,Sistem Informasi Manajemen,Sistem Informasi,D001,"Dr. Maya Rahayu, M.Kom.",3,33,3
+BI101,Mikrobiologi,Biologi,D003,"Nina Handoko, M.P.",4,69,4
+ST102,Statistika Bayesian,Statistika,D002,"Dr. Eko Kurniawan, M.Stat.",4,33,4
+BI102,Biokimia,Biologi,D003,"Nina Handoko, M.P.",3,66,3
+MD102,Fisika Dasar,Mata Kuliah Dasar,D002,"Dr. Eko Kurniawan, M.Stat.",4,53,4

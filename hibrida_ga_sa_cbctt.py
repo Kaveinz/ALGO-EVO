@@ -19,8 +19,10 @@ Perbaikan utama dibanding notebook:
   4. Neighbourhood N2 (tukar) tidak lagi menukar dua kuliah dari course yang sama.
   5. Tidak memakai `display()` (jalan di luar Colab). Grafik disimpan sebagai PNG.
   6. Batasan soft data dummy dibuat bertekanan (kapasitas ruang, minimum hari, dsb.)
-     agar soft cost non-trivial dan menyebar, bukan ~0-2. Kerapatan diatur via
-     TIGHTNESS (longgar/sedang/rapat).
+     agar soft cost non-trivial dan menyebar, bukan ~0-2. Kapasitas ruang & ukuran
+     kelas ditetapkan per ukuran (identik untuk 60/75/90%), jadi kesulitan naik
+     monoton terhadap utilisasi. Kerapatan diatur via TIGHTNESS
+     (santai/padat/sangat_padat).
 
 Cara pakai:
     python hibrida_ga_sa_cbctt.py --mode demo        # cepat (Small saja)
@@ -64,7 +66,7 @@ warnings.filterwarnings("ignore", message="All-NaN slice encountered")
 # KONFIGURASI
 # ============================================================================
 
-GENERATOR_VERSION = "3.2.0"          # naikkan bila generator berubah -> data regenerasi
+GENERATOR_VERSION = "3.3.0"          # naikkan bila generator berubah -> data regenerasi
 BASE_SEED = 2026
 
 MODES = {
@@ -104,22 +106,25 @@ SCENARIOS = {
 # Hasil tuning (diisi oleh --tuning). Struktur: {"ga": {...}, "sa": {...}, "hybrid": {...}}
 TUNED = {"ga": {}, "sa": {}, "hybrid": {}}
 
-# Kerapatan/realisme data dummy (satu-satunya setelan kerapatan).
+# Kerapatan/realisme data dummy (nama sengaja beda dari istilah utilisasi
+# proposal "longgar/sedang/ketat" agar tidak rancu).
 #   unav_frac   : porsi periode non-jadwal-tersembunyi yang dinyatakan tidak tersedia
 #   teacher_max : maksimum course per dosen (semakin besar -> konflik makin padat)
 #   curr_min/max: ukuran kurikulum (jumlah course per kurikulum)
 #   reuse       : boleh 1 course masuk beberapa kurikulum (seperti data nyata)
 #   cap_lo/cap_hi: rentang kapasitas ruang  -> makin kecil, batasan S1 (kapasitas) makin ketat
 #   students_hi : ukuran kelas maksimum     -> makin besar, S1 makin berat/menyebar
+# Catatan: kapasitas ruang & ukuran kelas DITETAPKAN PER UKURAN (sama untuk 60/75/90%),
+# sehingga naiknya utilisasi murni menambah jumlah kuliah -> kesulitan 60<75<90 monoton.
 TIGHTNESS = {
-    "longgar": dict(unav_frac=0.15, teacher_max=2, curr_min=3, curr_max=4, reuse=False,
-                    cap_lo=35, cap_hi=85, students_hi=75),
-    "sedang":  dict(unav_frac=0.30, teacher_max=3, curr_min=4, curr_max=5, reuse=True,
-                    cap_lo=28, cap_hi=80, students_hi=82),
-    "rapat":   dict(unav_frac=0.45, teacher_max=4, curr_min=4, curr_max=6, reuse=True,
-                    cap_lo=28, cap_hi=82, students_hi=84),
+    "santai":       dict(unav_frac=0.15, teacher_max=2, curr_min=3, curr_max=4, reuse=False,
+                         cap_lo=35, cap_hi=85, students_hi=72),
+    "padat":        dict(unav_frac=0.40, teacher_max=4, curr_min=4, curr_max=6, reuse=True,
+                         cap_lo=28, cap_hi=82, students_hi=84),
+    "sangat_padat": dict(unav_frac=0.55, teacher_max=5, curr_min=5, curr_max=7, reuse=True,
+                         cap_lo=24, cap_hi=74, students_hi=90),
 }
-DEFAULT_TIGHTNESS = "rapat"
+DEFAULT_TIGHTNESS = "padat"
 
 # ============================================================================
 # KATALOG NAMA (agar data dummy mudah dibaca)
@@ -274,13 +279,19 @@ class Instance:
 # GENERATOR DATA DUMMY (satu-satunya generator)
 # ============================================================================
 
-def generate_instance(name, n_courses, n_rooms, spd, n_curricula, util, seed, days=5, tightness=DEFAULT_TIGHTNESS):
+def generate_instance(name, n_courses, n_rooms, spd, n_curricula, util, seed, days=5,
+                      tightness=DEFAULT_TIGHTNESS, struct_seed=None):
     """Instance dummy dari jadwal feasible tersembunyi:
     data (dosen, kurikulum, ketersediaan) diturunkan dari jadwal itu sehingga
     instance dijamin punya solusi feasible. Ukuran kurikulum dan beban dosen
-    dibatasi agar tingkat konflik tidak paradoks terhadap utilisasi."""
+    dibatasi agar tingkat konflik tidak paradoks terhadap utilisasi.
+
+    `struct_seed` mengatur struktur kapasitas ruang & ukuran kelas. Bila diisi
+    dengan seed yang sama untuk ketiga tingkat utilisasi, struktur itu identik,
+    sehingga naiknya utilisasi (jumlah kuliah) membuat kesulitan monoton naik."""
     tp = TIGHTNESS[tightness]
     rng = np.random.default_rng(seed)
+    srng = np.random.default_rng(seed if struct_seed is None else struct_seed)
     P = days * spd
     L_target = int(round(util * P * n_rooms))
 
@@ -313,9 +324,9 @@ def generate_instance(name, n_courses, n_rooms, spd, n_curricula, util, seed, da
     # --- 2. course dan ruang (lebih realistis: S1 & S2 bertekanan) ---
     # m_c: kuliah diusahakan tersebar di banyak hari (minimum working days ketat)
     m_c = [int(min(l, days) if rng.random() < 0.7 else max(1, min(l, days) - 1)) for l in l_c]
-    # kapasitas ruang bertingkat; ukuran kelas bervariasi sehingga banyak yang hanya muat di ruang besar
-    cap = sorted(int(x) for x in rng.integers(tp["cap_lo"], tp["cap_hi"] + 1, size=n_rooms))
-    n_c = [int(rng.integers(20, tp["students_hi"] + 1)) for _ in range(n_courses)]
+    # kapasitas ruang & ukuran kelas: dari srng -> SAMA untuk 60/75/90% pada ukuran sama
+    cap = sorted(int(x) for x in srng.integers(tp["cap_lo"], tp["cap_hi"] + 1, size=n_rooms))
+    n_c = [int(srng.integers(20, tp["students_hi"] + 1)) for _ in range(n_courses)]
     cap[-1] = max(cap[-1], max(n_c))     # ruang terbesar selalu memuat kelas terbesar
 
     # --- 3. kurikulum: anggota harus periodenya saling lepas (agar jadwal
@@ -422,15 +433,19 @@ def generate_instance(name, n_courses, n_rooms, spd, n_curricula, util, seed, da
 
 
 def build_dataset(tightness=DEFAULT_TIGHTNESS):
-    """9 instance uji + 9 instance tuning (ukuran & utilisasi sama, seed terpisah)."""
+    """9 instance uji + 9 instance tuning (ukuran & utilisasi sama, seed terpisah).
+    Struktur ruang & ukuran kelas ditetapkan per ukuran (struct_seed sama untuk
+    60/75/90%), agar kesulitan naik monoton terhadap utilisasi."""
     test, tune = [], []
     for si, size in enumerate(("Small", "Medium", "Large")):
+        struct_test = BASE_SEED + 500000 + 100 * si
+        struct_tune = BASE_SEED + 509000 + 100 * si
         for ui, u in enumerate(UTILS):
             tag = f"{size}-{int(round(u * 100))}"
             test.append(generate_instance(tag, util=u, seed=BASE_SEED + 100 * si + ui,
-                                          tightness=tightness, **SIZE_SPEC[size]))
+                                          tightness=tightness, struct_seed=struct_test, **SIZE_SPEC[size]))
             tune.append(generate_instance(f"tune-{tag}", util=u, seed=BASE_SEED + 9000 + 100 * si + ui,
-                                          tightness=tightness, **SIZE_SPEC[size]))
+                                          tightness=tightness, struct_seed=struct_tune, **SIZE_SPEC[size]))
     return test, tune
 
 

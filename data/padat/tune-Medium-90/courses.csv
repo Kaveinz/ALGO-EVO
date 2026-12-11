@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Kimia Dasar,Mata Kuliah Dasar,D001,"Dr. Ayu Lestari, M.Si.",2,54,1
+FI101,Fisika Komputasi,Fisika,D007,"Prof. Dr. Budi Saputra, Ph.D.",5,32,4
+MA101,Aljabar Linear,Matematika,D002,"Dr. Ayu Pratama, Ph.D.",3,49,3
+ST101,Analisis Multivariat,Statistika,D003,"Citra Kusuma, Ph.D.",4,46,4
+SI101,Penambangan Data,Sistem Informasi,D003,"Citra Kusuma, Ph.D.",5,57,5
+SI102,Manajemen Proyek TI,Sistem Informasi,D002,"Dr. Ayu Pratama, Ph.D.",7,83,5
+KI101,Elektrokimia,Kimia,D004,"Dr. Lestari Firmansyah, M.Si.",7,36,4
+FI102,Mekanika,Fisika,D001,"Dr. Ayu Lestari, M.Si.",7,25,5
+ST102,Statistika Bayesian,Statistika,D003,"Citra Kusuma, Ph.D.",6,48,4
+ST103,Statistika Nonparametrik,Statistika,D005,"Prof. Dr. Hendra Purnama, Ph.D.",2,68,2
+KI102,Biokimia Dasar,Kimia,D004,"Dr. Lestari Firmansyah, M.Si.",4,34,3
+MD102,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D002,"Dr. Ayu Pratama, Ph.D.",2,50,1
+MA102,Kalkulus I,Matematika,D006,"Prof. Dr. Lestari Pratama, M.Si.",5,55,5
+MKU101,Seminar,Mata Kuliah Umum,D001,"Dr. Ayu Lestari, M.Si.",3,20,3
+FI103,Fisika Zat Padat,Fisika,D007,"Prof. Dr. Budi Saputra, Ph.D.",6,68,4
+MKU102,Penulisan Ilmiah,Mata Kuliah Umum,D005,"Prof. Dr. Hendra Purnama, Ph.D.",5,26,4
+MKU103,Metodologi Penelitian,Mata Kuliah Umum,D001,"Dr. Ayu Lestari, M.Si.",3,69,3
+KI103,Kimia Analitik,Kimia,D004,"Dr. Lestari Firmansyah, M.Si.",3,47,3
+ST104,Komputasi Statistik,Statistika,D005,"Prof. Dr. Hendra Purnama, Ph.D.",5,27,5
+MA103,Riset Operasi,Matematika,D006,"Prof. Dr. Lestari Pratama, M.Si.",6,73,5

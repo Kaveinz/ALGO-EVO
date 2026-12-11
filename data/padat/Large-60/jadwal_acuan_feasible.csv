@@ -1,0 +1,91 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+FI101,Fisika Modern,"Dr. Hendra Firmansyah, M.Sc.",Kamis,13:00-14:40,Ruang B101
+FI101,Fisika Modern,"Dr. Hendra Firmansyah, M.Sc.",Selasa,14:50-16:30,Ruang A104
+FI101,Fisika Modern,"Dr. Hendra Firmansyah, M.Sc.",Senin,09:20-11:00,Ruang A103
+MD101,Logika dan Himpunan,"Dr. Rudi Susanto, Ph.D.",Rabu,14:50-16:30,Ruang A103
+MD101,Logika dan Himpunan,"Dr. Rudi Susanto, Ph.D.",Rabu,11:10-12:50,Ruang A102
+MD101,Logika dan Himpunan,"Dr. Rudi Susanto, Ph.D.",Kamis,07:30-09:10,Ruang B101
+BI101,Biologi Sel,"Dr. Rudi Susanto, Ph.D.",Kamis,16:40-18:20,Ruang A101
+BI101,Biologi Sel,"Dr. Rudi Susanto, Ph.D.",Kamis,14:50-16:30,Ruang B101
+IF101,Pemrograman Web,"Joko Setiawan, M.T.",Jumat,09:20-11:00,Ruang A102
+IF101,Pemrograman Web,"Joko Setiawan, M.T.",Jumat,13:00-14:40,Ruang B101
+IF101,Pemrograman Web,"Joko Setiawan, M.T.",Kamis,14:50-16:30,Ruang A101
+IF102,Komputasi Awan,"Dr. Ahmad Wijaya, M.Kom.",Senin,16:40-18:20,Ruang A104
+IF102,Komputasi Awan,"Dr. Ahmad Wijaya, M.Kom.",Kamis,16:40-18:20,Ruang A102
+IF103,Keamanan Informasi,"Dr. Ahmad Wijaya, M.Kom.",Selasa,16:40-18:20,Ruang B101
+IF103,Keamanan Informasi,"Dr. Ahmad Wijaya, M.Kom.",Rabu,16:40-18:20,Ruang B101
+ST101,Analisis Multivariat,"Dr. Wahyu Utami, M.Sc.",Senin,07:30-09:10,Ruang A101
+ST101,Analisis Multivariat,"Dr. Wahyu Utami, M.Sc.",Jumat,13:00-14:40,Ruang A102
+ST101,Analisis Multivariat,"Dr. Wahyu Utami, M.Sc.",Kamis,07:30-09:10,Ruang A101
+MD102,Matematika Dasar,"Dr. Yusuf Wijaya, M.Sc.",Selasa,11:10-12:50,Ruang A104
+MD102,Matematika Dasar,"Dr. Yusuf Wijaya, M.Sc.",Jumat,07:30-09:10,Ruang A103
+MD102,Matematika Dasar,"Dr. Yusuf Wijaya, M.Sc.",Jumat,09:20-11:00,Ruang A103
+FI102,Termodinamika,"Dr. Hendra Firmansyah, M.Sc.",Kamis,07:30-09:10,Ruang A103
+FI102,Termodinamika,"Dr. Hendra Firmansyah, M.Sc.",Rabu,07:30-09:10,Ruang A104
+FI102,Termodinamika,"Dr. Hendra Firmansyah, M.Sc.",Selasa,07:30-09:10,Ruang A102
+SI101,Sistem Informasi Manajemen,"Bambang Utami, M.Kom.",Senin,07:30-09:10,Ruang A102
+SI101,Sistem Informasi Manajemen,"Bambang Utami, M.Kom.",Selasa,11:10-12:50,Ruang B101
+MA101,Aljabar Linear,"Dr. Wahyu Utami, M.Sc.",Senin,09:20-11:00,Ruang B101
+MA101,Aljabar Linear,"Dr. Wahyu Utami, M.Sc.",Selasa,16:40-18:20,Ruang A102
+MA101,Aljabar Linear,"Dr. Wahyu Utami, M.Sc.",Selasa,07:30-09:10,Ruang A103
+KI101,Kimia Analitik,"Dr. Hendra Firmansyah, M.Sc.",Senin,07:30-09:10,Ruang B101
+KI101,Kimia Analitik,"Dr. Hendra Firmansyah, M.Sc.",Jumat,07:30-09:10,Ruang B101
+MD103,Kimia Dasar,"Ahmad Purnama, M.Kom.",Jumat,07:30-09:10,Ruang A102
+MD103,Kimia Dasar,"Ahmad Purnama, M.Kom.",Kamis,13:00-14:40,Ruang A104
+MD103,Kimia Dasar,"Ahmad Purnama, M.Kom.",Kamis,11:10-12:50,Ruang A103
+FI103,Optika,"Dr. Yusuf Wijaya, M.Sc.",Senin,11:10-12:50,Ruang A102
+FI103,Optika,"Dr. Yusuf Wijaya, M.Sc.",Senin,07:30-09:10,Ruang A104
+FI103,Optika,"Dr. Yusuf Wijaya, M.Sc.",Rabu,14:50-16:30,Ruang B101
+MD104,Biologi Dasar,"Ahmad Purnama, M.Kom.",Rabu,14:50-16:30,Ruang A104
+MD104,Biologi Dasar,"Ahmad Purnama, M.Kom.",Selasa,07:30-09:10,Ruang A104
+MD105,Statistika Dasar,"Dr. Yusuf Wijaya, M.Sc.",Kamis,13:00-14:40,Ruang A102
+MD105,Statistika Dasar,"Dr. Yusuf Wijaya, M.Sc.",Kamis,14:50-16:30,Ruang A102
+MD105,Statistika Dasar,"Dr. Yusuf Wijaya, M.Sc.",Senin,14:50-16:30,Ruang A103
+MD105,Statistika Dasar,"Dr. Yusuf Wijaya, M.Sc.",Kamis,16:40-18:20,Ruang A103
+MD105,Statistika Dasar,"Dr. Yusuf Wijaya, M.Sc.",Selasa,14:50-16:30,Ruang A103
+BI102,Botani,"Dr. Rudi Hidayat, Ph.D.",Selasa,14:50-16:30,Ruang B101
+BI102,Botani,"Dr. Rudi Hidayat, Ph.D.",Rabu,16:40-18:20,Ruang A103
+BI102,Botani,"Dr. Rudi Hidayat, Ph.D.",Selasa,13:00-14:40,Ruang A103
+BI102,Botani,"Dr. Rudi Hidayat, Ph.D.",Senin,07:30-09:10,Ruang A103
+BI102,Botani,"Dr. Rudi Hidayat, Ph.D.",Rabu,13:00-14:40,Ruang B101
+BI103,Biologi Molekuler,"Dr. Rudi Hidayat, Ph.D.",Senin,14:50-16:30,Ruang A101
+BI103,Biologi Molekuler,"Dr. Rudi Hidayat, Ph.D.",Senin,13:00-14:40,Ruang A101
+MD106,Ilmu Pengetahuan Alam Dasar,"Dr. Wahyu Utami, M.Sc.",Rabu,11:10-12:50,Ruang A104
+MD106,Ilmu Pengetahuan Alam Dasar,"Dr. Wahyu Utami, M.Sc.",Selasa,13:00-14:40,Ruang A102
+MD106,Ilmu Pengetahuan Alam Dasar,"Dr. Wahyu Utami, M.Sc.",Selasa,11:10-12:50,Ruang A103
+MD106,Ilmu Pengetahuan Alam Dasar,"Dr. Wahyu Utami, M.Sc.",Rabu,09:20-11:00,Ruang A103
+ST102,Deret Waktu,"Joko Setiawan, M.T.",Selasa,14:50-16:30,Ruang A102
+ST102,Deret Waktu,"Joko Setiawan, M.T.",Jumat,16:40-18:20,Ruang A103
+ST102,Deret Waktu,"Joko Setiawan, M.T.",Senin,14:50-16:30,Ruang A104
+MD107,Bahasa Inggris,"Joko Setiawan, M.T.",Selasa,13:00-14:40,Ruang A101
+MD107,Bahasa Inggris,"Joko Setiawan, M.T.",Rabu,07:30-09:10,Ruang A103
+IF104,Sistem Operasi,"Ahmad Purnama, M.Kom.",Jumat,16:40-18:20,Ruang A104
+IF104,Sistem Operasi,"Ahmad Purnama, M.Kom.",Jumat,14:50-16:30,Ruang B101
+IF104,Sistem Operasi,"Ahmad Purnama, M.Kom.",Senin,09:20-11:00,Ruang A102
+MD108,Fisika Dasar,"Dr. Rudi Susanto, Ph.D.",Jumat,13:00-14:40,Ruang A104
+MD108,Fisika Dasar,"Dr. Rudi Susanto, Ph.D.",Jumat,11:10-12:50,Ruang A102
+MD108,Fisika Dasar,"Dr. Rudi Susanto, Ph.D.",Rabu,16:40-18:20,Ruang A104
+MD108,Fisika Dasar,"Dr. Rudi Susanto, Ph.D.",Rabu,07:30-09:10,Ruang A102
+MD108,Fisika Dasar,"Dr. Rudi Susanto, Ph.D.",Jumat,16:40-18:20,Ruang A101
+MD109,Algoritma Dasar,"Bambang Utami, M.Kom.",Jumat,13:00-14:40,Ruang A101
+MD109,Algoritma Dasar,"Bambang Utami, M.Kom.",Rabu,16:40-18:20,Ruang A102
+MD109,Algoritma Dasar,"Bambang Utami, M.Kom.",Selasa,16:40-18:20,Ruang A101
+MD109,Algoritma Dasar,"Bambang Utami, M.Kom.",Selasa,09:20-11:00,Ruang A104
+MD109,Algoritma Dasar,"Bambang Utami, M.Kom.",Kamis,16:40-18:20,Ruang A104
+MD109,Algoritma Dasar,"Bambang Utami, M.Kom.",Jumat,16:40-18:20,Ruang A102
+MA102,Teori Graf,"Dr. Wahyu Utami, M.Sc.",Kamis,11:10-12:50,Ruang A101
+MA102,Teori Graf,"Dr. Wahyu Utami, M.Sc.",Selasa,09:20-11:00,Ruang A103
+MD110,Pengantar Teknologi Informasi,"Joko Setiawan, M.T.",Rabu,13:00-14:40,Ruang A104
+MD110,Pengantar Teknologi Informasi,"Joko Setiawan, M.T.",Senin,09:20-11:00,Ruang A101
+MD110,Pengantar Teknologi Informasi,"Joko Setiawan, M.T.",Selasa,09:20-11:00,Ruang B101
+MD111,Pengantar Teknologi Informasi Lanjut,"Dr. Yusuf Wijaya, M.Sc.",Jumat,14:50-16:30,Ruang A102
+MD111,Pengantar Teknologi Informasi Lanjut,"Dr. Yusuf Wijaya, M.Sc.",Rabu,13:00-14:40,Ruang A102
+IF105,Jaringan Komputer,"Ahmad Purnama, M.Kom.",Jumat,11:10-12:50,Ruang B101
+IF105,Jaringan Komputer,"Ahmad Purnama, M.Kom.",Rabu,07:30-09:10,Ruang B101
+IF105,Jaringan Komputer,"Ahmad Purnama, M.Kom.",Rabu,13:00-14:40,Ruang A103
+IF105,Jaringan Komputer,"Ahmad Purnama, M.Kom.",Selasa,09:20-11:00,Ruang A101
+IF105,Jaringan Komputer,"Ahmad Purnama, M.Kom.",Senin,14:50-16:30,Ruang A102
+BI104,Ekologi,"Dr. Rudi Hidayat, Ph.D.",Kamis,09:20-11:00,Ruang A102
+BI104,Ekologi,"Dr. Rudi Hidayat, Ph.D.",Senin,09:20-11:00,Ruang A104
+BI105,Mikrobiologi,"Dr. Rudi Susanto, Ph.D.",Kamis,13:00-14:40,Ruang A103
+BI105,Mikrobiologi,"Dr. Rudi Susanto, Ph.D.",Jumat,07:30-09:10,Ruang A101

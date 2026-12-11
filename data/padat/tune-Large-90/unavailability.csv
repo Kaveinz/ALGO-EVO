@@ -1,0 +1,305 @@
+course_id,course_name,day,day_name,period,time
+BI101,Fisiologi Tumbuhan,0,Senin,2,11:10-12:50
+BI101,Fisiologi Tumbuhan,0,Senin,3,13:00-14:40
+BI101,Fisiologi Tumbuhan,1,Selasa,0,07:30-09:10
+BI101,Fisiologi Tumbuhan,1,Selasa,2,11:10-12:50
+BI101,Fisiologi Tumbuhan,1,Selasa,3,13:00-14:40
+BI101,Fisiologi Tumbuhan,2,Rabu,1,09:20-11:00
+BI101,Fisiologi Tumbuhan,2,Rabu,4,14:50-16:30
+BI101,Fisiologi Tumbuhan,3,Kamis,1,09:20-11:00
+BI101,Fisiologi Tumbuhan,3,Kamis,4,14:50-16:30
+BI101,Fisiologi Tumbuhan,4,Jumat,2,11:10-12:50
+MD101,Logika dan Himpunan,0,Senin,2,11:10-12:50
+MD101,Logika dan Himpunan,1,Selasa,1,09:20-11:00
+MD101,Logika dan Himpunan,1,Selasa,3,13:00-14:40
+MD101,Logika dan Himpunan,1,Selasa,5,16:40-18:20
+MD101,Logika dan Himpunan,2,Rabu,5,16:40-18:20
+MD101,Logika dan Himpunan,3,Kamis,0,07:30-09:10
+MD101,Logika dan Himpunan,3,Kamis,2,11:10-12:50
+MD101,Logika dan Himpunan,3,Kamis,4,14:50-16:30
+MD101,Logika dan Himpunan,3,Kamis,5,16:40-18:20
+MD101,Logika dan Himpunan,4,Jumat,2,11:10-12:50
+MD101,Logika dan Himpunan,4,Jumat,3,13:00-14:40
+FI101,Fisika Kuantum,0,Senin,2,11:10-12:50
+FI101,Fisika Kuantum,1,Selasa,1,09:20-11:00
+FI101,Fisika Kuantum,1,Selasa,2,11:10-12:50
+FI101,Fisika Kuantum,1,Selasa,4,14:50-16:30
+FI101,Fisika Kuantum,2,Rabu,1,09:20-11:00
+FI101,Fisika Kuantum,2,Rabu,5,16:40-18:20
+FI101,Fisika Kuantum,3,Kamis,0,07:30-09:10
+FI101,Fisika Kuantum,3,Kamis,2,11:10-12:50
+FI101,Fisika Kuantum,3,Kamis,4,14:50-16:30
+MD102,Matematika Dasar,0,Senin,1,09:20-11:00
+MD102,Matematika Dasar,0,Senin,3,13:00-14:40
+MD102,Matematika Dasar,0,Senin,4,14:50-16:30
+MD102,Matematika Dasar,1,Selasa,0,07:30-09:10
+MD102,Matematika Dasar,2,Rabu,2,11:10-12:50
+MD102,Matematika Dasar,2,Rabu,4,14:50-16:30
+MD102,Matematika Dasar,2,Rabu,5,16:40-18:20
+MD102,Matematika Dasar,3,Kamis,0,07:30-09:10
+MD102,Matematika Dasar,3,Kamis,4,14:50-16:30
+MD102,Matematika Dasar,4,Jumat,1,09:20-11:00
+MD102,Matematika Dasar,4,Jumat,4,14:50-16:30
+MKU101,Penulisan Ilmiah,0,Senin,1,09:20-11:00
+MKU101,Penulisan Ilmiah,0,Senin,3,13:00-14:40
+MKU101,Penulisan Ilmiah,0,Senin,4,14:50-16:30
+MKU101,Penulisan Ilmiah,1,Selasa,2,11:10-12:50
+MKU101,Penulisan Ilmiah,3,Kamis,1,09:20-11:00
+MKU101,Penulisan Ilmiah,3,Kamis,3,13:00-14:40
+MKU101,Penulisan Ilmiah,3,Kamis,4,14:50-16:30
+MKU101,Penulisan Ilmiah,4,Jumat,1,09:20-11:00
+MKU101,Penulisan Ilmiah,4,Jumat,3,13:00-14:40
+MKU101,Penulisan Ilmiah,4,Jumat,5,16:40-18:20
+IF101,Kecerdasan Buatan,0,Senin,5,16:40-18:20
+IF101,Kecerdasan Buatan,1,Selasa,0,07:30-09:10
+IF101,Kecerdasan Buatan,1,Selasa,1,09:20-11:00
+IF101,Kecerdasan Buatan,2,Rabu,2,11:10-12:50
+IF101,Kecerdasan Buatan,2,Rabu,4,14:50-16:30
+IF101,Kecerdasan Buatan,2,Rabu,5,16:40-18:20
+IF101,Kecerdasan Buatan,4,Jumat,2,11:10-12:50
+IF101,Kecerdasan Buatan,4,Jumat,3,13:00-14:40
+IF101,Kecerdasan Buatan,4,Jumat,5,16:40-18:20
+MD103,Bahasa Inggris,0,Senin,1,09:20-11:00
+MD103,Bahasa Inggris,1,Selasa,1,09:20-11:00
+MD103,Bahasa Inggris,1,Selasa,2,11:10-12:50
+MD103,Bahasa Inggris,1,Selasa,4,14:50-16:30
+MD103,Bahasa Inggris,2,Rabu,0,07:30-09:10
+MD103,Bahasa Inggris,2,Rabu,1,09:20-11:00
+MD103,Bahasa Inggris,3,Kamis,0,07:30-09:10
+MD103,Bahasa Inggris,3,Kamis,2,11:10-12:50
+MD103,Bahasa Inggris,3,Kamis,4,14:50-16:30
+MD103,Bahasa Inggris,4,Jumat,2,11:10-12:50
+MD103,Bahasa Inggris,4,Jumat,3,13:00-14:40
+MA101,Aljabar Abstrak,0,Senin,0,07:30-09:10
+MA101,Aljabar Abstrak,0,Senin,3,13:00-14:40
+MA101,Aljabar Abstrak,0,Senin,4,14:50-16:30
+MA101,Aljabar Abstrak,1,Selasa,2,11:10-12:50
+MA101,Aljabar Abstrak,1,Selasa,5,16:40-18:20
+MA101,Aljabar Abstrak,2,Rabu,2,11:10-12:50
+MA101,Aljabar Abstrak,3,Kamis,0,07:30-09:10
+MA101,Aljabar Abstrak,3,Kamis,2,11:10-12:50
+MA101,Aljabar Abstrak,4,Jumat,1,09:20-11:00
+MA102,Teori Graf,0,Senin,4,14:50-16:30
+MA102,Teori Graf,1,Selasa,0,07:30-09:10
+MA102,Teori Graf,1,Selasa,2,11:10-12:50
+MA102,Teori Graf,1,Selasa,4,14:50-16:30
+MA102,Teori Graf,2,Rabu,0,07:30-09:10
+MA102,Teori Graf,2,Rabu,4,14:50-16:30
+MA102,Teori Graf,3,Kamis,1,09:20-11:00
+MA102,Teori Graf,3,Kamis,3,13:00-14:40
+MA102,Teori Graf,3,Kamis,4,14:50-16:30
+MA102,Teori Graf,3,Kamis,5,16:40-18:20
+SI101,Analisis dan Perancangan Sistem,0,Senin,1,09:20-11:00
+SI101,Analisis dan Perancangan Sistem,0,Senin,5,16:40-18:20
+SI101,Analisis dan Perancangan Sistem,1,Selasa,2,11:10-12:50
+SI101,Analisis dan Perancangan Sistem,1,Selasa,3,13:00-14:40
+SI101,Analisis dan Perancangan Sistem,2,Rabu,2,11:10-12:50
+SI101,Analisis dan Perancangan Sistem,3,Kamis,0,07:30-09:10
+SI101,Analisis dan Perancangan Sistem,3,Kamis,1,09:20-11:00
+SI101,Analisis dan Perancangan Sistem,3,Kamis,2,11:10-12:50
+SI101,Analisis dan Perancangan Sistem,3,Kamis,5,16:40-18:20
+SI102,Manajemen Proyek TI,0,Senin,2,11:10-12:50
+SI102,Manajemen Proyek TI,0,Senin,5,16:40-18:20
+SI102,Manajemen Proyek TI,1,Selasa,1,09:20-11:00
+SI102,Manajemen Proyek TI,1,Selasa,2,11:10-12:50
+SI102,Manajemen Proyek TI,1,Selasa,3,13:00-14:40
+SI102,Manajemen Proyek TI,1,Selasa,5,16:40-18:20
+SI102,Manajemen Proyek TI,2,Rabu,0,07:30-09:10
+SI102,Manajemen Proyek TI,2,Rabu,1,09:20-11:00
+SI102,Manajemen Proyek TI,4,Jumat,0,07:30-09:10
+SI102,Manajemen Proyek TI,4,Jumat,3,13:00-14:40
+SI102,Manajemen Proyek TI,4,Jumat,4,14:50-16:30
+KI101,Kimia Fisika,0,Senin,0,07:30-09:10
+KI101,Kimia Fisika,0,Senin,1,09:20-11:00
+KI101,Kimia Fisika,0,Senin,2,11:10-12:50
+KI101,Kimia Fisika,1,Selasa,2,11:10-12:50
+KI101,Kimia Fisika,1,Selasa,3,13:00-14:40
+KI101,Kimia Fisika,2,Rabu,2,11:10-12:50
+KI101,Kimia Fisika,2,Rabu,5,16:40-18:20
+KI101,Kimia Fisika,3,Kamis,1,09:20-11:00
+KI101,Kimia Fisika,3,Kamis,5,16:40-18:20
+KI101,Kimia Fisika,4,Jumat,2,11:10-12:50
+ST101,Statistika Nonparametrik,0,Senin,0,07:30-09:10
+ST101,Statistika Nonparametrik,0,Senin,1,09:20-11:00
+ST101,Statistika Nonparametrik,0,Senin,2,11:10-12:50
+ST101,Statistika Nonparametrik,0,Senin,4,14:50-16:30
+ST101,Statistika Nonparametrik,1,Selasa,5,16:40-18:20
+ST101,Statistika Nonparametrik,2,Rabu,0,07:30-09:10
+ST101,Statistika Nonparametrik,3,Kamis,0,07:30-09:10
+ST101,Statistika Nonparametrik,4,Jumat,3,13:00-14:40
+ST101,Statistika Nonparametrik,4,Jumat,4,14:50-16:30
+KI102,Biokimia Dasar,0,Senin,0,07:30-09:10
+KI102,Biokimia Dasar,0,Senin,1,09:20-11:00
+KI102,Biokimia Dasar,0,Senin,5,16:40-18:20
+KI102,Biokimia Dasar,1,Selasa,5,16:40-18:20
+KI102,Biokimia Dasar,2,Rabu,0,07:30-09:10
+KI102,Biokimia Dasar,2,Rabu,1,09:20-11:00
+KI102,Biokimia Dasar,3,Kamis,0,07:30-09:10
+KI102,Biokimia Dasar,3,Kamis,4,14:50-16:30
+KI102,Biokimia Dasar,4,Jumat,2,11:10-12:50
+KI102,Biokimia Dasar,4,Jumat,4,14:50-16:30
+KI103,Kimia Analitik,1,Selasa,0,07:30-09:10
+KI103,Kimia Analitik,1,Selasa,3,13:00-14:40
+KI103,Kimia Analitik,1,Selasa,4,14:50-16:30
+KI103,Kimia Analitik,1,Selasa,5,16:40-18:20
+KI103,Kimia Analitik,2,Rabu,5,16:40-18:20
+KI103,Kimia Analitik,3,Kamis,0,07:30-09:10
+KI103,Kimia Analitik,3,Kamis,2,11:10-12:50
+KI103,Kimia Analitik,3,Kamis,4,14:50-16:30
+KI103,Kimia Analitik,4,Jumat,1,09:20-11:00
+KI103,Kimia Analitik,4,Jumat,3,13:00-14:40
+MKU102,Kewarganegaraan,0,Senin,1,09:20-11:00
+MKU102,Kewarganegaraan,0,Senin,4,14:50-16:30
+MKU102,Kewarganegaraan,1,Selasa,3,13:00-14:40
+MKU102,Kewarganegaraan,1,Selasa,5,16:40-18:20
+MKU102,Kewarganegaraan,2,Rabu,1,09:20-11:00
+MKU102,Kewarganegaraan,2,Rabu,3,13:00-14:40
+MKU102,Kewarganegaraan,2,Rabu,4,14:50-16:30
+MKU102,Kewarganegaraan,3,Kamis,0,07:30-09:10
+MKU102,Kewarganegaraan,4,Jumat,1,09:20-11:00
+MKU102,Kewarganegaraan,4,Jumat,2,11:10-12:50
+MKU102,Kewarganegaraan,4,Jumat,4,14:50-16:30
+FI102,Fisika Zat Padat,0,Senin,1,09:20-11:00
+FI102,Fisika Zat Padat,0,Senin,3,13:00-14:40
+FI102,Fisika Zat Padat,0,Senin,4,14:50-16:30
+FI102,Fisika Zat Padat,0,Senin,5,16:40-18:20
+FI102,Fisika Zat Padat,1,Selasa,0,07:30-09:10
+FI102,Fisika Zat Padat,2,Rabu,3,13:00-14:40
+FI102,Fisika Zat Padat,2,Rabu,4,14:50-16:30
+FI102,Fisika Zat Padat,3,Kamis,2,11:10-12:50
+FI102,Fisika Zat Padat,3,Kamis,4,14:50-16:30
+FI102,Fisika Zat Padat,3,Kamis,5,16:40-18:20
+BI102,Bioinformatika,1,Selasa,3,13:00-14:40
+BI102,Bioinformatika,1,Selasa,4,14:50-16:30
+BI102,Bioinformatika,1,Selasa,5,16:40-18:20
+BI102,Bioinformatika,2,Rabu,4,14:50-16:30
+BI102,Bioinformatika,3,Kamis,1,09:20-11:00
+BI102,Bioinformatika,3,Kamis,2,11:10-12:50
+BI102,Bioinformatika,4,Jumat,0,07:30-09:10
+BI102,Bioinformatika,4,Jumat,2,11:10-12:50
+BI102,Bioinformatika,4,Jumat,5,16:40-18:20
+FI103,Elektromagnetika,0,Senin,1,09:20-11:00
+FI103,Elektromagnetika,0,Senin,2,11:10-12:50
+FI103,Elektromagnetika,0,Senin,5,16:40-18:20
+FI103,Elektromagnetika,1,Selasa,2,11:10-12:50
+FI103,Elektromagnetika,2,Rabu,0,07:30-09:10
+FI103,Elektromagnetika,2,Rabu,2,11:10-12:50
+FI103,Elektromagnetika,2,Rabu,5,16:40-18:20
+FI103,Elektromagnetika,3,Kamis,3,13:00-14:40
+FI103,Elektromagnetika,3,Kamis,5,16:40-18:20
+FI103,Elektromagnetika,4,Jumat,4,14:50-16:30
+MD104,Fisika Dasar,0,Senin,1,09:20-11:00
+MD104,Fisika Dasar,0,Senin,2,11:10-12:50
+MD104,Fisika Dasar,1,Selasa,0,07:30-09:10
+MD104,Fisika Dasar,1,Selasa,3,13:00-14:40
+MD104,Fisika Dasar,2,Rabu,3,13:00-14:40
+MD104,Fisika Dasar,3,Kamis,2,11:10-12:50
+MD104,Fisika Dasar,4,Jumat,1,09:20-11:00
+MD104,Fisika Dasar,4,Jumat,2,11:10-12:50
+MD104,Fisika Dasar,4,Jumat,4,14:50-16:30
+MD104,Fisika Dasar,4,Jumat,5,16:40-18:20
+MD105,Ilmu Pengetahuan Alam Dasar,0,Senin,2,11:10-12:50
+MD105,Ilmu Pengetahuan Alam Dasar,0,Senin,3,13:00-14:40
+MD105,Ilmu Pengetahuan Alam Dasar,0,Senin,4,14:50-16:30
+MD105,Ilmu Pengetahuan Alam Dasar,1,Selasa,1,09:20-11:00
+MD105,Ilmu Pengetahuan Alam Dasar,2,Rabu,0,07:30-09:10
+MD105,Ilmu Pengetahuan Alam Dasar,2,Rabu,1,09:20-11:00
+MD105,Ilmu Pengetahuan Alam Dasar,2,Rabu,2,11:10-12:50
+MD105,Ilmu Pengetahuan Alam Dasar,3,Kamis,2,11:10-12:50
+MD105,Ilmu Pengetahuan Alam Dasar,3,Kamis,3,13:00-14:40
+MD105,Ilmu Pengetahuan Alam Dasar,4,Jumat,1,09:20-11:00
+MD105,Ilmu Pengetahuan Alam Dasar,4,Jumat,5,16:40-18:20
+SI103,Business Intelligence,0,Senin,4,14:50-16:30
+SI103,Business Intelligence,1,Selasa,0,07:30-09:10
+SI103,Business Intelligence,1,Selasa,4,14:50-16:30
+SI103,Business Intelligence,1,Selasa,5,16:40-18:20
+SI103,Business Intelligence,2,Rabu,1,09:20-11:00
+SI103,Business Intelligence,2,Rabu,3,13:00-14:40
+SI103,Business Intelligence,2,Rabu,5,16:40-18:20
+SI103,Business Intelligence,3,Kamis,0,07:30-09:10
+SI103,Business Intelligence,4,Jumat,1,09:20-11:00
+SI103,Business Intelligence,4,Jumat,5,16:40-18:20
+MKU103,Metodologi Penelitian,0,Senin,1,09:20-11:00
+MKU103,Metodologi Penelitian,0,Senin,3,13:00-14:40
+MKU103,Metodologi Penelitian,0,Senin,5,16:40-18:20
+MKU103,Metodologi Penelitian,1,Selasa,0,07:30-09:10
+MKU103,Metodologi Penelitian,1,Selasa,2,11:10-12:50
+MKU103,Metodologi Penelitian,1,Selasa,5,16:40-18:20
+MKU103,Metodologi Penelitian,3,Kamis,1,09:20-11:00
+MKU103,Metodologi Penelitian,3,Kamis,4,14:50-16:30
+MKU103,Metodologi Penelitian,4,Jumat,1,09:20-11:00
+MKU103,Metodologi Penelitian,4,Jumat,2,11:10-12:50
+MD106,Kimia Dasar,0,Senin,1,09:20-11:00
+MD106,Kimia Dasar,0,Senin,4,14:50-16:30
+MD106,Kimia Dasar,1,Selasa,2,11:10-12:50
+MD106,Kimia Dasar,1,Selasa,3,13:00-14:40
+MD106,Kimia Dasar,2,Rabu,0,07:30-09:10
+MD106,Kimia Dasar,2,Rabu,2,11:10-12:50
+MD106,Kimia Dasar,2,Rabu,3,13:00-14:40
+MD106,Kimia Dasar,2,Rabu,4,14:50-16:30
+MD106,Kimia Dasar,3,Kamis,2,11:10-12:50
+MD106,Kimia Dasar,4,Jumat,2,11:10-12:50
+MD106,Kimia Dasar,4,Jumat,4,14:50-16:30
+ST102,Analisis Multivariat,0,Senin,0,07:30-09:10
+ST102,Analisis Multivariat,0,Senin,2,11:10-12:50
+ST102,Analisis Multivariat,1,Selasa,1,09:20-11:00
+ST102,Analisis Multivariat,1,Selasa,5,16:40-18:20
+ST102,Analisis Multivariat,3,Kamis,1,09:20-11:00
+ST102,Analisis Multivariat,3,Kamis,4,14:50-16:30
+ST102,Analisis Multivariat,4,Jumat,0,07:30-09:10
+ST102,Analisis Multivariat,4,Jumat,1,09:20-11:00
+ST102,Analisis Multivariat,4,Jumat,2,11:10-12:50
+ST102,Analisis Multivariat,4,Jumat,4,14:50-16:30
+ST102,Analisis Multivariat,4,Jumat,5,16:40-18:20
+SI104,Basis Data Lanjut,0,Senin,0,07:30-09:10
+SI104,Basis Data Lanjut,1,Selasa,1,09:20-11:00
+SI104,Basis Data Lanjut,1,Selasa,4,14:50-16:30
+SI104,Basis Data Lanjut,1,Selasa,5,16:40-18:20
+SI104,Basis Data Lanjut,2,Rabu,0,07:30-09:10
+SI104,Basis Data Lanjut,2,Rabu,3,13:00-14:40
+SI104,Basis Data Lanjut,3,Kamis,3,13:00-14:40
+SI104,Basis Data Lanjut,3,Kamis,4,14:50-16:30
+SI104,Basis Data Lanjut,4,Jumat,4,14:50-16:30
+SI104,Basis Data Lanjut,4,Jumat,5,16:40-18:20
+MD107,Biologi Dasar,0,Senin,5,16:40-18:20
+MD107,Biologi Dasar,1,Selasa,1,09:20-11:00
+MD107,Biologi Dasar,2,Rabu,0,07:30-09:10
+MD107,Biologi Dasar,2,Rabu,1,09:20-11:00
+MD107,Biologi Dasar,2,Rabu,4,14:50-16:30
+MD107,Biologi Dasar,3,Kamis,4,14:50-16:30
+MD107,Biologi Dasar,3,Kamis,5,16:40-18:20
+MD107,Biologi Dasar,4,Jumat,0,07:30-09:10
+MD107,Biologi Dasar,4,Jumat,1,09:20-11:00
+MD107,Biologi Dasar,4,Jumat,4,14:50-16:30
+MD107,Biologi Dasar,4,Jumat,5,16:40-18:20
+IF102,Machine Learning,0,Senin,0,07:30-09:10
+IF102,Machine Learning,0,Senin,4,14:50-16:30
+IF102,Machine Learning,1,Selasa,1,09:20-11:00
+IF102,Machine Learning,1,Selasa,2,11:10-12:50
+IF102,Machine Learning,2,Rabu,5,16:40-18:20
+IF102,Machine Learning,3,Kamis,0,07:30-09:10
+IF102,Machine Learning,3,Kamis,5,16:40-18:20
+IF102,Machine Learning,4,Jumat,0,07:30-09:10
+IF102,Machine Learning,4,Jumat,3,13:00-14:40
+IF102,Machine Learning,4,Jumat,5,16:40-18:20
+KI104,Elektrokimia,1,Selasa,3,13:00-14:40
+KI104,Elektrokimia,1,Selasa,4,14:50-16:30
+KI104,Elektrokimia,2,Rabu,1,09:20-11:00
+KI104,Elektrokimia,2,Rabu,2,11:10-12:50
+KI104,Elektrokimia,2,Rabu,3,13:00-14:40
+KI104,Elektrokimia,3,Kamis,1,09:20-11:00
+KI104,Elektrokimia,3,Kamis,3,13:00-14:40
+KI104,Elektrokimia,3,Kamis,5,16:40-18:20
+KI104,Elektrokimia,4,Jumat,1,09:20-11:00
+KI104,Elektrokimia,4,Jumat,2,11:10-12:50
+KI104,Elektrokimia,4,Jumat,5,16:40-18:20
+ST103,Statistika Bayesian,0,Senin,2,11:10-12:50
+ST103,Statistika Bayesian,1,Selasa,0,07:30-09:10
+ST103,Statistika Bayesian,1,Selasa,5,16:40-18:20
+ST103,Statistika Bayesian,2,Rabu,0,07:30-09:10
+ST103,Statistika Bayesian,2,Rabu,2,11:10-12:50
+ST103,Statistika Bayesian,2,Rabu,4,14:50-16:30
+ST103,Statistika Bayesian,2,Rabu,5,16:40-18:20
+ST103,Statistika Bayesian,4,Jumat,0,07:30-09:10
+ST103,Statistika Bayesian,4,Jumat,3,13:00-14:40
+ST103,Statistika Bayesian,4,Jumat,5,16:40-18:20

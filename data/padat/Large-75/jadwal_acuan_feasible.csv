@@ -1,0 +1,113 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+BI101,Genetika,"Prof. Dr. Nur Santoso, Ph.D.",Rabu,14:50-16:30,Ruang A101
+BI101,Genetika,"Prof. Dr. Nur Santoso, Ph.D.",Kamis,11:10-12:50,Ruang A101
+BI101,Genetika,"Prof. Dr. Nur Santoso, Ph.D.",Kamis,16:40-18:20,Ruang A104
+BI101,Genetika,"Prof. Dr. Nur Santoso, Ph.D.",Jumat,14:50-16:30,Ruang A101
+MD101,Logika dan Himpunan,"Nur Setiawan, Ph.D.",Jumat,13:00-14:40,Ruang A104
+MD101,Logika dan Himpunan,"Nur Setiawan, Ph.D.",Senin,16:40-18:20,Ruang A103
+MA101,Matematika Diskrit,"Indah Lestari, M.Si.",Senin,11:10-12:50,Ruang A102
+MA101,Matematika Diskrit,"Indah Lestari, M.Si.",Jumat,16:40-18:20,Ruang B101
+MA101,Matematika Diskrit,"Indah Lestari, M.Si.",Selasa,13:00-14:40,Ruang A103
+MA101,Matematika Diskrit,"Indah Lestari, M.Si.",Kamis,13:00-14:40,Ruang B101
+MD102,Bahasa Inggris,"Prof. Dr. Nur Santoso, Ph.D.",Selasa,13:00-14:40,Ruang A101
+MD102,Bahasa Inggris,"Prof. Dr. Nur Santoso, Ph.D.",Senin,16:40-18:20,Ruang A102
+SI101,Pemodelan Proses Bisnis,"Indah Lestari, M.Si.",Senin,14:50-16:30,Ruang A103
+SI101,Pemodelan Proses Bisnis,"Indah Lestari, M.Si.",Kamis,14:50-16:30,Ruang A101
+SI101,Pemodelan Proses Bisnis,"Indah Lestari, M.Si.",Jumat,07:30-09:10,Ruang A104
+SI101,Pemodelan Proses Bisnis,"Indah Lestari, M.Si.",Jumat,14:50-16:30,Ruang B101
+ST101,Statistika Bayesian,"Dr. Fajar Permata, M.Kom.",Jumat,16:40-18:20,Ruang A103
+ST101,Statistika Bayesian,"Dr. Fajar Permata, M.Kom.",Jumat,14:50-16:30,Ruang A103
+BI102,Ekologi,"Nur Setiawan, Ph.D.",Jumat,11:10-12:50,Ruang A102
+BI102,Ekologi,"Nur Setiawan, Ph.D.",Senin,14:50-16:30,Ruang B101
+BI102,Ekologi,"Nur Setiawan, Ph.D.",Kamis,07:30-09:10,Ruang A101
+BI102,Ekologi,"Nur Setiawan, Ph.D.",Rabu,13:00-14:40,Ruang B101
+IF101,Struktur Data,"Dr. Dewi Utami, Ph.D.",Selasa,09:20-11:00,Ruang B101
+IF101,Struktur Data,"Dr. Dewi Utami, Ph.D.",Selasa,11:10-12:50,Ruang B101
+IF101,Struktur Data,"Dr. Dewi Utami, Ph.D.",Senin,16:40-18:20,Ruang A101
+IF101,Struktur Data,"Dr. Dewi Utami, Ph.D.",Rabu,07:30-09:10,Ruang A104
+IF101,Struktur Data,"Dr. Dewi Utami, Ph.D.",Senin,07:30-09:10,Ruang A102
+IF101,Struktur Data,"Dr. Dewi Utami, Ph.D.",Senin,11:10-12:50,Ruang A104
+MD103,Algoritma Dasar,"Eko Wijaya, M.Sc.",Senin,13:00-14:40,Ruang B101
+MD103,Algoritma Dasar,"Eko Wijaya, M.Sc.",Selasa,11:10-12:50,Ruang A101
+MD103,Algoritma Dasar,"Eko Wijaya, M.Sc.",Selasa,07:30-09:10,Ruang B101
+MD103,Algoritma Dasar,"Eko Wijaya, M.Sc.",Jumat,09:20-11:00,Ruang A101
+MD103,Algoritma Dasar,"Eko Wijaya, M.Sc.",Kamis,09:20-11:00,Ruang A102
+MD103,Algoritma Dasar,"Eko Wijaya, M.Sc.",Rabu,11:10-12:50,Ruang A104
+MA102,Pemodelan Matematika,"Dr. Putri Firmansyah, M.Kom.",Jumat,07:30-09:10,Ruang B101
+MA102,Pemodelan Matematika,"Dr. Putri Firmansyah, M.Kom.",Senin,07:30-09:10,Ruang B101
+MA102,Pemodelan Matematika,"Dr. Putri Firmansyah, M.Kom.",Jumat,11:10-12:50,Ruang A101
+MD104,Kimia Dasar,"Dr. Putri Firmansyah, M.Kom.",Rabu,07:30-09:10,Ruang A102
+MD104,Kimia Dasar,"Dr. Putri Firmansyah, M.Kom.",Selasa,14:50-16:30,Ruang A104
+MD104,Kimia Dasar,"Dr. Putri Firmansyah, M.Kom.",Kamis,07:30-09:10,Ruang A104
+KI101,Kimia Fisika,"Nur Setiawan, Ph.D.",Kamis,14:50-16:30,Ruang A103
+KI101,Kimia Fisika,"Nur Setiawan, Ph.D.",Selasa,11:10-12:50,Ruang A102
+KI101,Kimia Fisika,"Nur Setiawan, Ph.D.",Rabu,09:20-11:00,Ruang B101
+KI101,Kimia Fisika,"Nur Setiawan, Ph.D.",Senin,09:20-11:00,Ruang B101
+BI103,Botani,"Prof. Dr. Nur Santoso, Ph.D.",Senin,13:00-14:40,Ruang A102
+BI103,Botani,"Prof. Dr. Nur Santoso, Ph.D.",Kamis,13:00-14:40,Ruang A103
+BI103,Botani,"Prof. Dr. Nur Santoso, Ph.D.",Jumat,07:30-09:10,Ruang A101
+MD105,Pengantar Teknologi Informasi,"Eko Wijaya, M.Sc.",Kamis,16:40-18:20,Ruang A103
+MD105,Pengantar Teknologi Informasi,"Eko Wijaya, M.Sc.",Rabu,09:20-11:00,Ruang A103
+MD105,Pengantar Teknologi Informasi,"Eko Wijaya, M.Sc.",Jumat,16:40-18:20,Ruang A101
+MD105,Pengantar Teknologi Informasi,"Eko Wijaya, M.Sc.",Rabu,13:00-14:40,Ruang A101
+MD105,Pengantar Teknologi Informasi,"Eko Wijaya, M.Sc.",Kamis,14:50-16:30,Ruang A102
+MD105,Pengantar Teknologi Informasi,"Eko Wijaya, M.Sc.",Jumat,11:10-12:50,Ruang A103
+MD106,Fisika Dasar,"Indah Lestari, M.Si.",Selasa,14:50-16:30,Ruang A102
+MD106,Fisika Dasar,"Indah Lestari, M.Si.",Jumat,13:00-14:40,Ruang A103
+MD106,Fisika Dasar,"Indah Lestari, M.Si.",Senin,07:30-09:10,Ruang A101
+KI102,Kimia Anorganik,"Indah Kusuma, Ph.D.",Jumat,11:10-12:50,Ruang B101
+KI102,Kimia Anorganik,"Indah Kusuma, Ph.D.",Senin,13:00-14:40,Ruang A103
+KI102,Kimia Anorganik,"Indah Kusuma, Ph.D.",Jumat,07:30-09:10,Ruang A102
+KI102,Kimia Anorganik,"Indah Kusuma, Ph.D.",Rabu,16:40-18:20,Ruang A104
+KI102,Kimia Anorganik,"Indah Kusuma, Ph.D.",Rabu,07:30-09:10,Ruang B101
+ST102,Probabilitas,"Dr. Dewi Utami, Ph.D.",Senin,14:50-16:30,Ruang A101
+ST102,Probabilitas,"Dr. Dewi Utami, Ph.D.",Rabu,16:40-18:20,Ruang A101
+ST102,Probabilitas,"Dr. Dewi Utami, Ph.D.",Kamis,14:50-16:30,Ruang B101
+ST102,Probabilitas,"Dr. Dewi Utami, Ph.D.",Kamis,09:20-11:00,Ruang A104
+KI103,Spektroskopi,"Indah Kusuma, Ph.D.",Selasa,09:20-11:00,Ruang A101
+KI103,Spektroskopi,"Indah Kusuma, Ph.D.",Kamis,09:20-11:00,Ruang A103
+KI103,Spektroskopi,"Indah Kusuma, Ph.D.",Jumat,13:00-14:40,Ruang B101
+KI104,Kimia Material,"Indah Kusuma, Ph.D.",Jumat,09:20-11:00,Ruang A103
+KI104,Kimia Material,"Indah Kusuma, Ph.D.",Kamis,11:10-12:50,Ruang B101
+KI104,Kimia Material,"Indah Kusuma, Ph.D.",Selasa,16:40-18:20,Ruang A103
+KI104,Kimia Material,"Indah Kusuma, Ph.D.",Senin,07:30-09:10,Ruang A103
+SI102,Audit Sistem Informasi,"Dr. Dewi Utami, Ph.D.",Kamis,11:10-12:50,Ruang A103
+SI102,Audit Sistem Informasi,"Dr. Dewi Utami, Ph.D.",Jumat,16:40-18:20,Ruang A104
+SI102,Audit Sistem Informasi,"Dr. Dewi Utami, Ph.D.",Kamis,07:30-09:10,Ruang A103
+SI102,Audit Sistem Informasi,"Dr. Dewi Utami, Ph.D.",Senin,09:20-11:00,Ruang A101
+ST103,Statistika Nonparametrik,"Dr. Fajar Permata, M.Kom.",Senin,09:20-11:00,Ruang A103
+ST103,Statistika Nonparametrik,"Dr. Fajar Permata, M.Kom.",Senin,11:10-12:50,Ruang A103
+ST103,Statistika Nonparametrik,"Dr. Fajar Permata, M.Kom.",Jumat,11:10-12:50,Ruang A104
+KI105,Kimia Organik,"Indah Kusuma, Ph.D.",Kamis,13:00-14:40,Ruang A104
+KI105,Kimia Organik,"Indah Kusuma, Ph.D.",Senin,11:10-12:50,Ruang B101
+KI105,Kimia Organik,"Indah Kusuma, Ph.D.",Kamis,16:40-18:20,Ruang A101
+KI105,Kimia Organik,"Indah Kusuma, Ph.D.",Kamis,07:30-09:10,Ruang A102
+KI105,Kimia Organik,"Indah Kusuma, Ph.D.",Selasa,14:50-16:30,Ruang A101
+MD107,Ilmu Pengetahuan Alam Dasar,"Putri Ramadhan, M.Pd.",Rabu,13:00-14:40,Ruang A102
+MD107,Ilmu Pengetahuan Alam Dasar,"Putri Ramadhan, M.Pd.",Jumat,09:20-11:00,Ruang A102
+MD107,Ilmu Pengetahuan Alam Dasar,"Putri Ramadhan, M.Pd.",Senin,13:00-14:40,Ruang A104
+MD107,Ilmu Pengetahuan Alam Dasar,"Putri Ramadhan, M.Pd.",Selasa,11:10-12:50,Ruang A103
+MD107,Ilmu Pengetahuan Alam Dasar,"Putri Ramadhan, M.Pd.",Selasa,07:30-09:10,Ruang A102
+IF102,Keamanan Informasi,"Dr. Putri Firmansyah, M.Kom.",Senin,13:00-14:40,Ruang A101
+IF102,Keamanan Informasi,"Dr. Putri Firmansyah, M.Kom.",Kamis,13:00-14:40,Ruang A102
+BI104,Biologi Molekuler,"Prof. Dr. Nur Santoso, Ph.D.",Selasa,11:10-12:50,Ruang A104
+BI104,Biologi Molekuler,"Prof. Dr. Nur Santoso, Ph.D.",Senin,09:20-11:00,Ruang A102
+BI104,Biologi Molekuler,"Prof. Dr. Nur Santoso, Ph.D.",Rabu,09:20-11:00,Ruang A104
+BI105,Zoologi,"Nur Setiawan, Ph.D.",Selasa,09:20-11:00,Ruang A103
+BI105,Zoologi,"Nur Setiawan, Ph.D.",Selasa,07:30-09:10,Ruang A104
+BI105,Zoologi,"Nur Setiawan, Ph.D.",Selasa,16:40-18:20,Ruang A104
+MA103,Riset Operasi,"Dr. Fajar Permata, M.Kom.",Selasa,14:50-16:30,Ruang B101
+MA103,Riset Operasi,"Dr. Fajar Permata, M.Kom.",Kamis,16:40-18:20,Ruang B101
+MA103,Riset Operasi,"Dr. Fajar Permata, M.Kom.",Kamis,11:10-12:50,Ruang A104
+MA103,Riset Operasi,"Dr. Fajar Permata, M.Kom.",Rabu,14:50-16:30,Ruang B101
+MA103,Riset Operasi,"Dr. Fajar Permata, M.Kom.",Senin,14:50-16:30,Ruang A102
+IF103,Pemrograman Mobile,"Dr. Fajar Permata, M.Kom.",Kamis,07:30-09:10,Ruang B101
+IF103,Pemrograman Mobile,"Dr. Fajar Permata, M.Kom.",Jumat,09:20-11:00,Ruang B101
+IF103,Pemrograman Mobile,"Dr. Fajar Permata, M.Kom.",Selasa,13:00-14:40,Ruang A104
+IF103,Pemrograman Mobile,"Dr. Fajar Permata, M.Kom.",Jumat,07:30-09:10,Ruang A103
+IF103,Pemrograman Mobile,"Dr. Fajar Permata, M.Kom.",Kamis,09:20-11:00,Ruang A101
+MD108,Matematika Dasar,"Indah Lestari, M.Si.",Rabu,14:50-16:30,Ruang A102
+MD108,Matematika Dasar,"Indah Lestari, M.Si.",Selasa,09:20-11:00,Ruang A102
+IF104,Basis Data,"Dr. Putri Firmansyah, M.Kom.",Rabu,16:40-18:20,Ruang A102
+IF104,Basis Data,"Dr. Putri Firmansyah, M.Kom.",Selasa,07:30-09:10,Ruang A103
+IF104,Basis Data,"Dr. Putri Firmansyah, M.Kom.",Senin,09:20-11:00,Ruang A104

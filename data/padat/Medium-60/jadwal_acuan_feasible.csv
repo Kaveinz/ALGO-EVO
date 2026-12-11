@@ -1,0 +1,61 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+FI101,Termodinamika,"Dr. Sri Saputra, M.Si.",Selasa,11:10-12:50,Ruang A101
+FI101,Termodinamika,"Dr. Sri Saputra, M.Si.",Kamis,13:00-14:40,Ruang A104
+IF101,Pengantar Data Science,"Citra Santoso, M.Kom.",Rabu,07:30-09:10,Ruang A102
+IF101,Pengantar Data Science,"Citra Santoso, M.Kom.",Rabu,11:10-12:50,Ruang A101
+BI101,Zoologi,"Dr. Sri Saputra, M.Si.",Senin,14:50-16:30,Ruang A101
+BI101,Zoologi,"Dr. Sri Saputra, M.Si.",Selasa,13:00-14:40,Ruang A104
+KI101,Kimia Polimer,"Dr. Sri Saputra, M.Si.",Senin,11:10-12:50,Ruang A101
+KI101,Kimia Polimer,"Dr. Sri Saputra, M.Si.",Selasa,09:20-11:00,Ruang A101
+KI101,Kimia Polimer,"Dr. Sri Saputra, M.Si.",Jumat,09:20-11:00,Ruang A104
+FI102,Gelombang,"Prof. Dr. Maya Kurniawan, Ph.D.",Rabu,13:00-14:40,Ruang A102
+FI102,Gelombang,"Prof. Dr. Maya Kurniawan, Ph.D.",Jumat,13:00-14:40,Ruang A103
+IF102,Interaksi Manusia dan Komputer,"Tony Wibowo, M.Kom.",Senin,07:30-09:10,Ruang A104
+IF102,Interaksi Manusia dan Komputer,"Tony Wibowo, M.Kom.",Selasa,13:00-14:40,Ruang A103
+IF102,Interaksi Manusia dan Komputer,"Tony Wibowo, M.Kom.",Senin,13:00-14:40,Ruang A104
+IF102,Interaksi Manusia dan Komputer,"Tony Wibowo, M.Kom.",Jumat,09:20-11:00,Ruang A103
+IF102,Interaksi Manusia dan Komputer,"Tony Wibowo, M.Kom.",Selasa,11:10-12:50,Ruang A104
+IF102,Interaksi Manusia dan Komputer,"Tony Wibowo, M.Kom.",Jumat,07:30-09:10,Ruang A101
+BI102,Biologi Sel,"Prof. Dr. Maya Kurniawan, Ph.D.",Senin,13:00-14:40,Ruang A102
+BI102,Biologi Sel,"Prof. Dr. Maya Kurniawan, Ph.D.",Kamis,07:30-09:10,Ruang A103
+BI102,Biologi Sel,"Prof. Dr. Maya Kurniawan, Ph.D.",Jumat,09:20-11:00,Ruang A101
+BI102,Biologi Sel,"Prof. Dr. Maya Kurniawan, Ph.D.",Senin,11:10-12:50,Ruang A103
+KI102,Kimia Analitik,"Ayu Kurniawan, M.Si.",Kamis,14:50-16:30,Ruang A102
+KI102,Kimia Analitik,"Ayu Kurniawan, M.Si.",Selasa,07:30-09:10,Ruang A103
+KI102,Kimia Analitik,"Ayu Kurniawan, M.Si.",Senin,13:00-14:40,Ruang A101
+KI102,Kimia Analitik,"Ayu Kurniawan, M.Si.",Kamis,07:30-09:10,Ruang A102
+KI102,Kimia Analitik,"Ayu Kurniawan, M.Si.",Jumat,13:00-14:40,Ruang A101
+MD101,Pengantar Teknologi Informasi,"Ayu Kurniawan, M.Si.",Senin,14:50-16:30,Ruang A102
+MD101,Pengantar Teknologi Informasi,"Ayu Kurniawan, M.Si.",Rabu,09:20-11:00,Ruang A102
+MD101,Pengantar Teknologi Informasi,"Ayu Kurniawan, M.Si.",Kamis,13:00-14:40,Ruang A103
+FI103,Fisika Komputasi,"Dr. Rudi Firmansyah, M.Si.",Kamis,07:30-09:10,Ruang A101
+FI103,Fisika Komputasi,"Dr. Rudi Firmansyah, M.Si.",Jumat,07:30-09:10,Ruang A102
+FI103,Fisika Komputasi,"Dr. Rudi Firmansyah, M.Si.",Kamis,09:20-11:00,Ruang A101
+FI103,Fisika Komputasi,"Dr. Rudi Firmansyah, M.Si.",Selasa,09:20-11:00,Ruang A103
+MD102,Ilmu Pengetahuan Alam Dasar,"Prof. Dr. Maya Kurniawan, Ph.D.",Kamis,11:10-12:50,Ruang A102
+MD102,Ilmu Pengetahuan Alam Dasar,"Prof. Dr. Maya Kurniawan, Ph.D.",Kamis,13:00-14:40,Ruang A101
+KI103,Kimia Fisika,"Ayu Kurniawan, M.Si.",Rabu,14:50-16:30,Ruang A104
+KI103,Kimia Fisika,"Ayu Kurniawan, M.Si.",Kamis,11:10-12:50,Ruang A104
+MD103,Statistika Dasar,"Dr. Sri Saputra, M.Si.",Kamis,09:20-11:00,Ruang A102
+MD103,Statistika Dasar,"Dr. Sri Saputra, M.Si.",Rabu,11:10-12:50,Ruang A103
+MD104,Fisika Dasar,"Tony Wibowo, M.Kom.",Selasa,14:50-16:30,Ruang A104
+MD104,Fisika Dasar,"Tony Wibowo, M.Kom.",Rabu,09:20-11:00,Ruang A103
+MD104,Fisika Dasar,"Tony Wibowo, M.Kom.",Jumat,14:50-16:30,Ruang A104
+MD105,Biologi Dasar,"Dr. Rudi Firmansyah, M.Si.",Selasa,13:00-14:40,Ruang A102
+MD105,Biologi Dasar,"Dr. Rudi Firmansyah, M.Si.",Kamis,14:50-16:30,Ruang A104
+MD105,Biologi Dasar,"Dr. Rudi Firmansyah, M.Si.",Kamis,11:10-12:50,Ruang A101
+MD106,Kimia Dasar,"Citra Santoso, M.Kom.",Jumat,11:10-12:50,Ruang A102
+MD106,Kimia Dasar,"Citra Santoso, M.Kom.",Senin,13:00-14:40,Ruang A103
+MD106,Kimia Dasar,"Citra Santoso, M.Kom.",Selasa,07:30-09:10,Ruang A104
+FI104,Fisika Kuantum,"Prof. Dr. Maya Kurniawan, Ph.D.",Rabu,09:20-11:00,Ruang A101
+FI104,Fisika Kuantum,"Prof. Dr. Maya Kurniawan, Ph.D.",Senin,07:30-09:10,Ruang A102
+MA101,Aljabar Linear,"Citra Santoso, M.Kom.",Jumat,07:30-09:10,Ruang A104
+MA101,Aljabar Linear,"Citra Santoso, M.Kom.",Kamis,07:30-09:10,Ruang A104
+MA101,Aljabar Linear,"Citra Santoso, M.Kom.",Senin,07:30-09:10,Ruang A101
+MA101,Aljabar Linear,"Citra Santoso, M.Kom.",Selasa,14:50-16:30,Ruang A101
+IF103,Kecerdasan Buatan,"Citra Santoso, M.Kom.",Kamis,14:50-16:30,Ruang A101
+IF103,Kecerdasan Buatan,"Citra Santoso, M.Kom.",Rabu,13:00-14:40,Ruang A101
+IF103,Kecerdasan Buatan,"Citra Santoso, M.Kom.",Senin,09:20-11:00,Ruang A101
+MD107,Matematika Dasar,"Ayu Kurniawan, M.Si.",Rabu,07:30-09:10,Ruang A101
+MD107,Matematika Dasar,"Ayu Kurniawan, M.Si.",Selasa,09:20-11:00,Ruang A102
+MD107,Matematika Dasar,"Ayu Kurniawan, M.Si.",Rabu,13:00-14:40,Ruang A104

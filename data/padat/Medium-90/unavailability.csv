@@ -1,0 +1,166 @@
+course_id,course_name,day,day_name,period,time
+SI101,Manajemen Proyek TI,0,Senin,4,14:50-16:30
+SI101,Manajemen Proyek TI,1,Selasa,0,07:30-09:10
+SI101,Manajemen Proyek TI,1,Selasa,4,14:50-16:30
+SI101,Manajemen Proyek TI,2,Rabu,1,09:20-11:00
+SI101,Manajemen Proyek TI,2,Rabu,3,13:00-14:40
+SI101,Manajemen Proyek TI,3,Kamis,2,11:10-12:50
+SI101,Manajemen Proyek TI,3,Kamis,4,14:50-16:30
+SI101,Manajemen Proyek TI,4,Jumat,2,11:10-12:50
+MD101,Biologi Dasar,1,Selasa,2,11:10-12:50
+MD101,Biologi Dasar,1,Selasa,4,14:50-16:30
+MD101,Biologi Dasar,2,Rabu,1,09:20-11:00
+MD101,Biologi Dasar,2,Rabu,2,11:10-12:50
+MD101,Biologi Dasar,2,Rabu,4,14:50-16:30
+MD101,Biologi Dasar,3,Kamis,0,07:30-09:10
+MD101,Biologi Dasar,3,Kamis,1,09:20-11:00
+MD101,Biologi Dasar,3,Kamis,4,14:50-16:30
+MD101,Biologi Dasar,4,Jumat,0,07:30-09:10
+BI101,Mikrobiologi,0,Senin,1,09:20-11:00
+BI101,Mikrobiologi,0,Senin,3,13:00-14:40
+BI101,Mikrobiologi,2,Rabu,2,11:10-12:50
+BI101,Mikrobiologi,2,Rabu,3,13:00-14:40
+BI101,Mikrobiologi,2,Rabu,4,14:50-16:30
+BI101,Mikrobiologi,3,Kamis,3,13:00-14:40
+BI101,Mikrobiologi,4,Jumat,0,07:30-09:10
+BI101,Mikrobiologi,4,Jumat,1,09:20-11:00
+BI101,Mikrobiologi,4,Jumat,2,11:10-12:50
+SI102,Penambangan Data,0,Senin,2,11:10-12:50
+SI102,Penambangan Data,1,Selasa,1,09:20-11:00
+SI102,Penambangan Data,2,Rabu,1,09:20-11:00
+SI102,Penambangan Data,2,Rabu,2,11:10-12:50
+SI102,Penambangan Data,2,Rabu,3,13:00-14:40
+SI102,Penambangan Data,3,Kamis,2,11:10-12:50
+SI102,Penambangan Data,3,Kamis,3,13:00-14:40
+SI102,Penambangan Data,4,Jumat,0,07:30-09:10
+SI102,Penambangan Data,4,Jumat,2,11:10-12:50
+SI103,Sistem Informasi Manajemen,0,Senin,0,07:30-09:10
+SI103,Sistem Informasi Manajemen,0,Senin,1,09:20-11:00
+SI103,Sistem Informasi Manajemen,0,Senin,4,14:50-16:30
+SI103,Sistem Informasi Manajemen,2,Rabu,3,13:00-14:40
+SI103,Sistem Informasi Manajemen,3,Kamis,3,13:00-14:40
+SI103,Sistem Informasi Manajemen,3,Kamis,4,14:50-16:30
+SI103,Sistem Informasi Manajemen,4,Jumat,2,11:10-12:50
+SI103,Sistem Informasi Manajemen,4,Jumat,4,14:50-16:30
+BI102,Genetika,0,Senin,1,09:20-11:00
+BI102,Genetika,0,Senin,4,14:50-16:30
+BI102,Genetika,2,Rabu,0,07:30-09:10
+BI102,Genetika,3,Kamis,0,07:30-09:10
+BI102,Genetika,3,Kamis,3,13:00-14:40
+BI102,Genetika,4,Jumat,1,09:20-11:00
+BI102,Genetika,4,Jumat,2,11:10-12:50
+BI102,Genetika,4,Jumat,3,13:00-14:40
+MD102,Matematika Dasar,1,Selasa,1,09:20-11:00
+MD102,Matematika Dasar,2,Rabu,0,07:30-09:10
+MD102,Matematika Dasar,2,Rabu,1,09:20-11:00
+MD102,Matematika Dasar,2,Rabu,2,11:10-12:50
+MD102,Matematika Dasar,2,Rabu,3,13:00-14:40
+MD102,Matematika Dasar,2,Rabu,4,14:50-16:30
+MD102,Matematika Dasar,3,Kamis,2,11:10-12:50
+MD102,Matematika Dasar,4,Jumat,0,07:30-09:10
+MD102,Matematika Dasar,4,Jumat,1,09:20-11:00
+IF101,Rekayasa Perangkat Lunak,0,Senin,0,07:30-09:10
+IF101,Rekayasa Perangkat Lunak,0,Senin,2,11:10-12:50
+IF101,Rekayasa Perangkat Lunak,2,Rabu,0,07:30-09:10
+IF101,Rekayasa Perangkat Lunak,3,Kamis,0,07:30-09:10
+IF101,Rekayasa Perangkat Lunak,3,Kamis,1,09:20-11:00
+IF101,Rekayasa Perangkat Lunak,3,Kamis,3,13:00-14:40
+IF101,Rekayasa Perangkat Lunak,4,Jumat,1,09:20-11:00
+IF101,Rekayasa Perangkat Lunak,4,Jumat,2,11:10-12:50
+FI101,Fisika Inti,0,Senin,0,07:30-09:10
+FI101,Fisika Inti,1,Selasa,2,11:10-12:50
+FI101,Fisika Inti,1,Selasa,3,13:00-14:40
+FI101,Fisika Inti,1,Selasa,4,14:50-16:30
+FI101,Fisika Inti,2,Rabu,0,07:30-09:10
+FI101,Fisika Inti,2,Rabu,3,13:00-14:40
+FI101,Fisika Inti,3,Kamis,3,13:00-14:40
+FI101,Fisika Inti,3,Kamis,4,14:50-16:30
+MKU101,Bahasa Indonesia,0,Senin,0,07:30-09:10
+MKU101,Bahasa Indonesia,0,Senin,1,09:20-11:00
+MKU101,Bahasa Indonesia,0,Senin,3,13:00-14:40
+MKU101,Bahasa Indonesia,2,Rabu,2,11:10-12:50
+MKU101,Bahasa Indonesia,2,Rabu,4,14:50-16:30
+MKU101,Bahasa Indonesia,3,Kamis,0,07:30-09:10
+MKU101,Bahasa Indonesia,3,Kamis,2,11:10-12:50
+MKU101,Bahasa Indonesia,4,Jumat,4,14:50-16:30
+MKU102,Kewirausahaan,0,Senin,0,07:30-09:10
+MKU102,Kewirausahaan,2,Rabu,3,13:00-14:40
+MKU102,Kewirausahaan,3,Kamis,1,09:20-11:00
+MKU102,Kewirausahaan,3,Kamis,2,11:10-12:50
+MKU102,Kewirausahaan,3,Kamis,3,13:00-14:40
+MKU102,Kewirausahaan,4,Jumat,0,07:30-09:10
+MKU102,Kewirausahaan,4,Jumat,2,11:10-12:50
+MKU102,Kewirausahaan,4,Jumat,3,13:00-14:40
+MKU102,Kewirausahaan,4,Jumat,4,14:50-16:30
+FI102,Fisika Komputasi,0,Senin,2,11:10-12:50
+FI102,Fisika Komputasi,0,Senin,3,13:00-14:40
+FI102,Fisika Komputasi,1,Selasa,4,14:50-16:30
+FI102,Fisika Komputasi,3,Kamis,0,07:30-09:10
+FI102,Fisika Komputasi,3,Kamis,3,13:00-14:40
+FI102,Fisika Komputasi,3,Kamis,4,14:50-16:30
+FI102,Fisika Komputasi,4,Jumat,1,09:20-11:00
+FI102,Fisika Komputasi,4,Jumat,3,13:00-14:40
+BI103,Bioinformatika,1,Selasa,1,09:20-11:00
+BI103,Bioinformatika,1,Selasa,3,13:00-14:40
+BI103,Bioinformatika,1,Selasa,4,14:50-16:30
+BI103,Bioinformatika,3,Kamis,1,09:20-11:00
+BI103,Bioinformatika,3,Kamis,3,13:00-14:40
+BI103,Bioinformatika,4,Jumat,0,07:30-09:10
+BI103,Bioinformatika,4,Jumat,1,09:20-11:00
+MKU103,Metodologi Penelitian,0,Senin,1,09:20-11:00
+MKU103,Metodologi Penelitian,0,Senin,4,14:50-16:30
+MKU103,Metodologi Penelitian,1,Selasa,4,14:50-16:30
+MKU103,Metodologi Penelitian,3,Kamis,2,11:10-12:50
+MKU103,Metodologi Penelitian,3,Kamis,3,13:00-14:40
+MKU103,Metodologi Penelitian,3,Kamis,4,14:50-16:30
+MKU103,Metodologi Penelitian,4,Jumat,1,09:20-11:00
+MKU103,Metodologi Penelitian,4,Jumat,3,13:00-14:40
+IF102,Pengolahan Citra Digital,0,Senin,0,07:30-09:10
+IF102,Pengolahan Citra Digital,0,Senin,1,09:20-11:00
+IF102,Pengolahan Citra Digital,0,Senin,2,11:10-12:50
+IF102,Pengolahan Citra Digital,1,Selasa,3,13:00-14:40
+IF102,Pengolahan Citra Digital,2,Rabu,4,14:50-16:30
+IF102,Pengolahan Citra Digital,3,Kamis,1,09:20-11:00
+IF102,Pengolahan Citra Digital,4,Jumat,0,07:30-09:10
+IF102,Pengolahan Citra Digital,4,Jumat,1,09:20-11:00
+FI103,Fisika Kuantum,0,Senin,1,09:20-11:00
+FI103,Fisika Kuantum,0,Senin,2,11:10-12:50
+FI103,Fisika Kuantum,2,Rabu,0,07:30-09:10
+FI103,Fisika Kuantum,2,Rabu,1,09:20-11:00
+FI103,Fisika Kuantum,3,Kamis,2,11:10-12:50
+FI103,Fisika Kuantum,4,Jumat,2,11:10-12:50
+FI103,Fisika Kuantum,4,Jumat,4,14:50-16:30
+ST101,Komputasi Statistik,0,Senin,2,11:10-12:50
+ST101,Komputasi Statistik,1,Selasa,0,07:30-09:10
+ST101,Komputasi Statistik,1,Selasa,1,09:20-11:00
+ST101,Komputasi Statistik,2,Rabu,2,11:10-12:50
+ST101,Komputasi Statistik,3,Kamis,0,07:30-09:10
+ST101,Komputasi Statistik,4,Jumat,0,07:30-09:10
+ST101,Komputasi Statistik,4,Jumat,1,09:20-11:00
+ST101,Komputasi Statistik,4,Jumat,4,14:50-16:30
+ST102,Statistika Nonparametrik,1,Selasa,2,11:10-12:50
+ST102,Statistika Nonparametrik,2,Rabu,0,07:30-09:10
+ST102,Statistika Nonparametrik,2,Rabu,1,09:20-11:00
+ST102,Statistika Nonparametrik,3,Kamis,0,07:30-09:10
+ST102,Statistika Nonparametrik,3,Kamis,4,14:50-16:30
+ST102,Statistika Nonparametrik,4,Jumat,0,07:30-09:10
+ST102,Statistika Nonparametrik,4,Jumat,2,11:10-12:50
+ST102,Statistika Nonparametrik,4,Jumat,3,13:00-14:40
+MD103,Pengantar Teknologi Informasi,0,Senin,3,13:00-14:40
+MD103,Pengantar Teknologi Informasi,1,Selasa,0,07:30-09:10
+MD103,Pengantar Teknologi Informasi,1,Selasa,1,09:20-11:00
+MD103,Pengantar Teknologi Informasi,1,Selasa,2,11:10-12:50
+MD103,Pengantar Teknologi Informasi,1,Selasa,4,14:50-16:30
+MD103,Pengantar Teknologi Informasi,2,Rabu,2,11:10-12:50
+MD103,Pengantar Teknologi Informasi,2,Rabu,3,13:00-14:40
+MD103,Pengantar Teknologi Informasi,3,Kamis,1,09:20-11:00
+MD103,Pengantar Teknologi Informasi,4,Jumat,4,14:50-16:30
+MKU104,Kuliah Kerja Nyata,0,Senin,4,14:50-16:30
+MKU104,Kuliah Kerja Nyata,1,Selasa,4,14:50-16:30
+MKU104,Kuliah Kerja Nyata,2,Rabu,0,07:30-09:10
+MKU104,Kuliah Kerja Nyata,2,Rabu,3,13:00-14:40
+MKU104,Kuliah Kerja Nyata,2,Rabu,4,14:50-16:30
+MKU104,Kuliah Kerja Nyata,3,Kamis,4,14:50-16:30
+MKU104,Kuliah Kerja Nyata,4,Jumat,0,07:30-09:10
+MKU104,Kuliah Kerja Nyata,4,Jumat,3,13:00-14:40
+MKU104,Kuliah Kerja Nyata,4,Jumat,4,14:50-16:30

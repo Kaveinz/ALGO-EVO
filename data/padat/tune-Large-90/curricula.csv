@@ -1,0 +1,35 @@
+curriculum_id,curriculum_name,course_id,course_name
+MA-S1,Matematika - Semester 1,MA101,Aljabar Abstrak
+MA-S1,Matematika - Semester 1,MA102,Teori Graf
+MA-S1,Matematika - Semester 1,MD107,Biologi Dasar
+MA-S1,Matematika - Semester 1,MD102,Matematika Dasar
+MA-S1,Matematika - Semester 1,MD101,Logika dan Himpunan
+MA-S1,Matematika - Semester 1,MD103,Bahasa Inggris
+BI-S1,Biologi - Semester 1,BI102,Bioinformatika
+BI-S1,Biologi - Semester 1,BI101,Fisiologi Tumbuhan
+BI-S1,Biologi - Semester 1,MD104,Fisika Dasar
+BI-S1,Biologi - Semester 1,MD105,Ilmu Pengetahuan Alam Dasar
+FI-S1,Fisika - Semester 1,FI101,Fisika Kuantum
+FI-S1,Fisika - Semester 1,FI103,Elektromagnetika
+FI-S1,Fisika - Semester 1,FI102,Fisika Zat Padat
+FI-S1,Fisika - Semester 1,MD107,Biologi Dasar
+FI-S1,Fisika - Semester 1,MD102,Matematika Dasar
+SI-S5,Sistem Informasi - Semester 5,SI101,Analisis dan Perancangan Sistem
+SI-S5,Sistem Informasi - Semester 5,SI103,Business Intelligence
+SI-S5,Sistem Informasi - Semester 5,SI104,Basis Data Lanjut
+SI-S5,Sistem Informasi - Semester 5,SI102,Manajemen Proyek TI
+ST-S7,Statistika - Semester 7,ST101,Statistika Nonparametrik
+ST-S7,Statistika - Semester 7,ST103,Statistika Bayesian
+ST-S7,Statistika - Semester 7,ST102,Analisis Multivariat
+ST-S7,Statistika - Semester 7,MD106,Kimia Dasar
+IF-S5,Teknik Informatika - Semester 5,IF101,Kecerdasan Buatan
+IF-S5,Teknik Informatika - Semester 5,IF102,Machine Learning
+IF-S5,Teknik Informatika - Semester 5,MD105,Ilmu Pengetahuan Alam Dasar
+IF-S5,Teknik Informatika - Semester 5,MD106,Kimia Dasar
+IF-S5,Teknik Informatika - Semester 5,MD101,Logika dan Himpunan
+IF-S5,Teknik Informatika - Semester 5,MD103,Bahasa Inggris
+KI-S3,Kimia - Semester 3,KI101,Kimia Fisika
+KI-S3,Kimia - Semester 3,KI102,Biokimia Dasar
+KI-S3,Kimia - Semester 3,KI103,Kimia Analitik
+KI-S3,Kimia - Semester 3,KI104,Elektrokimia
+KI-S3,Kimia - Semester 3,MD104,Fisika Dasar

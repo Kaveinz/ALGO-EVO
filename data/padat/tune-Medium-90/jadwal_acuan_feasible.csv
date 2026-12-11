@@ -1,0 +1,91 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MD101,Kimia Dasar,"Dr. Ayu Lestari, M.Si.",Rabu,13:00-14:40,Ruang A101
+MD101,Kimia Dasar,"Dr. Ayu Lestari, M.Si.",Kamis,13:00-14:40,Ruang A101
+FI101,Fisika Komputasi,"Prof. Dr. Budi Saputra, Ph.D.",Jumat,11:10-12:50,Ruang A104
+FI101,Fisika Komputasi,"Prof. Dr. Budi Saputra, Ph.D.",Jumat,13:00-14:40,Ruang A101
+FI101,Fisika Komputasi,"Prof. Dr. Budi Saputra, Ph.D.",Rabu,14:50-16:30,Ruang A101
+FI101,Fisika Komputasi,"Prof. Dr. Budi Saputra, Ph.D.",Kamis,14:50-16:30,Ruang A103
+FI101,Fisika Komputasi,"Prof. Dr. Budi Saputra, Ph.D.",Selasa,11:10-12:50,Ruang A102
+MA101,Aljabar Linear,"Dr. Ayu Pratama, Ph.D.",Senin,13:00-14:40,Ruang A101
+MA101,Aljabar Linear,"Dr. Ayu Pratama, Ph.D.",Kamis,14:50-16:30,Ruang A101
+MA101,Aljabar Linear,"Dr. Ayu Pratama, Ph.D.",Rabu,13:00-14:40,Ruang A103
+ST101,Analisis Multivariat,"Citra Kusuma, Ph.D.",Jumat,11:10-12:50,Ruang A103
+ST101,Analisis Multivariat,"Citra Kusuma, Ph.D.",Kamis,11:10-12:50,Ruang A102
+ST101,Analisis Multivariat,"Citra Kusuma, Ph.D.",Jumat,14:50-16:30,Ruang A104
+ST101,Analisis Multivariat,"Citra Kusuma, Ph.D.",Jumat,13:00-14:40,Ruang A102
+SI101,Penambangan Data,"Citra Kusuma, Ph.D.",Selasa,13:00-14:40,Ruang A103
+SI101,Penambangan Data,"Citra Kusuma, Ph.D.",Senin,13:00-14:40,Ruang A103
+SI101,Penambangan Data,"Citra Kusuma, Ph.D.",Senin,07:30-09:10,Ruang A101
+SI101,Penambangan Data,"Citra Kusuma, Ph.D.",Rabu,09:20-11:00,Ruang A103
+SI101,Penambangan Data,"Citra Kusuma, Ph.D.",Rabu,14:50-16:30,Ruang A102
+SI102,Manajemen Proyek TI,"Dr. Ayu Pratama, Ph.D.",Rabu,11:10-12:50,Ruang A102
+SI102,Manajemen Proyek TI,"Dr. Ayu Pratama, Ph.D.",Jumat,13:00-14:40,Ruang A103
+SI102,Manajemen Proyek TI,"Dr. Ayu Pratama, Ph.D.",Rabu,07:30-09:10,Ruang A104
+SI102,Manajemen Proyek TI,"Dr. Ayu Pratama, Ph.D.",Selasa,14:50-16:30,Ruang A102
+SI102,Manajemen Proyek TI,"Dr. Ayu Pratama, Ph.D.",Jumat,07:30-09:10,Ruang A104
+SI102,Manajemen Proyek TI,"Dr. Ayu Pratama, Ph.D.",Jumat,11:10-12:50,Ruang A102
+SI102,Manajemen Proyek TI,"Dr. Ayu Pratama, Ph.D.",Senin,11:10-12:50,Ruang A104
+KI101,Elektrokimia,"Dr. Lestari Firmansyah, M.Si.",Rabu,13:00-14:40,Ruang A104
+KI101,Elektrokimia,"Dr. Lestari Firmansyah, M.Si.",Senin,07:30-09:10,Ruang A104
+KI101,Elektrokimia,"Dr. Lestari Firmansyah, M.Si.",Jumat,09:20-11:00,Ruang A102
+KI101,Elektrokimia,"Dr. Lestari Firmansyah, M.Si.",Kamis,11:10-12:50,Ruang A101
+KI101,Elektrokimia,"Dr. Lestari Firmansyah, M.Si.",Senin,09:20-11:00,Ruang A101
+KI101,Elektrokimia,"Dr. Lestari Firmansyah, M.Si.",Jumat,13:00-14:40,Ruang A104
+KI101,Elektrokimia,"Dr. Lestari Firmansyah, M.Si.",Senin,11:10-12:50,Ruang A102
+FI102,Mekanika,"Dr. Ayu Lestari, M.Si.",Jumat,09:20-11:00,Ruang A103
+FI102,Mekanika,"Dr. Ayu Lestari, M.Si.",Senin,07:30-09:10,Ruang A103
+FI102,Mekanika,"Dr. Ayu Lestari, M.Si.",Jumat,14:50-16:30,Ruang A102
+FI102,Mekanika,"Dr. Ayu Lestari, M.Si.",Selasa,13:00-14:40,Ruang A102
+FI102,Mekanika,"Dr. Ayu Lestari, M.Si.",Rabu,07:30-09:10,Ruang A101
+FI102,Mekanika,"Dr. Ayu Lestari, M.Si.",Selasa,07:30-09:10,Ruang A102
+FI102,Mekanika,"Dr. Ayu Lestari, M.Si.",Senin,14:50-16:30,Ruang A104
+ST102,Statistika Bayesian,"Citra Kusuma, Ph.D.",Senin,14:50-16:30,Ruang A102
+ST102,Statistika Bayesian,"Citra Kusuma, Ph.D.",Selasa,11:10-12:50,Ruang A101
+ST102,Statistika Bayesian,"Citra Kusuma, Ph.D.",Senin,09:20-11:00,Ruang A103
+ST102,Statistika Bayesian,"Citra Kusuma, Ph.D.",Selasa,09:20-11:00,Ruang A101
+ST102,Statistika Bayesian,"Citra Kusuma, Ph.D.",Rabu,07:30-09:10,Ruang A103
+ST102,Statistika Bayesian,"Citra Kusuma, Ph.D.",Kamis,07:30-09:10,Ruang A104
+ST103,Statistika Nonparametrik,"Prof. Dr. Hendra Purnama, Ph.D.",Selasa,14:50-16:30,Ruang A101
+ST103,Statistika Nonparametrik,"Prof. Dr. Hendra Purnama, Ph.D.",Jumat,09:20-11:00,Ruang A101
+KI102,Biokimia Dasar,"Dr. Lestari Firmansyah, M.Si.",Kamis,07:30-09:10,Ruang A101
+KI102,Biokimia Dasar,"Dr. Lestari Firmansyah, M.Si.",Rabu,09:20-11:00,Ruang A101
+KI102,Biokimia Dasar,"Dr. Lestari Firmansyah, M.Si.",Selasa,09:20-11:00,Ruang A103
+KI102,Biokimia Dasar,"Dr. Lestari Firmansyah, M.Si.",Jumat,14:50-16:30,Ruang A101
+MD102,Pengantar Teknologi Informasi,"Dr. Ayu Pratama, Ph.D.",Rabu,14:50-16:30,Ruang A103
+MD102,Pengantar Teknologi Informasi,"Dr. Ayu Pratama, Ph.D.",Kamis,09:20-11:00,Ruang A102
+MA102,Kalkulus I,"Prof. Dr. Lestari Pratama, M.Si.",Jumat,11:10-12:50,Ruang A101
+MA102,Kalkulus I,"Prof. Dr. Lestari Pratama, M.Si.",Senin,11:10-12:50,Ruang A101
+MA102,Kalkulus I,"Prof. Dr. Lestari Pratama, M.Si.",Senin,14:50-16:30,Ruang A103
+MA102,Kalkulus I,"Prof. Dr. Lestari Pratama, M.Si.",Selasa,07:30-09:10,Ruang A103
+MA102,Kalkulus I,"Prof. Dr. Lestari Pratama, M.Si.",Kamis,11:10-12:50,Ruang A104
+MKU101,Seminar,"Dr. Ayu Lestari, M.Si.",Senin,13:00-14:40,Ruang A104
+MKU101,Seminar,"Dr. Ayu Lestari, M.Si.",Jumat,07:30-09:10,Ruang A103
+MKU101,Seminar,"Dr. Ayu Lestari, M.Si.",Kamis,07:30-09:10,Ruang A103
+FI103,Fisika Zat Padat,"Prof. Dr. Budi Saputra, Ph.D.",Kamis,09:20-11:00,Ruang A101
+FI103,Fisika Zat Padat,"Prof. Dr. Budi Saputra, Ph.D.",Rabu,09:20-11:00,Ruang A102
+FI103,Fisika Zat Padat,"Prof. Dr. Budi Saputra, Ph.D.",Senin,09:20-11:00,Ruang A104
+FI103,Fisika Zat Padat,"Prof. Dr. Budi Saputra, Ph.D.",Jumat,07:30-09:10,Ruang A102
+FI103,Fisika Zat Padat,"Prof. Dr. Budi Saputra, Ph.D.",Selasa,09:20-11:00,Ruang A102
+FI103,Fisika Zat Padat,"Prof. Dr. Budi Saputra, Ph.D.",Selasa,14:50-16:30,Ruang A104
+MKU102,Penulisan Ilmiah,"Prof. Dr. Hendra Purnama, Ph.D.",Kamis,11:10-12:50,Ruang A103
+MKU102,Penulisan Ilmiah,"Prof. Dr. Hendra Purnama, Ph.D.",Jumat,14:50-16:30,Ruang A103
+MKU102,Penulisan Ilmiah,"Prof. Dr. Hendra Purnama, Ph.D.",Kamis,13:00-14:40,Ruang A102
+MKU102,Penulisan Ilmiah,"Prof. Dr. Hendra Purnama, Ph.D.",Jumat,07:30-09:10,Ruang A101
+MKU102,Penulisan Ilmiah,"Prof. Dr. Hendra Purnama, Ph.D.",Selasa,11:10-12:50,Ruang A104
+MKU103,Metodologi Penelitian,"Dr. Ayu Lestari, M.Si.",Selasa,14:50-16:30,Ruang A103
+MKU103,Metodologi Penelitian,"Dr. Ayu Lestari, M.Si.",Senin,11:10-12:50,Ruang A103
+MKU103,Metodologi Penelitian,"Dr. Ayu Lestari, M.Si.",Kamis,14:50-16:30,Ruang A102
+KI103,Kimia Analitik,"Dr. Lestari Firmansyah, M.Si.",Rabu,07:30-09:10,Ruang A102
+KI103,Kimia Analitik,"Dr. Lestari Firmansyah, M.Si.",Rabu,14:50-16:30,Ruang A104
+KI103,Kimia Analitik,"Dr. Lestari Firmansyah, M.Si.",Selasa,07:30-09:10,Ruang A101
+ST104,Komputasi Statistik,"Prof. Dr. Hendra Purnama, Ph.D.",Kamis,14:50-16:30,Ruang A104
+ST104,Komputasi Statistik,"Prof. Dr. Hendra Purnama, Ph.D.",Rabu,13:00-14:40,Ruang A102
+ST104,Komputasi Statistik,"Prof. Dr. Hendra Purnama, Ph.D.",Senin,07:30-09:10,Ruang A102
+ST104,Komputasi Statistik,"Prof. Dr. Hendra Purnama, Ph.D.",Selasa,07:30-09:10,Ruang A104
+ST104,Komputasi Statistik,"Prof. Dr. Hendra Purnama, Ph.D.",Rabu,11:10-12:50,Ruang A101
+MA103,Riset Operasi,"Prof. Dr. Lestari Pratama, M.Si.",Senin,09:20-11:00,Ruang A102
+MA103,Riset Operasi,"Prof. Dr. Lestari Pratama, M.Si.",Kamis,07:30-09:10,Ruang A102
+MA103,Riset Operasi,"Prof. Dr. Lestari Pratama, M.Si.",Selasa,13:00-14:40,Ruang A104
+MA103,Riset Operasi,"Prof. Dr. Lestari Pratama, M.Si.",Jumat,09:20-11:00,Ruang A104
+MA103,Riset Operasi,"Prof. Dr. Lestari Pratama, M.Si.",Selasa,11:10-12:50,Ruang A103
+MA103,Riset Operasi,"Prof. Dr. Lestari Pratama, M.Si.",Rabu,11:10-12:50,Ruang A103
