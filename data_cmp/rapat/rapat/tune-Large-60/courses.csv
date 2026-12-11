@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Matematika Dasar,Mata Kuliah Dasar,D006,"Citra Lestari, M.Si.",2,24,2
+KI101,Biokimia Dasar,Kimia,D002,"Ayu Permata, Ph.D.",3,31,3
+IF101,Jaringan Komputer,Teknik Informatika,D005,"Dr. Rudi Lestari, M.Kom.",2,34,1
+FI101,Mekanika,Fisika,D002,"Ayu Permata, Ph.D.",3,62,3
+MD102,Logika dan Himpunan,Mata Kuliah Dasar,D004,"Dr. Tony Susanto, M.Kom.",4,32,3
+ST101,Statistika Bayesian,Statistika,D004,"Dr. Tony Susanto, M.Kom.",2,57,1
+MD103,Fisika Dasar,Mata Kuliah Dasar,D007,"Dr. Hadi Wijaya, M.Pd.",3,80,3
+MD104,Algoritma Dasar,Mata Kuliah Dasar,D005,"Dr. Rudi Lestari, M.Kom.",3,64,3
+ST102,Data Science,Statistika,D001,"Budi Nugroho, Ph.D.",3,40,2
+IF102,Komputasi Awan,Teknik Informatika,D008,"Dimas Wijaya, M.T.",2,29,2
+MD105,Statistika Dasar,Mata Kuliah Dasar,D003,"Yusuf Ramadhan, M.Sc.",3,42,3
+SI101,Tata Kelola TI,Sistem Informasi,D001,"Budi Nugroho, Ph.D.",2,30,2
+MD106,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D002,"Ayu Permata, Ph.D.",3,46,3
+MD107,Biologi Dasar,Mata Kuliah Dasar,D001,"Budi Nugroho, Ph.D.",2,48,2
+IF103,Keamanan Informasi,Teknik Informatika,D005,"Dr. Rudi Lestari, M.Kom.",2,46,2
+SI102,Pemodelan Proses Bisnis,Sistem Informasi,D001,"Budi Nugroho, Ph.D.",2,22,2
+SI103,Penambangan Data,Sistem Informasi,D008,"Dimas Wijaya, M.T.",5,34,5
+SI104,E-Commerce,Sistem Informasi,D010,"Dr. Rizki Permata, M.Kom.",3,77,3
+BI101,Genetika,Biologi,D002,"Ayu Permata, Ph.D.",2,72,2
+KI102,Kimia Material,Kimia,D003,"Yusuf Ramadhan, M.Sc.",5,46,5
+KI103,Kimia Lingkungan,Kimia,D006,"Citra Lestari, M.Si.",2,42,2
+MD108,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D003,"Yusuf Ramadhan, M.Sc.",4,63,4
+MD109,Kimia Dasar,Mata Kuliah Dasar,D003,"Yusuf Ramadhan, M.Sc.",4,46,3
+IF104,Interaksi Manusia dan Komputer,Teknik Informatika,D004,"Dr. Tony Susanto, M.Kom.",3,65,2
+MD110,Bahasa Inggris,Mata Kuliah Dasar,D006,"Citra Lestari, M.Si.",3,33,2
+MD111,Ilmu Pengetahuan Alam Dasar Lanjut,Mata Kuliah Dasar,D006,"Citra Lestari, M.Si.",6,76,5
+MD112,Fisika Dasar Lanjut,Mata Kuliah Dasar,D007,"Dr. Hadi Wijaya, M.Pd.",4,67,3
+IF105,Algoritma dan Pemrograman,Teknik Informatika,D004,"Dr. Tony Susanto, M.Kom.",2,84,2
+KI104,Kimia Anorganik,Kimia,D009,"Dr. Citra Saputra, M.Sc.",2,31,2
+ST103,Analisis Data Kategorik,Statistika,D005,"Dr. Rudi Lestari, M.Kom.",4,79,4

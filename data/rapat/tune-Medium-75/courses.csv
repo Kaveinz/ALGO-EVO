@@ -1,21 +1,21 @@
 course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
-KI101,Kimia Polimer,Kimia,D002,"Prof. Dr. Hendra Pratama, Ph.D.",4,52,3
-FI101,Mekanika,Fisika,D007,"Dr. Sri Kurniawan, M.P.",3,50,3
-MD101,Bahasa Inggris,Mata Kuliah Dasar,D003,"Dr. Ratna Kusuma, M.Kom.",2,50,1
-BI101,Fisiologi Tumbuhan,Biologi,D007,"Dr. Sri Kurniawan, M.P.",6,24,3
-MD102,Biologi Dasar,Mata Kuliah Dasar,D006,"Prof. Dr. Ahmad Utami, Ph.D.",6,52,4
-ST101,Statistika Nonparametrik,Statistika,D005,"Dr. Dimas Rahayu, M.Si.",4,56,2
-FI102,Fisika Zat Padat,Fisika,D007,"Dr. Sri Kurniawan, M.P.",5,18,3
-KI102,Kimia Lingkungan,Kimia,D004,"Sri Maharani, M.Sc.",4,57,3
-IF101,Pengolahan Citra Digital,Teknik Informatika,D003,"Dr. Ratna Kusuma, M.Kom.",3,33,2
-FI103,Fisika Modern,Fisika,D004,"Sri Maharani, M.Sc.",3,37,1
-BI102,Botani,Biologi,D001,"Prof. Dr. Ayu Setiawan, M.Si.",6,30,4
-BI103,Biokimia,Biologi,D001,"Prof. Dr. Ayu Setiawan, M.Si.",2,24,1
-ST102,Komputasi Statistik,Statistika,D005,"Dr. Dimas Rahayu, M.Si.",6,47,3
-BI104,Zoologi,Biologi,D001,"Prof. Dr. Ayu Setiawan, M.Si.",2,49,1
-ST103,Deret Waktu,Statistika,D005,"Dr. Dimas Rahayu, M.Si.",4,15,2
-MKU101,Seminar,Mata Kuliah Umum,D002,"Prof. Dr. Hendra Pratama, Ph.D.",3,55,2
-BI105,Ekologi,Biologi,D001,"Prof. Dr. Ayu Setiawan, M.Si.",3,28,2
-MKU102,Kewarganegaraan,Mata Kuliah Umum,D002,"Prof. Dr. Hendra Pratama, Ph.D.",3,59,2
-ST104,Analisis Regresi,Statistika,D003,"Dr. Ratna Kusuma, M.Kom.",3,26,2
-IF102,Pengantar Data Science,Teknik Informatika,D006,"Prof. Dr. Ahmad Utami, Ph.D.",3,27,2
+MD101,Biologi Dasar,Mata Kuliah Dasar,D002,"Dr. Ratna Firmansyah, M.Sc.",4,52,4
+MA101,Kalkulus I,Matematika,D003,"Dimas Maharani, Ph.D.",3,71,3
+MA102,Riset Operasi,Matematika,D001,"Dr. Bambang Purnama, M.Sc.",2,58,2
+SI101,Penambangan Data,Sistem Informasi,D005,"Yusuf Ramadhan, Ph.D.",6,67,5
+IF101,Pemrograman Web,Teknik Informatika,D006,"Dr. Fajar Ramadhan, Ph.D.",6,26,5
+BI101,Biologi Molekuler,Biologi,D004,"Indah Saputra, M.P.",4,82,4
+MA103,Metode Numerik,Matematika,D001,"Dr. Bambang Purnama, M.Sc.",5,70,5
+IF102,Algoritma dan Pemrograman,Teknik Informatika,D003,"Dimas Maharani, Ph.D.",4,81,4
+MA104,Kalkulus II,Matematika,D001,"Dr. Bambang Purnama, M.Sc.",3,84,3
+MKU101,Metodologi Penelitian,Mata Kuliah Umum,D003,"Dimas Maharani, Ph.D.",3,28,2
+SI102,Enterprise Resource Planning,Sistem Informasi,D005,"Yusuf Ramadhan, Ph.D.",6,27,4
+SI103,Business Intelligence,Sistem Informasi,D005,"Yusuf Ramadhan, Ph.D.",2,51,1
+BI102,Fisiologi Tumbuhan,Biologi,D004,"Indah Saputra, M.P.",6,46,5
+SI104,Pemodelan Proses Bisnis,Sistem Informasi,D005,"Yusuf Ramadhan, Ph.D.",2,75,2
+BI103,Ekologi,Biologi,D004,"Indah Saputra, M.P.",4,62,4
+FI101,Termodinamika,Fisika,D007,"Hadi Permata, Ph.D.",3,66,2
+SI105,Basis Data Lanjut,Sistem Informasi,D001,"Dr. Bambang Purnama, M.Sc.",3,39,3
+FI102,Fisika Modern,Fisika,D002,"Dr. Ratna Firmansyah, M.Sc.",3,49,3
+MD102,Algoritma Dasar,Mata Kuliah Dasar,D004,"Indah Saputra, M.P.",3,66,3
+MKU102,Pendidikan Pancasila,Mata Kuliah Umum,D002,"Dr. Ratna Firmansyah, M.Sc.",3,72,3

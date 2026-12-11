@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+KI101,Kimia Polimer,Kimia,D003,"Rina Utami, Ph.D.",4,72,4
+BI101,Ekologi,Biologi,D005,"Dr. Sri Maharani, M.Si.",2,76,2
+MD101,Logika dan Himpunan,Mata Kuliah Dasar,D002,"Nur Utami, Ph.D.",2,21,2
+MD102,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D005,"Dr. Sri Maharani, M.Si.",3,49,3
+MD103,Matematika Dasar,Mata Kuliah Dasar,D001,"Dr. Ahmad Lestari, M.Sc.",2,73,2
+IF101,Basis Data,Teknik Informatika,D004,"Yusuf Lestari, Ph.D.",2,21,2
+KI102,Kimia Lingkungan,Kimia,D003,"Rina Utami, Ph.D.",3,76,3
+BI102,Genetika,Biologi,D005,"Dr. Sri Maharani, M.Si.",3,68,3
+BI103,Botani,Biologi,D005,"Dr. Sri Maharani, M.Si.",3,77,3
+MD104,Statistika Dasar,Mata Kuliah Dasar,D002,"Nur Utami, Ph.D.",4,28,4
+SI101,Visualisasi Data,Sistem Informasi,D004,"Yusuf Lestari, Ph.D.",4,44,4
+IF102,Kecerdasan Buatan,Teknik Informatika,D002,"Nur Utami, Ph.D.",2,49,2
+MA101,Kalkulus I,Matematika,D001,"Dr. Ahmad Lestari, M.Sc.",2,42,2
+SI102,Sistem Informasi Manajemen,Sistem Informasi,D001,"Dr. Ahmad Lestari, M.Sc.",3,23,3
+KI103,Kimia Fisika,Kimia,D003,"Rina Utami, Ph.D.",3,80,3
+KI104,Spektroskopi,Kimia,D003,"Rina Utami, Ph.D.",3,25,3
+MD105,Biologi Dasar,Mata Kuliah Dasar,D001,"Dr. Ahmad Lestari, M.Sc.",6,36,5
+IF103,Struktur Data,Teknik Informatika,D002,"Nur Utami, Ph.D.",3,56,3
+MD106,Bahasa Inggris,Mata Kuliah Dasar,D004,"Yusuf Lestari, Ph.D.",3,74,3
+MD107,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D006,"Nina Ramadhan, M.Si.",3,28,2

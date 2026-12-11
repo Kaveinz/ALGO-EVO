@@ -1,40 +1,42 @@
 curriculum_id,curriculum_name,course_id,course_name
-BI-S1,Biologi - Semester 1,BI101,Mikrobiologi
-BI-S1,Biologi - Semester 1,BI102,Botani
-BI-S1,Biologi - Semester 1,BI103,Biokimia
-BI-S1,Biologi - Semester 1,MD102,Ilmu Pengetahuan Alam Dasar
-BI-S1,Biologi - Semester 1,MD103,Matematika Dasar
-SI-S7,Sistem Informasi - Semester 7,SI103,Analisis dan Perancangan Sistem
-SI-S7,Sistem Informasi - Semester 7,SI102,Audit Sistem Informasi
-SI-S7,Sistem Informasi - Semester 7,SI101,Enterprise Resource Planning
-SI-S7,Sistem Informasi - Semester 7,MD106,Pengantar Teknologi Informasi
-SI-S7,Sistem Informasi - Semester 7,MD107,Biologi Dasar
-MA-S3,Matematika - Semester 3,MD101,Algoritma Dasar
-MA-S3,Matematika - Semester 3,MA101,Matematika Diskrit
-MA-S3,Matematika - Semester 3,MD108,Kimia Dasar
-MA-S3,Matematika - Semester 3,MA103,Teori Graf
-MA-S3,Matematika - Semester 3,MA102,Optimisasi
-MA-S3,Matematika - Semester 3,MA104,Analisis Real
-ST-S3,Statistika - Semester 3,ST101,Statistika Bayesian
-ST-S3,Statistika - Semester 3,ST102,Metode Survei
-ST-S3,Statistika - Semester 3,MD105,Statistika Dasar
-ST-S3,Statistika - Semester 3,MD104,Logika dan Himpunan
-ST-S3,Statistika - Semester 3,MD103,Matematika Dasar
-FI-S5,Fisika - Semester 5,FI101,Fisika Komputasi
-FI-S5,Fisika - Semester 5,FI102,Gelombang
+ST-S5,Statistika - Semester 5,ST101,Statistika Nonparametrik
+ST-S5,Statistika - Semester 5,ST102,Rancangan Percobaan
+ST-S5,Statistika - Semester 5,ST103,Metode Survei
+ST-S5,Statistika - Semester 5,MD103,Pengantar Teknologi Informasi
+ST-S5,Statistika - Semester 5,MD104,Bahasa Inggris
+MA-S3,Matematika - Semester 3,MD108,Logika dan Himpunan
+MA-S3,Matematika - Semester 3,MA102,Matematika Diskrit
+MA-S3,Matematika - Semester 3,MD106,Fisika Dasar
+MA-S3,Matematika - Semester 3,MA101,Teori Graf
+MA-S3,Matematika - Semester 3,MD109,Matematika Dasar
+MA-S3,Matematika - Semester 3,MD104,Bahasa Inggris
+FI-S5,Fisika - Semester 5,MD102,Ilmu Pengetahuan Alam Dasar
+FI-S5,Fisika - Semester 5,FI101,Elektromagnetika
+FI-S5,Fisika - Semester 5,FI102,Fisika Modern
+FI-S5,Fisika - Semester 5,MD110,Statistika Dasar
 FI-S5,Fisika - Semester 5,FI103,Fisika Inti
-FI-S5,Fisika - Semester 5,MD105,Statistika Dasar
-FI-S5,Fisika - Semester 5,MD104,Logika dan Himpunan
-FI-S5,Fisika - Semester 5,MD107,Biologi Dasar
-KI-S3,Kimia - Semester 3,KI103,Spektroskopi
-KI-S3,Kimia - Semester 3,KI102,Kimia Analitik
-KI-S3,Kimia - Semester 3,KI104,Kimia Fisika
-KI-S3,Kimia - Semester 3,KI101,Kimia Organik
-KI-S3,Kimia - Semester 3,MD106,Pengantar Teknologi Informasi
-KI-S3,Kimia - Semester 3,MD107,Biologi Dasar
-IF-S7,Teknik Informatika - Semester 7,IF103,Rekayasa Perangkat Lunak
-IF-S7,Teknik Informatika - Semester 7,IF102,Sistem Operasi
-IF-S7,Teknik Informatika - Semester 7,IF101,Pemrograman Mobile
-IF-S7,Teknik Informatika - Semester 7,MD101,Algoritma Dasar
-IF-S7,Teknik Informatika - Semester 7,MD108,Kimia Dasar
-IF-S7,Teknik Informatika - Semester 7,MD102,Ilmu Pengetahuan Alam Dasar
+FI-S5,Fisika - Semester 5,MD106,Fisika Dasar
+BI-S5,Biologi - Semester 5,BI102,Genetika
+BI-S5,Biologi - Semester 5,BI103,Fisiologi Tumbuhan
+BI-S5,Biologi - Semester 5,MD101,Kimia Dasar
+BI-S5,Biologi - Semester 5,BI104,Biologi Molekuler
+BI-S5,Biologi - Semester 5,MD107,Biologi Dasar
+BI-S5,Biologi - Semester 5,BI101,Bioinformatika
+SI-S1,Sistem Informasi - Semester 1,SI101,Basis Data Lanjut
+SI-S1,Sistem Informasi - Semester 1,SI103,Analisis dan Perancangan Sistem
+SI-S1,Sistem Informasi - Semester 1,SI102,Business Intelligence
+SI-S1,Sistem Informasi - Semester 1,SI104,Sistem Informasi Manajemen
+SI-S1,Sistem Informasi - Semester 1,MD105,Algoritma Dasar
+SI-S1,Sistem Informasi - Semester 1,MD109,Matematika Dasar
+KI-S7,Kimia - Semester 7,KI101,Kimia Fisika
+KI-S7,Kimia - Semester 7,KI102,Kimia Lingkungan
+KI-S7,Kimia - Semester 7,KI103,Kimia Material
+KI-S7,Kimia - Semester 7,MD108,Logika dan Himpunan
+KI-S7,Kimia - Semester 7,MD105,Algoritma Dasar
+KI-S7,Kimia - Semester 7,MD109,Matematika Dasar
+IF-S3,Teknik Informatika - Semester 3,IF101,Pemrograman Mobile
+IF-S3,Teknik Informatika - Semester 3,MD102,Ilmu Pengetahuan Alam Dasar
+IF-S3,Teknik Informatika - Semester 3,MD101,Kimia Dasar
+IF-S3,Teknik Informatika - Semester 3,MD110,Statistika Dasar
+IF-S3,Teknik Informatika - Semester 3,MD103,Pengantar Teknologi Informasi
+IF-S3,Teknik Informatika - Semester 3,MD107,Biologi Dasar

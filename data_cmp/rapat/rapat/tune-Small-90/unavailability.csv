@@ -1,0 +1,67 @@
+course_id,course_name,day,day_name,period,time
+MKU101,Metodologi Penelitian,0,Senin,0,07:30-09:10
+MKU101,Metodologi Penelitian,0,Senin,1,09:20-11:00
+MKU101,Metodologi Penelitian,1,Selasa,2,11:10-12:50
+MKU101,Metodologi Penelitian,2,Rabu,1,09:20-11:00
+MKU101,Metodologi Penelitian,2,Rabu,2,11:10-12:50
+MKU101,Metodologi Penelitian,2,Rabu,3,13:00-14:40
+MKU101,Metodologi Penelitian,4,Jumat,0,07:30-09:10
+IF101,Komputasi Awan,0,Senin,0,07:30-09:10
+IF101,Komputasi Awan,1,Selasa,1,09:20-11:00
+IF101,Komputasi Awan,1,Selasa,3,13:00-14:40
+IF101,Komputasi Awan,2,Rabu,0,07:30-09:10
+IF101,Komputasi Awan,3,Kamis,1,09:20-11:00
+IF101,Komputasi Awan,3,Kamis,2,11:10-12:50
+IF101,Komputasi Awan,3,Kamis,3,13:00-14:40
+FI101,Gelombang,1,Selasa,1,09:20-11:00
+FI101,Gelombang,1,Selasa,3,13:00-14:40
+FI101,Gelombang,2,Rabu,3,13:00-14:40
+FI101,Gelombang,4,Jumat,1,09:20-11:00
+FI101,Gelombang,4,Jumat,2,11:10-12:50
+FI101,Gelombang,4,Jumat,3,13:00-14:40
+ST101,Analisis Multivariat,1,Selasa,0,07:30-09:10
+ST101,Analisis Multivariat,1,Selasa,1,09:20-11:00
+ST101,Analisis Multivariat,1,Selasa,2,11:10-12:50
+ST101,Analisis Multivariat,2,Rabu,0,07:30-09:10
+ST101,Analisis Multivariat,2,Rabu,3,13:00-14:40
+ST101,Analisis Multivariat,4,Jumat,0,07:30-09:10
+MKU102,Pendidikan Pancasila,0,Senin,2,11:10-12:50
+MKU102,Pendidikan Pancasila,1,Selasa,1,09:20-11:00
+MKU102,Pendidikan Pancasila,1,Selasa,2,11:10-12:50
+MKU102,Pendidikan Pancasila,2,Rabu,0,07:30-09:10
+MKU102,Pendidikan Pancasila,2,Rabu,2,11:10-12:50
+MKU102,Pendidikan Pancasila,2,Rabu,3,13:00-14:40
+MKU102,Pendidikan Pancasila,3,Kamis,1,09:20-11:00
+IF102,Pengolahan Citra Digital,1,Selasa,0,07:30-09:10
+IF102,Pengolahan Citra Digital,1,Selasa,1,09:20-11:00
+IF102,Pengolahan Citra Digital,1,Selasa,2,11:10-12:50
+IF102,Pengolahan Citra Digital,2,Rabu,3,13:00-14:40
+IF102,Pengolahan Citra Digital,3,Kamis,0,07:30-09:10
+IF102,Pengolahan Citra Digital,3,Kamis,1,09:20-11:00
+IF102,Pengolahan Citra Digital,4,Jumat,3,13:00-14:40
+IF103,Rekayasa Perangkat Lunak,0,Senin,3,13:00-14:40
+IF103,Rekayasa Perangkat Lunak,3,Kamis,2,11:10-12:50
+IF103,Rekayasa Perangkat Lunak,3,Kamis,3,13:00-14:40
+IF103,Rekayasa Perangkat Lunak,4,Jumat,1,09:20-11:00
+IF103,Rekayasa Perangkat Lunak,4,Jumat,2,11:10-12:50
+IF103,Rekayasa Perangkat Lunak,4,Jumat,3,13:00-14:40
+ST102,Metode Survei,0,Senin,3,13:00-14:40
+ST102,Metode Survei,1,Selasa,0,07:30-09:10
+ST102,Metode Survei,2,Rabu,2,11:10-12:50
+ST102,Metode Survei,3,Kamis,1,09:20-11:00
+ST102,Metode Survei,3,Kamis,2,11:10-12:50
+ST102,Metode Survei,4,Jumat,2,11:10-12:50
+ST102,Metode Survei,4,Jumat,3,13:00-14:40
+MKU103,Kewirausahaan,1,Selasa,3,13:00-14:40
+MKU103,Kewirausahaan,2,Rabu,1,09:20-11:00
+MKU103,Kewirausahaan,2,Rabu,2,11:10-12:50
+MKU103,Kewirausahaan,3,Kamis,0,07:30-09:10
+MKU103,Kewirausahaan,4,Jumat,0,07:30-09:10
+MKU103,Kewirausahaan,4,Jumat,1,09:20-11:00
+MKU103,Kewirausahaan,4,Jumat,3,13:00-14:40
+FI102,Fisika Kuantum,0,Senin,2,11:10-12:50
+FI102,Fisika Kuantum,2,Rabu,0,07:30-09:10
+FI102,Fisika Kuantum,2,Rabu,3,13:00-14:40
+FI102,Fisika Kuantum,3,Kamis,0,07:30-09:10
+FI102,Fisika Kuantum,4,Jumat,0,07:30-09:10
+FI102,Fisika Kuantum,4,Jumat,2,11:10-12:50

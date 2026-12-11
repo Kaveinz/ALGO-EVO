@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+SI101,Penambangan Data,Sistem Informasi,D001,"Dr. Rizki Kurniawan, M.Kom.",3,70,2
+MA101,Metode Numerik,Matematika,D002,"Prof. Dr. Indah Nugroho, M.Sc.",6,75,5
+SI102,Visualisasi Data,Sistem Informasi,D003,"Dr. Citra Permata, M.M.",5,69,5
+ST101,Statistika Nonparametrik,Statistika,D001,"Dr. Rizki Kurniawan, M.Kom.",4,68,3
+MKU101,Pendidikan Pancasila,Mata Kuliah Umum,D003,"Dr. Citra Permata, M.M.",3,25,3
+MA102,Analisis Real,Matematika,D002,"Prof. Dr. Indah Nugroho, M.Sc.",6,58,5
+MKU102,Kuliah Kerja Nyata,Mata Kuliah Umum,D001,"Dr. Rizki Kurniawan, M.Kom.",4,35,4
+SI103,Enterprise Resource Planning,Sistem Informasi,D003,"Dr. Citra Permata, M.M.",4,55,3
+ST102,Analisis Regresi,Statistika,D004,"Prof. Dr. Hadi Permata, M.Si.",6,61,4
+MA103,Riset Operasi,Matematika,D002,"Prof. Dr. Indah Nugroho, M.Sc.",4,80,4

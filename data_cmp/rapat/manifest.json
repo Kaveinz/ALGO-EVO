@@ -1,0 +1,15 @@
+{
+  "generator_version": "3.2.0",
+  "tightness": "rapat",
+  "sizes": [
+    "Small"
+  ],
+  "utils": [
+    0.6,
+    0.75,
+    0.9
+  ],
+  "base_seed": 2026,
+  "n_test": 9,
+  "n_tuning": 9
+}

@@ -1,9 +1,9 @@
 curriculum_id,curriculum_name,course_id,course_name
-BI-S7,Biologi - Semester 7,BI102,Ekologi
-BI-S7,Biologi - Semester 7,BI101,Bioinformatika
-BI-S7,Biologi - Semester 7,BI103,Fisiologi Tumbuhan
-KI-S5,Kimia - Semester 5,KI102,Kimia Lingkungan
-KI-S5,Kimia - Semester 5,KI101,Kimia Fisika
-FI-S7,Fisika - Semester 7,FI101,Mekanika
-FI-S7,Fisika - Semester 7,FI103,Termodinamika
-FI-S7,Fisika - Semester 7,FI102,Gelombang
+MA-S7,Matematika - Semester 7,MA101,Metode Numerik
+MA-S7,Matematika - Semester 7,MA102,Analisis Real
+MA-S7,Matematika - Semester 7,MA103,Riset Operasi
+ST-S1,Statistika - Semester 1,ST102,Analisis Regresi
+ST-S1,Statistika - Semester 1,ST101,Statistika Nonparametrik
+SI-S1,Sistem Informasi - Semester 1,SI102,Visualisasi Data
+SI-S1,Sistem Informasi - Semester 1,SI103,Enterprise Resource Planning
+SI-S1,Sistem Informasi - Semester 1,SI101,Penambangan Data

@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+BI101,Zoologi,Biologi,D004,"Prof. Dr. Ahmad Purnama, M.Si.",6,70,4
+MD101,Matematika Dasar,Mata Kuliah Dasar,D001,"Hendra Setiawan, M.Si.",2,65,2
+SI101,Audit Sistem Informasi,Sistem Informasi,D006,"Ahmad Kurniawan, M.Kom.",7,70,4
+FI101,Termodinamika,Fisika,D001,"Hendra Setiawan, M.Si.",2,54,1
+IF101,Pemrograman Web,Teknik Informatika,D002,"Dewi Wibowo, M.T.",4,79,4
+MA101,Aljabar Abstrak,Matematika,D007,"Dr. Siti Utami, M.T.",7,51,5
+MD102,Fisika Dasar,Mata Kuliah Dasar,D007,"Dr. Siti Utami, M.T.",2,24,1
+FI102,Elektromagnetika,Fisika,D001,"Hendra Setiawan, M.Si.",7,52,5
+FI103,Optika,Fisika,D001,"Hendra Setiawan, M.Si.",5,65,5
+KI101,Spektroskopi,Kimia,D003,"Dewi Hidayat, Ph.D.",7,75,5
+MD103,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D002,"Dewi Wibowo, M.T.",3,39,3
+SI102,Enterprise Resource Planning,Sistem Informasi,D006,"Ahmad Kurniawan, M.Kom.",5,35,5
+ST101,Data Science,Statistika,D005,"Ratna Hidayat, M.T.",7,59,4
+IF102,Machine Learning,Teknik Informatika,D002,"Dewi Wibowo, M.T.",4,66,4
+MKU101,Pendidikan Agama,Mata Kuliah Umum,D004,"Prof. Dr. Ahmad Purnama, M.Si.",4,23,4
+FI104,Fisika Inti,Fisika,D008,"Prof. Dr. Siti Purnama, Ph.D.",2,56,2
+MD104,Biologi Dasar,Mata Kuliah Dasar,D006,"Ahmad Kurniawan, M.Kom.",5,41,5
+BI102,Biologi Sel,Biologi,D008,"Prof. Dr. Siti Purnama, Ph.D.",7,80,5
+MA102,Matematika Diskrit,Matematika,D009,"Dr. Hendra Permata, Ph.D.",5,29,5
+BI103,Mikrobiologi,Biologi,D004,"Prof. Dr. Ahmad Purnama, M.Si.",4,82,4
+BI104,Biologi Molekuler,Biologi,D004,"Prof. Dr. Ahmad Purnama, M.Si.",3,78,3
+KI102,Kimia Lingkungan,Kimia,D003,"Dewi Hidayat, Ph.D.",6,69,5
+MKU102,Penulisan Ilmiah,Mata Kuliah Umum,D008,"Prof. Dr. Siti Purnama, Ph.D.",4,49,4
+ST102,Komputasi Statistik,Statistika,D007,"Dr. Siti Utami, M.T.",3,37,3
+ST103,Analisis Multivariat,Statistika,D002,"Dewi Wibowo, M.T.",3,36,2
+KI103,Kimia Anorganik,Kimia,D003,"Dewi Hidayat, Ph.D.",6,32,4
+SI103,Analisis dan Perancangan Sistem,Sistem Informasi,D006,"Ahmad Kurniawan, M.Kom.",3,83,3
+IF103,Sistem Operasi,Teknik Informatika,D007,"Dr. Siti Utami, M.T.",4,75,4
+IF104,Pemrograman Mobile,Teknik Informatika,D005,"Ratna Hidayat, M.T.",3,53,2
+ST104,Deret Waktu,Statistika,D005,"Ratna Hidayat, M.T.",5,32,5

@@ -1,66 +1,66 @@
 course_id,course_name,day,day_name,period,time
-MKU101,Etika Profesi,0,Senin,0,07:30-09:10
-MKU101,Etika Profesi,0,Senin,1,09:20-11:00
-MKU101,Etika Profesi,1,Selasa,0,07:30-09:10
-MKU101,Etika Profesi,1,Selasa,1,09:20-11:00
-MKU101,Etika Profesi,1,Selasa,3,13:00-14:40
-MKU101,Etika Profesi,4,Jumat,2,11:10-12:50
-MKU102,Seminar,0,Senin,0,07:30-09:10
-MKU102,Seminar,1,Selasa,0,07:30-09:10
-MKU102,Seminar,1,Selasa,2,11:10-12:50
-MKU102,Seminar,1,Selasa,3,13:00-14:40
-MKU102,Seminar,2,Rabu,3,13:00-14:40
-MKU102,Seminar,3,Kamis,1,09:20-11:00
-MKU102,Seminar,3,Kamis,3,13:00-14:40
-MKU102,Seminar,4,Jumat,2,11:10-12:50
-IF101,Basis Data,0,Senin,0,07:30-09:10
-IF101,Basis Data,1,Selasa,3,13:00-14:40
-IF101,Basis Data,2,Rabu,2,11:10-12:50
-IF101,Basis Data,3,Kamis,1,09:20-11:00
-IF101,Basis Data,4,Jumat,2,11:10-12:50
-IF101,Basis Data,4,Jumat,3,13:00-14:40
-KI101,Biokimia Dasar,1,Selasa,0,07:30-09:10
-KI101,Biokimia Dasar,1,Selasa,1,09:20-11:00
-KI101,Biokimia Dasar,1,Selasa,2,11:10-12:50
-KI101,Biokimia Dasar,2,Rabu,2,11:10-12:50
-KI101,Biokimia Dasar,3,Kamis,0,07:30-09:10
-KI101,Biokimia Dasar,4,Jumat,3,13:00-14:40
-SI101,Audit Sistem Informasi,0,Senin,0,07:30-09:10
-SI101,Audit Sistem Informasi,0,Senin,1,09:20-11:00
-SI101,Audit Sistem Informasi,1,Selasa,0,07:30-09:10
-SI101,Audit Sistem Informasi,2,Rabu,2,11:10-12:50
-SI101,Audit Sistem Informasi,3,Kamis,0,07:30-09:10
-SI101,Audit Sistem Informasi,3,Kamis,2,11:10-12:50
-SI101,Audit Sistem Informasi,3,Kamis,3,13:00-14:40
-IF102,Pengantar Data Science,0,Senin,1,09:20-11:00
-IF102,Pengantar Data Science,0,Senin,2,11:10-12:50
-IF102,Pengantar Data Science,1,Selasa,0,07:30-09:10
-IF102,Pengantar Data Science,2,Rabu,2,11:10-12:50
-IF102,Pengantar Data Science,2,Rabu,3,13:00-14:40
-IF102,Pengantar Data Science,3,Kamis,0,07:30-09:10
-IF102,Pengantar Data Science,4,Jumat,0,07:30-09:10
-MKU103,Pendidikan Agama,0,Senin,0,07:30-09:10
-MKU103,Pendidikan Agama,0,Senin,2,11:10-12:50
-MKU103,Pendidikan Agama,2,Rabu,2,11:10-12:50
-MKU103,Pendidikan Agama,3,Kamis,2,11:10-12:50
-MKU103,Pendidikan Agama,4,Jumat,2,11:10-12:50
-MKU103,Pendidikan Agama,4,Jumat,3,13:00-14:40
-KI102,Elektrokimia,0,Senin,1,09:20-11:00
-KI102,Elektrokimia,0,Senin,2,11:10-12:50
-KI102,Elektrokimia,0,Senin,3,13:00-14:40
-KI102,Elektrokimia,1,Selasa,2,11:10-12:50
-KI102,Elektrokimia,2,Rabu,3,13:00-14:40
-KI102,Elektrokimia,3,Kamis,1,09:20-11:00
-KI102,Elektrokimia,3,Kamis,2,11:10-12:50
-SI102,Tata Kelola TI,1,Selasa,3,13:00-14:40
-SI102,Tata Kelola TI,2,Rabu,1,09:20-11:00
-SI102,Tata Kelola TI,2,Rabu,2,11:10-12:50
-SI102,Tata Kelola TI,3,Kamis,0,07:30-09:10
-SI102,Tata Kelola TI,4,Jumat,1,09:20-11:00
-SI102,Tata Kelola TI,4,Jumat,3,13:00-14:40
-MKU104,Kuliah Kerja Nyata,0,Senin,0,07:30-09:10
-MKU104,Kuliah Kerja Nyata,2,Rabu,2,11:10-12:50
-MKU104,Kuliah Kerja Nyata,3,Kamis,1,09:20-11:00
-MKU104,Kuliah Kerja Nyata,3,Kamis,2,11:10-12:50
-MKU104,Kuliah Kerja Nyata,4,Jumat,1,09:20-11:00
-MKU104,Kuliah Kerja Nyata,4,Jumat,3,13:00-14:40
+FI101,Fisika Komputasi,0,Senin,0,07:30-09:10
+FI101,Fisika Komputasi,0,Senin,1,09:20-11:00
+FI101,Fisika Komputasi,1,Selasa,1,09:20-11:00
+FI101,Fisika Komputasi,2,Rabu,0,07:30-09:10
+FI101,Fisika Komputasi,2,Rabu,1,09:20-11:00
+FI101,Fisika Komputasi,3,Kamis,1,09:20-11:00
+MKU101,Kuliah Kerja Nyata,0,Senin,1,09:20-11:00
+MKU101,Kuliah Kerja Nyata,0,Senin,2,11:10-12:50
+MKU101,Kuliah Kerja Nyata,1,Selasa,0,07:30-09:10
+MKU101,Kuliah Kerja Nyata,2,Rabu,0,07:30-09:10
+MKU101,Kuliah Kerja Nyata,2,Rabu,3,13:00-14:40
+MKU101,Kuliah Kerja Nyata,3,Kamis,1,09:20-11:00
+MKU101,Kuliah Kerja Nyata,3,Kamis,3,13:00-14:40
+MKU101,Kuliah Kerja Nyata,4,Jumat,3,13:00-14:40
+MKU102,Pendidikan Pancasila,0,Senin,0,07:30-09:10
+MKU102,Pendidikan Pancasila,1,Selasa,2,11:10-12:50
+MKU102,Pendidikan Pancasila,1,Selasa,3,13:00-14:40
+MKU102,Pendidikan Pancasila,2,Rabu,2,11:10-12:50
+MKU102,Pendidikan Pancasila,3,Kamis,0,07:30-09:10
+MKU102,Pendidikan Pancasila,4,Jumat,1,09:20-11:00
+IF101,Machine Learning,0,Senin,0,07:30-09:10
+IF101,Machine Learning,0,Senin,1,09:20-11:00
+IF101,Machine Learning,0,Senin,2,11:10-12:50
+IF101,Machine Learning,3,Kamis,0,07:30-09:10
+IF101,Machine Learning,3,Kamis,1,09:20-11:00
+IF101,Machine Learning,4,Jumat,3,13:00-14:40
+ST101,Statistika Nonparametrik,0,Senin,0,07:30-09:10
+ST101,Statistika Nonparametrik,0,Senin,1,09:20-11:00
+ST101,Statistika Nonparametrik,0,Senin,2,11:10-12:50
+ST101,Statistika Nonparametrik,0,Senin,3,13:00-14:40
+ST101,Statistika Nonparametrik,1,Selasa,1,09:20-11:00
+ST101,Statistika Nonparametrik,4,Jumat,1,09:20-11:00
+ST101,Statistika Nonparametrik,4,Jumat,3,13:00-14:40
+MKU103,Kewarganegaraan,0,Senin,0,07:30-09:10
+MKU103,Kewarganegaraan,0,Senin,1,09:20-11:00
+MKU103,Kewarganegaraan,1,Selasa,1,09:20-11:00
+MKU103,Kewarganegaraan,1,Selasa,2,11:10-12:50
+MKU103,Kewarganegaraan,2,Rabu,0,07:30-09:10
+MKU103,Kewarganegaraan,2,Rabu,3,13:00-14:40
+MKU103,Kewarganegaraan,3,Kamis,2,11:10-12:50
+FI102,Fisika Kuantum,0,Senin,0,07:30-09:10
+FI102,Fisika Kuantum,0,Senin,1,09:20-11:00
+FI102,Fisika Kuantum,0,Senin,2,11:10-12:50
+FI102,Fisika Kuantum,1,Selasa,3,13:00-14:40
+FI102,Fisika Kuantum,3,Kamis,3,13:00-14:40
+FI102,Fisika Kuantum,4,Jumat,0,07:30-09:10
+IF102,Jaringan Komputer,0,Senin,3,13:00-14:40
+IF102,Jaringan Komputer,1,Selasa,1,09:20-11:00
+IF102,Jaringan Komputer,1,Selasa,2,11:10-12:50
+IF102,Jaringan Komputer,2,Rabu,1,09:20-11:00
+IF102,Jaringan Komputer,2,Rabu,2,11:10-12:50
+IF102,Jaringan Komputer,2,Rabu,3,13:00-14:40
+IF102,Jaringan Komputer,3,Kamis,1,09:20-11:00
+ST102,Data Science,0,Senin,2,11:10-12:50
+ST102,Data Science,2,Rabu,3,13:00-14:40
+ST102,Data Science,3,Kamis,3,13:00-14:40
+ST102,Data Science,4,Jumat,0,07:30-09:10
+ST102,Data Science,4,Jumat,1,09:20-11:00
+ST102,Data Science,4,Jumat,3,13:00-14:40
+MKU104,Pendidikan Agama,1,Selasa,2,11:10-12:50
+MKU104,Pendidikan Agama,2,Rabu,0,07:30-09:10
+MKU104,Pendidikan Agama,2,Rabu,2,11:10-12:50
+MKU104,Pendidikan Agama,2,Rabu,3,13:00-14:40
+MKU104,Pendidikan Agama,3,Kamis,0,07:30-09:10
+MKU104,Pendidikan Agama,4,Jumat,2,11:10-12:50

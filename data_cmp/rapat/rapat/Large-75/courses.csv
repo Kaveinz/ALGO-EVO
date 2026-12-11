@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Fisika Dasar,Mata Kuliah Dasar,D003,"Putri Ramadhan, M.P.",4,81,4
+MD102,Matematika Dasar,Mata Kuliah Dasar,D007,"Lestari Purnama, M.Sc.",2,34,1
+IF101,Pengantar Data Science,Teknik Informatika,D008,"Prof. Dr. Ratna Maharani, Ph.D.",4,70,3
+MD103,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D001,"Dr. Putri Firmansyah, M.Si.",2,75,2
+FI101,Gelombang,Fisika,D005,"Ayu Kurniawan, M.P.",4,23,4
+SI101,Tata Kelola TI,Sistem Informasi,D004,"Rizki Hidayat, Ph.D.",2,82,2
+MA101,Kalkulus I,Matematika,D006,"Dr. Eko Kusuma, M.Si.",4,64,3
+BI101,Biokimia,Biologi,D005,"Ayu Kurniawan, M.P.",6,20,4
+MD104,Algoritma Dasar,Mata Kuliah Dasar,D007,"Lestari Purnama, M.Sc.",6,24,5
+IF102,Pengolahan Citra Digital,Teknik Informatika,D002,"Eko Wijaya, Ph.D.",3,45,3
+MD105,Biologi Dasar,Mata Kuliah Dasar,D007,"Lestari Purnama, M.Sc.",3,73,2
+SI102,Business Intelligence,Sistem Informasi,D008,"Prof. Dr. Ratna Maharani, Ph.D.",4,48,4
+MA102,Analisis Real,Matematika,D001,"Dr. Putri Firmansyah, M.Si.",3,27,2
+MD106,Bahasa Inggris,Mata Kuliah Dasar,D001,"Dr. Putri Firmansyah, M.Si.",6,53,5
+MD107,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D006,"Dr. Eko Kusuma, M.Si.",3,79,3
+SI103,Pemodelan Proses Bisnis,Sistem Informasi,D008,"Prof. Dr. Ratna Maharani, Ph.D.",5,48,5
+KI101,Kimia Polimer,Kimia,D009,"Dr. Dimas Santoso, M.Sc.",4,40,4
+SI104,Manajemen Proyek TI,Sistem Informasi,D002,"Eko Wijaya, Ph.D.",3,35,3
+SI105,Enterprise Resource Planning,Sistem Informasi,D004,"Rizki Hidayat, Ph.D.",4,37,4
+FI102,Fisika Modern,Fisika,D005,"Ayu Kurniawan, M.P.",4,76,4
+KI102,Spektroskopi,Kimia,D003,"Putri Ramadhan, M.P.",3,76,3
+SI106,Sistem Informasi Manajemen,Sistem Informasi,D004,"Rizki Hidayat, Ph.D.",5,31,4
+MD108,Statistika Dasar,Mata Kuliah Dasar,D002,"Eko Wijaya, Ph.D.",5,46,5
+BI102,Fisiologi Tumbuhan,Biologi,D005,"Ayu Kurniawan, M.P.",2,20,1
+MA103,Metode Numerik,Matematika,D006,"Dr. Eko Kusuma, M.Si.",3,54,3
+MA104,Pemodelan Matematika,Matematika,D003,"Putri Ramadhan, M.P.",3,20,3
+IF103,Pemrograman Web,Teknik Informatika,D002,"Eko Wijaya, Ph.D.",5,71,5
+BI103,Botani,Biologi,D003,"Putri Ramadhan, M.P.",5,73,4
+MD109,Kimia Dasar,Mata Kuliah Dasar,D004,"Rizki Hidayat, Ph.D.",2,66,1
+BI104,Biologi Sel,Biologi,D001,"Dr. Putri Firmansyah, M.Si.",3,40,3

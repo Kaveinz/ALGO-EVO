@@ -1,0 +1,76 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MD101,Biologi Dasar,"Dr. Ratna Firmansyah, M.Sc.",Jumat,13:00-14:40,Ruang A102
+MD101,Biologi Dasar,"Dr. Ratna Firmansyah, M.Sc.",Rabu,13:00-14:40,Ruang A104
+MD101,Biologi Dasar,"Dr. Ratna Firmansyah, M.Sc.",Selasa,07:30-09:10,Ruang A101
+MD101,Biologi Dasar,"Dr. Ratna Firmansyah, M.Sc.",Selasa,11:10-12:50,Ruang A102
+MA101,Kalkulus I,"Dimas Maharani, Ph.D.",Kamis,09:20-11:00,Ruang A104
+MA101,Kalkulus I,"Dimas Maharani, Ph.D.",Jumat,13:00-14:40,Ruang A103
+MA101,Kalkulus I,"Dimas Maharani, Ph.D.",Rabu,09:20-11:00,Ruang A104
+MA102,Riset Operasi,"Dr. Bambang Purnama, M.Sc.",Selasa,11:10-12:50,Ruang A101
+MA102,Riset Operasi,"Dr. Bambang Purnama, M.Sc.",Selasa,07:30-09:10,Ruang A103
+SI101,Penambangan Data,"Yusuf Ramadhan, Ph.D.",Jumat,07:30-09:10,Ruang A101
+SI101,Penambangan Data,"Yusuf Ramadhan, Ph.D.",Selasa,07:30-09:10,Ruang A104
+SI101,Penambangan Data,"Yusuf Ramadhan, Ph.D.",Rabu,14:50-16:30,Ruang A101
+SI101,Penambangan Data,"Yusuf Ramadhan, Ph.D.",Rabu,13:00-14:40,Ruang A101
+SI101,Penambangan Data,"Yusuf Ramadhan, Ph.D.",Rabu,11:10-12:50,Ruang A101
+SI101,Penambangan Data,"Yusuf Ramadhan, Ph.D.",Selasa,13:00-14:40,Ruang A102
+IF101,Pemrograman Web,"Dr. Fajar Ramadhan, Ph.D.",Rabu,11:10-12:50,Ruang A102
+IF101,Pemrograman Web,"Dr. Fajar Ramadhan, Ph.D.",Senin,07:30-09:10,Ruang A103
+IF101,Pemrograman Web,"Dr. Fajar Ramadhan, Ph.D.",Rabu,09:20-11:00,Ruang A103
+IF101,Pemrograman Web,"Dr. Fajar Ramadhan, Ph.D.",Jumat,11:10-12:50,Ruang A101
+IF101,Pemrograman Web,"Dr. Fajar Ramadhan, Ph.D.",Senin,14:50-16:30,Ruang A103
+IF101,Pemrograman Web,"Dr. Fajar Ramadhan, Ph.D.",Rabu,07:30-09:10,Ruang A101
+BI101,Biologi Molekuler,"Indah Saputra, M.P.",Kamis,11:10-12:50,Ruang A102
+BI101,Biologi Molekuler,"Indah Saputra, M.P.",Senin,13:00-14:40,Ruang A103
+BI101,Biologi Molekuler,"Indah Saputra, M.P.",Rabu,14:50-16:30,Ruang A104
+BI101,Biologi Molekuler,"Indah Saputra, M.P.",Selasa,11:10-12:50,Ruang A103
+MA103,Metode Numerik,"Dr. Bambang Purnama, M.Sc.",Jumat,11:10-12:50,Ruang A104
+MA103,Metode Numerik,"Dr. Bambang Purnama, M.Sc.",Senin,09:20-11:00,Ruang A101
+MA103,Metode Numerik,"Dr. Bambang Purnama, M.Sc.",Senin,14:50-16:30,Ruang A101
+MA103,Metode Numerik,"Dr. Bambang Purnama, M.Sc.",Kamis,07:30-09:10,Ruang A104
+MA103,Metode Numerik,"Dr. Bambang Purnama, M.Sc.",Jumat,09:20-11:00,Ruang A103
+IF102,Algoritma dan Pemrograman,"Dimas Maharani, Ph.D.",Kamis,14:50-16:30,Ruang A101
+IF102,Algoritma dan Pemrograman,"Dimas Maharani, Ph.D.",Jumat,14:50-16:30,Ruang A104
+IF102,Algoritma dan Pemrograman,"Dimas Maharani, Ph.D.",Jumat,07:30-09:10,Ruang A102
+IF102,Algoritma dan Pemrograman,"Dimas Maharani, Ph.D.",Senin,09:20-11:00,Ruang A104
+MA104,Kalkulus II,"Dr. Bambang Purnama, M.Sc.",Selasa,09:20-11:00,Ruang A102
+MA104,Kalkulus II,"Dr. Bambang Purnama, M.Sc.",Kamis,11:10-12:50,Ruang A104
+MA104,Kalkulus II,"Dr. Bambang Purnama, M.Sc.",Rabu,13:00-14:40,Ruang A103
+MKU101,Metodologi Penelitian,"Dimas Maharani, Ph.D.",Selasa,09:20-11:00,Ruang A104
+MKU101,Metodologi Penelitian,"Dimas Maharani, Ph.D.",Senin,11:10-12:50,Ruang A104
+MKU101,Metodologi Penelitian,"Dimas Maharani, Ph.D.",Rabu,07:30-09:10,Ruang A102
+SI102,Enterprise Resource Planning,"Yusuf Ramadhan, Ph.D.",Selasa,11:10-12:50,Ruang A104
+SI102,Enterprise Resource Planning,"Yusuf Ramadhan, Ph.D.",Selasa,14:50-16:30,Ruang A104
+SI102,Enterprise Resource Planning,"Yusuf Ramadhan, Ph.D.",Senin,11:10-12:50,Ruang A103
+SI102,Enterprise Resource Planning,"Yusuf Ramadhan, Ph.D.",Kamis,14:50-16:30,Ruang A102
+SI102,Enterprise Resource Planning,"Yusuf Ramadhan, Ph.D.",Jumat,14:50-16:30,Ruang A103
+SI102,Enterprise Resource Planning,"Yusuf Ramadhan, Ph.D.",Jumat,11:10-12:50,Ruang A103
+SI103,Business Intelligence,"Yusuf Ramadhan, Ph.D.",Kamis,09:20-11:00,Ruang A101
+SI103,Business Intelligence,"Yusuf Ramadhan, Ph.D.",Senin,14:50-16:30,Ruang A104
+BI102,Fisiologi Tumbuhan,"Indah Saputra, M.P.",Senin,09:20-11:00,Ruang A102
+BI102,Fisiologi Tumbuhan,"Indah Saputra, M.P.",Senin,11:10-12:50,Ruang A102
+BI102,Fisiologi Tumbuhan,"Indah Saputra, M.P.",Rabu,13:00-14:40,Ruang A102
+BI102,Fisiologi Tumbuhan,"Indah Saputra, M.P.",Kamis,07:30-09:10,Ruang A102
+BI102,Fisiologi Tumbuhan,"Indah Saputra, M.P.",Jumat,11:10-12:50,Ruang A102
+BI102,Fisiologi Tumbuhan,"Indah Saputra, M.P.",Jumat,14:50-16:30,Ruang A101
+SI104,Pemodelan Proses Bisnis,"Yusuf Ramadhan, Ph.D.",Senin,07:30-09:10,Ruang A104
+SI104,Pemodelan Proses Bisnis,"Yusuf Ramadhan, Ph.D.",Jumat,09:20-11:00,Ruang A104
+BI103,Ekologi,"Indah Saputra, M.P.",Rabu,09:20-11:00,Ruang A101
+BI103,Ekologi,"Indah Saputra, M.P.",Selasa,13:00-14:40,Ruang A103
+BI103,Ekologi,"Indah Saputra, M.P.",Rabu,07:30-09:10,Ruang A104
+BI103,Ekologi,"Indah Saputra, M.P.",Jumat,13:00-14:40,Ruang A104
+FI101,Termodinamika,"Hadi Permata, Ph.D.",Senin,11:10-12:50,Ruang A101
+FI101,Termodinamika,"Hadi Permata, Ph.D.",Senin,14:50-16:30,Ruang A102
+FI101,Termodinamika,"Hadi Permata, Ph.D.",Selasa,13:00-14:40,Ruang A101
+SI105,Basis Data Lanjut,"Dr. Bambang Purnama, M.Sc.",Rabu,09:20-11:00,Ruang A102
+SI105,Basis Data Lanjut,"Dr. Bambang Purnama, M.Sc.",Kamis,13:00-14:40,Ruang A103
+SI105,Basis Data Lanjut,"Dr. Bambang Purnama, M.Sc.",Jumat,13:00-14:40,Ruang A101
+FI102,Fisika Modern,"Dr. Ratna Firmansyah, M.Sc.",Jumat,14:50-16:30,Ruang A102
+FI102,Fisika Modern,"Dr. Ratna Firmansyah, M.Sc.",Kamis,07:30-09:10,Ruang A103
+FI102,Fisika Modern,"Dr. Ratna Firmansyah, M.Sc.",Kamis,11:10-12:50,Ruang A103
+MD102,Algoritma Dasar,"Indah Saputra, M.P.",Kamis,13:00-14:40,Ruang A101
+MD102,Algoritma Dasar,"Indah Saputra, M.P.",Kamis,09:20-11:00,Ruang A102
+MD102,Algoritma Dasar,"Indah Saputra, M.P.",Senin,07:30-09:10,Ruang A102
+MKU102,Pendidikan Pancasila,"Dr. Ratna Firmansyah, M.Sc.",Selasa,13:00-14:40,Ruang A104
+MKU102,Pendidikan Pancasila,"Dr. Ratna Firmansyah, M.Sc.",Kamis,13:00-14:40,Ruang A104
+MKU102,Pendidikan Pancasila,"Dr. Ratna Firmansyah, M.Sc.",Senin,09:20-11:00,Ruang A103

@@ -1,0 +1,22 @@
+course_id,course_name,day,day_name,period,time
+FI101,Fisika Komputasi,0,Senin,3,13:00-14:40
+FI101,Fisika Komputasi,4,Jumat,0,07:30-09:10
+MKU101,Kuliah Kerja Nyata,0,Senin,0,07:30-09:10
+MKU101,Kuliah Kerja Nyata,1,Selasa,1,09:20-11:00
+MKU101,Kuliah Kerja Nyata,3,Kamis,2,11:10-12:50
+MKU102,Pendidikan Pancasila,2,Rabu,0,07:30-09:10
+MKU102,Pendidikan Pancasila,4,Jumat,3,13:00-14:40
+IF101,Machine Learning,3,Kamis,1,09:20-11:00
+IF101,Machine Learning,4,Jumat,3,13:00-14:40
+ST101,Statistika Nonparametrik,1,Selasa,0,07:30-09:10
+ST101,Statistika Nonparametrik,4,Jumat,3,13:00-14:40
+MKU103,Kewarganegaraan,2,Rabu,0,07:30-09:10
+MKU103,Kewarganegaraan,2,Rabu,2,11:10-12:50
+FI102,Fisika Kuantum,0,Senin,0,07:30-09:10
+FI102,Fisika Kuantum,2,Rabu,3,13:00-14:40
+IF102,Jaringan Komputer,2,Rabu,1,09:20-11:00
+IF102,Jaringan Komputer,4,Jumat,0,07:30-09:10
+ST102,Data Science,0,Senin,2,11:10-12:50
+ST102,Data Science,3,Kamis,0,07:30-09:10
+MKU104,Pendidikan Agama,2,Rabu,3,13:00-14:40
+MKU104,Pendidikan Agama,3,Kamis,0,07:30-09:10

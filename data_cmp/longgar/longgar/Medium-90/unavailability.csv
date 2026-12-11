@@ -1,0 +1,61 @@
+course_id,course_name,day,day_name,period,time
+ST101,Deret Waktu,2,Rabu,3,13:00-14:40
+ST101,Deret Waktu,3,Kamis,0,07:30-09:10
+ST101,Deret Waktu,4,Jumat,2,11:10-12:50
+SI101,Visualisasi Data,2,Rabu,2,11:10-12:50
+SI101,Visualisasi Data,3,Kamis,1,09:20-11:00
+SI101,Visualisasi Data,3,Kamis,2,11:10-12:50
+MA101,Kalkulus II,1,Selasa,0,07:30-09:10
+MA101,Kalkulus II,1,Selasa,2,11:10-12:50
+MA101,Kalkulus II,4,Jumat,0,07:30-09:10
+ST102,Statistika Nonparametrik,0,Senin,0,07:30-09:10
+ST102,Statistika Nonparametrik,0,Senin,1,09:20-11:00
+ST102,Statistika Nonparametrik,3,Kamis,2,11:10-12:50
+ST103,Rancangan Percobaan,3,Kamis,3,13:00-14:40
+ST103,Rancangan Percobaan,4,Jumat,2,11:10-12:50
+ST103,Rancangan Percobaan,4,Jumat,4,14:50-16:30
+MA102,Pemodelan Matematika,0,Senin,1,09:20-11:00
+MA102,Pemodelan Matematika,2,Rabu,1,09:20-11:00
+MA102,Pemodelan Matematika,4,Jumat,1,09:20-11:00
+KI101,Kimia Lingkungan,0,Senin,0,07:30-09:10
+KI101,Kimia Lingkungan,2,Rabu,3,13:00-14:40
+KI101,Kimia Lingkungan,4,Jumat,2,11:10-12:50
+BI101,Biologi Sel,0,Senin,1,09:20-11:00
+BI101,Biologi Sel,3,Kamis,3,13:00-14:40
+BI101,Biologi Sel,4,Jumat,2,11:10-12:50
+KI102,Kimia Anorganik,1,Selasa,1,09:20-11:00
+KI102,Kimia Anorganik,3,Kamis,4,14:50-16:30
+KI102,Kimia Anorganik,4,Jumat,1,09:20-11:00
+MKU101,Kewarganegaraan,3,Kamis,0,07:30-09:10
+MKU101,Kewarganegaraan,3,Kamis,2,11:10-12:50
+MKU101,Kewarganegaraan,4,Jumat,3,13:00-14:40
+MKU102,Bahasa Indonesia,1,Selasa,4,14:50-16:30
+MKU102,Bahasa Indonesia,3,Kamis,0,07:30-09:10
+MKU102,Bahasa Indonesia,3,Kamis,1,09:20-11:00
+KI103,Spektroskopi,1,Selasa,4,14:50-16:30
+KI103,Spektroskopi,2,Rabu,4,14:50-16:30
+KI103,Spektroskopi,3,Kamis,3,13:00-14:40
+MA103,Aljabar Linear,0,Senin,4,14:50-16:30
+MA103,Aljabar Linear,3,Kamis,4,14:50-16:30
+MA103,Aljabar Linear,4,Jumat,4,14:50-16:30
+MKU103,Kuliah Kerja Nyata,0,Senin,1,09:20-11:00
+MKU103,Kuliah Kerja Nyata,1,Selasa,0,07:30-09:10
+MKU103,Kuliah Kerja Nyata,4,Jumat,4,14:50-16:30
+BI102,Mikrobiologi,0,Senin,2,11:10-12:50
+BI102,Mikrobiologi,1,Selasa,3,13:00-14:40
+BI102,Mikrobiologi,3,Kamis,1,09:20-11:00
+KI104,Kimia Polimer,0,Senin,0,07:30-09:10
+KI104,Kimia Polimer,2,Rabu,4,14:50-16:30
+KI104,Kimia Polimer,3,Kamis,2,11:10-12:50
+SI102,Penambangan Data,2,Rabu,1,09:20-11:00
+SI102,Penambangan Data,3,Kamis,4,14:50-16:30
+SI102,Penambangan Data,4,Jumat,0,07:30-09:10
+SI103,Sistem Informasi Manajemen,1,Selasa,4,14:50-16:30
+SI103,Sistem Informasi Manajemen,3,Kamis,0,07:30-09:10
+SI103,Sistem Informasi Manajemen,4,Jumat,4,14:50-16:30
+SI104,Tata Kelola TI,0,Senin,4,14:50-16:30
+SI104,Tata Kelola TI,1,Selasa,3,13:00-14:40
+SI104,Tata Kelola TI,1,Selasa,4,14:50-16:30
+MKU104,Pendidikan Pancasila,0,Senin,3,13:00-14:40
+MKU104,Pendidikan Pancasila,2,Rabu,3,13:00-14:40
+MKU104,Pendidikan Pancasila,3,Kamis,4,14:50-16:30

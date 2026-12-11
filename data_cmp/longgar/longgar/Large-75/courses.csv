@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MA101,Aljabar Linear,Matematika,D003,"Eko Wijaya, Ph.D.",4,73,4
+MKU101,Pendidikan Pancasila,Mata Kuliah Umum,D011,"Dr. Hadi Kurniawan, M.Kom.",2,32,1
+IF101,Pengantar Data Science,Teknik Informatika,D015,"Prof. Dr. Dimas Ramadhan, Ph.D.",4,63,3
+ST101,Analisis Data Kategorik,Statistika,D002,"Dr. Putri Firmansyah, M.Kom.",2,68,2
+FI101,Gelombang,Fisika,D006,"Ayu Kurniawan, M.Sc.",4,23,4
+ST102,Komputasi Statistik,Statistika,D004,"Putri Ramadhan, M.M.",2,74,2
+MA102,Kalkulus I,Matematika,D009,"Prof. Dr. Ratna Maharani, Ph.D.",4,58,3
+BI101,Biokimia,Biologi,D009,"Prof. Dr. Ratna Maharani, Ph.D.",6,20,4
+IF102,Machine Learning,Teknik Informatika,D011,"Dr. Hadi Kurniawan, M.Kom.",6,23,5
+IF103,Interaksi Manusia dan Komputer,Teknik Informatika,D008,"Lestari Purnama, Ph.D.",3,41,3
+KI101,Biokimia Dasar,Kimia,D010,"Dr. Dimas Santoso, M.Sc.",3,65,2
+SI101,Business Intelligence,Sistem Informasi,D014,"Prof. Dr. Dimas Utami, M.M.",4,44,4
+MA103,Analisis Real,Matematika,D001,"Indah Kusuma, Ph.D.",3,26,2
+BI102,Bioinformatika,Biologi,D001,"Indah Kusuma, Ph.D.",6,48,5
+MA104,Matematika Diskrit,Matematika,D007,"Dr. Eko Kusuma, M.Si.",3,71,3
+SI102,Pemodelan Proses Bisnis,Sistem Informasi,D014,"Prof. Dr. Dimas Utami, M.M.",5,44,5
+KI102,Kimia Polimer,Kimia,D016,"Dr. Rudi Nugroho, M.Sc.",4,37,4
+FI102,Optika,Fisika,D012,"Hadi Firmansyah, M.Sc.",3,33,3
+SI103,Enterprise Resource Planning,Sistem Informasi,D004,"Putri Ramadhan, M.M.",4,35,4
+FI103,Fisika Modern,Fisika,D012,"Hadi Firmansyah, M.Sc.",4,68,4
+ST103,Statistika Nonparametrik,Statistika,D007,"Dr. Eko Kusuma, M.Si.",3,68,3
+SI104,Analisis dan Perancangan Sistem,Sistem Informasi,D008,"Lestari Purnama, Ph.D.",5,29,4
+FI104,Mekanika,Fisika,D006,"Ayu Kurniawan, M.Sc.",5,42,5
+ST104,Analisis Multivariat,Statistika,D013,"Dr. Indah Lestari, M.Si.",2,20,1
+KI103,Kimia Fisika,Kimia,D016,"Dr. Rudi Nugroho, M.Sc.",3,50,3
+KI104,Kimia Lingkungan,Kimia,D005,"Rizki Hidayat, Ph.D.",3,20,3
+IF104,Kecerdasan Buatan,Teknik Informatika,D002,"Dr. Putri Firmansyah, M.Kom.",5,64,5
+BI103,Botani,Biologi,D005,"Rizki Hidayat, Ph.D.",5,65,4
+MKU102,Kewirausahaan,Mata Kuliah Umum,D010,"Dr. Dimas Santoso, M.Sc.",2,59,1
+BI104,Biologi Sel,Biologi,D003,"Eko Wijaya, Ph.D.",3,37,3

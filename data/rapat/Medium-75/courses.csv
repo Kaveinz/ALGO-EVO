@@ -1,21 +1,21 @@
 course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
-SI101,Pemodelan Proses Bisnis,Sistem Informasi,D005,"Indah Maharani, M.Kom.",2,56,1
-KI101,Kimia Anorganik,Kimia,D004,"Eko Susanto, M.Si.",2,56,1
-SI102,Business Intelligence,Sistem Informasi,D005,"Indah Maharani, M.Kom.",3,59,1
-KI102,Biokimia Dasar,Kimia,D004,"Eko Susanto, M.Si.",4,38,2
-IF101,Pemrograman Mobile,Teknik Informatika,D002,"Dr. Indah Firmansyah, M.T.",3,33,3
-KI103,Kimia Material,Kimia,D004,"Eko Susanto, M.Si.",2,36,1
-ST101,Deret Waktu,Statistika,D001,"Dr. Hadi Saputra, Ph.D.",3,37,2
-ST102,Analisis Regresi,Statistika,D005,"Indah Maharani, M.Kom.",3,28,3
-SI103,Basis Data Lanjut,Sistem Informasi,D001,"Dr. Hadi Saputra, Ph.D.",4,19,2
-FI101,Mekanika,Fisika,D003,"Dr. Lestari Purnama, M.Si.",7,27,4
-FI102,Termodinamika,Fisika,D003,"Dr. Lestari Purnama, M.Si.",6,30,4
-MKU101,Kewirausahaan,Mata Kuliah Umum,D004,"Eko Susanto, M.Si.",3,48,3
-IF102,Sistem Operasi,Teknik Informatika,D007,"Ratna Setiawan, M.T.",4,26,4
-ST103,Metode Survei,Statistika,D006,"Prof. Dr. Fitri Santoso, M.Stat.",7,43,4
-IF103,Kecerdasan Buatan,Teknik Informatika,D002,"Dr. Indah Firmansyah, M.T.",5,55,3
-IF104,Pengolahan Citra Digital,Teknik Informatika,D002,"Dr. Indah Firmansyah, M.T.",4,49,2
-MD101,Algoritma Dasar,Mata Kuliah Dasar,D001,"Dr. Hadi Saputra, Ph.D.",4,32,2
-MD102,Statistika Dasar,Mata Kuliah Dasar,D003,"Dr. Lestari Purnama, M.Si.",4,31,2
-IF105,Pemrograman Web,Teknik Informatika,D002,"Dr. Indah Firmansyah, M.T.",2,19,1
-KI104,Kimia Fisika,Kimia,D008,"Hendra Firmansyah, M.Sc.",3,19,2
+ST101,Komputasi Statistik,Statistika,D003,"Dr. Putri Santoso, M.Kom.",2,22,2
+ST102,Data Science,Statistika,D003,"Dr. Putri Santoso, M.Kom.",2,27,2
+ST103,Analisis Data Kategorik,Statistika,D005,"Rudi Purnama, M.T.",3,51,3
+BI101,Mikrobiologi,Biologi,D002,"Nur Santoso, M.P.",4,34,3
+FI101,Optika,Fisika,D001,"Andi Kurniawan, M.Si.",3,68,3
+BI102,Ekologi,Biologi,D002,"Nur Santoso, M.P.",2,28,1
+IF101,Keamanan Informasi,Teknik Informatika,D003,"Dr. Putri Santoso, M.Kom.",3,29,3
+IF102,Pemrograman Mobile,Teknik Informatika,D006,"Wahyu Handoko, M.Kom.",3,26,3
+ST104,Statistika Nonparametrik,Statistika,D003,"Dr. Putri Santoso, M.Kom.",4,36,4
+KI101,Kimia Fisika,Kimia,D004,"Dr. Ayu Lestari, M.Si.",7,29,5
+KI102,Kimia Organik,Kimia,D004,"Dr. Ayu Lestari, M.Si.",6,31,4
+MKU101,Pendidikan Agama,Mata Kuliah Umum,D002,"Nur Santoso, M.P.",3,73,3
+FI102,Fisika Modern,Fisika,D001,"Andi Kurniawan, M.Si.",4,82,4
+IF103,Basis Data,Teknik Informatika,D006,"Wahyu Handoko, M.Kom.",7,33,5
+FI103,Fisika Inti,Fisika,D001,"Andi Kurniawan, M.Si.",5,25,5
+MD101,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D002,"Nur Santoso, M.P.",4,75,3
+IF104,Kecerdasan Buatan,Teknik Informatika,D005,"Rudi Purnama, M.T.",4,39,4
+MD102,Matematika Dasar,Mata Kuliah Dasar,D005,"Rudi Purnama, M.T.",4,32,3
+FI104,Termodinamika,Fisika,D001,"Andi Kurniawan, M.Si.",2,22,2
+BI103,Biologi Sel,Biologi,D007,"Ratna Firmansyah, M.P.",3,55,3

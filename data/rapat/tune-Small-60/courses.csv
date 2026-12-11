@@ -1,11 +1,11 @@
 course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
-ST101,Statistika Matematika,Statistika,D002,"Rina Permata, Ph.D.",4,25,3
-SI101,Pemodelan Proses Bisnis,Sistem Informasi,D003,"Dr. Nina Setiawan, Ph.D.",3,49,1
-MD101,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D001,"Dr. Dewi Utami, Ph.D.",3,24,2
-ST102,Analisis Multivariat,Statistika,D003,"Dr. Nina Setiawan, Ph.D.",5,49,5
-ST103,Deret Waktu,Statistika,D002,"Rina Permata, Ph.D.",3,41,1
-ST104,Data Science,Statistika,D002,"Rina Permata, Ph.D.",3,52,2
-BI101,Biokimia,Biologi,D001,"Dr. Dewi Utami, Ph.D.",4,30,4
-SI102,E-Commerce,Sistem Informasi,D002,"Rina Permata, Ph.D.",4,57,3
-BI102,Fisiologi Tumbuhan,Biologi,D001,"Dr. Dewi Utami, Ph.D.",3,27,2
-MD102,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D001,"Dr. Dewi Utami, Ph.D.",4,60,4
+MA101,Teori Graf,Matematika,D001,"Dr. Citra Pratama, Ph.D.",4,37,4
+BI101,Bioinformatika,Biologi,D003,"Fajar Firmansyah, Ph.D.",3,29,3
+MD101,Matematika Dasar,Mata Kuliah Dasar,D002,"Rudi Hidayat, Ph.D.",3,54,2
+MA102,Persamaan Diferensial,Matematika,D001,"Dr. Citra Pratama, Ph.D.",5,28,5
+MA103,Aljabar Abstrak,Matematika,D001,"Dr. Citra Pratama, Ph.D.",3,69,3
+MA104,Metode Numerik,Matematika,D001,"Dr. Citra Pratama, Ph.D.",3,43,3
+KI101,Kimia Anorganik,Kimia,D002,"Rudi Hidayat, Ph.D.",4,60,4
+BI102,Ekologi,Biologi,D003,"Fajar Firmansyah, Ph.D.",4,84,4
+KI102,Kimia Analitik,Kimia,D002,"Rudi Hidayat, Ph.D.",3,45,3
+MD102,Fisika Dasar,Mata Kuliah Dasar,D002,"Rudi Hidayat, Ph.D.",4,26,4

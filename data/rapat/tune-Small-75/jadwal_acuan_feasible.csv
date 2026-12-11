@@ -1,46 +1,46 @@
 course_id,course_name,lecturer_name,day_name,time,room_name
-MKU101,Seminar,"Sri Ramadhan, M.Si.",Senin,13:00-14:40,Ruang A101
-MKU101,Seminar,"Sri Ramadhan, M.Si.",Senin,11:10-12:50,Ruang A101
-MKU101,Seminar,"Sri Ramadhan, M.Si.",Selasa,13:00-14:40,Ruang A102
-BI101,Bioinformatika,"Yusuf Pratama, M.Si.",Senin,11:10-12:50,Ruang A103
-BI101,Bioinformatika,"Yusuf Pratama, M.Si.",Selasa,07:30-09:10,Ruang A102
-BI101,Bioinformatika,"Yusuf Pratama, M.Si.",Rabu,11:10-12:50,Ruang A103
-BI101,Bioinformatika,"Yusuf Pratama, M.Si.",Kamis,11:10-12:50,Ruang A102
-BI101,Bioinformatika,"Yusuf Pratama, M.Si.",Jumat,13:00-14:40,Ruang A101
-BI101,Bioinformatika,"Yusuf Pratama, M.Si.",Kamis,07:30-09:10,Ruang A102
-FI101,Mekanika,"Sri Ramadhan, M.Si.",Selasa,11:10-12:50,Ruang A101
-FI101,Mekanika,"Sri Ramadhan, M.Si.",Selasa,07:30-09:10,Ruang A101
-FI101,Mekanika,"Sri Ramadhan, M.Si.",Jumat,09:20-11:00,Ruang A101
-FI101,Mekanika,"Sri Ramadhan, M.Si.",Selasa,09:20-11:00,Ruang A103
-FI101,Mekanika,"Sri Ramadhan, M.Si.",Jumat,11:10-12:50,Ruang A102
-KI101,Kimia Fisika,"Dr. Ahmad Rahayu, Ph.D.",Senin,09:20-11:00,Ruang A103
-KI101,Kimia Fisika,"Dr. Ahmad Rahayu, Ph.D.",Selasa,11:10-12:50,Ruang A103
-KI101,Kimia Fisika,"Dr. Ahmad Rahayu, Ph.D.",Jumat,13:00-14:40,Ruang A102
-KI101,Kimia Fisika,"Dr. Ahmad Rahayu, Ph.D.",Kamis,13:00-14:40,Ruang A103
-FI102,Gelombang,"Yusuf Pratama, M.Si.",Senin,13:00-14:40,Ruang A103
-FI102,Gelombang,"Yusuf Pratama, M.Si.",Kamis,13:00-14:40,Ruang A101
-FI102,Gelombang,"Yusuf Pratama, M.Si.",Rabu,09:20-11:00,Ruang A103
-BI102,Ekologi,"Dr. Budi Wijaya, Ph.D.",Jumat,11:10-12:50,Ruang A103
-BI102,Ekologi,"Dr. Budi Wijaya, Ph.D.",Selasa,09:20-11:00,Ruang A102
-BI102,Ekologi,"Dr. Budi Wijaya, Ph.D.",Senin,09:20-11:00,Ruang A102
-BI102,Ekologi,"Dr. Budi Wijaya, Ph.D.",Kamis,13:00-14:40,Ruang A102
-BI102,Ekologi,"Dr. Budi Wijaya, Ph.D.",Selasa,13:00-14:40,Ruang A103
-BI102,Ekologi,"Dr. Budi Wijaya, Ph.D.",Jumat,09:20-11:00,Ruang A102
-FI103,Termodinamika,"Sri Ramadhan, M.Si.",Senin,07:30-09:10,Ruang A103
-FI103,Termodinamika,"Sri Ramadhan, M.Si.",Rabu,11:10-12:50,Ruang A102
-FI103,Termodinamika,"Sri Ramadhan, M.Si.",Kamis,07:30-09:10,Ruang A103
-FI103,Termodinamika,"Sri Ramadhan, M.Si.",Kamis,11:10-12:50,Ruang A101
-MKU102,Pendidikan Agama,"Prof. Dr. Rizki Lestari, M.Si.",Senin,09:20-11:00,Ruang A101
-MKU102,Pendidikan Agama,"Prof. Dr. Rizki Lestari, M.Si.",Rabu,13:00-14:40,Ruang A102
-MKU102,Pendidikan Agama,"Prof. Dr. Rizki Lestari, M.Si.",Kamis,07:30-09:10,Ruang A101
-MKU102,Pendidikan Agama,"Prof. Dr. Rizki Lestari, M.Si.",Rabu,07:30-09:10,Ruang A102
-KI102,Kimia Lingkungan,"Dr. Ahmad Rahayu, Ph.D.",Selasa,09:20-11:00,Ruang A101
-KI102,Kimia Lingkungan,"Dr. Ahmad Rahayu, Ph.D.",Kamis,09:20-11:00,Ruang A101
-KI102,Kimia Lingkungan,"Dr. Ahmad Rahayu, Ph.D.",Rabu,07:30-09:10,Ruang A101
-KI102,Kimia Lingkungan,"Dr. Ahmad Rahayu, Ph.D.",Rabu,11:10-12:50,Ruang A101
-KI102,Kimia Lingkungan,"Dr. Ahmad Rahayu, Ph.D.",Senin,13:00-14:40,Ruang A102
-KI102,Kimia Lingkungan,"Dr. Ahmad Rahayu, Ph.D.",Selasa,07:30-09:10,Ruang A103
-BI103,Fisiologi Tumbuhan,"Yusuf Pratama, M.Si.",Selasa,11:10-12:50,Ruang A102
-BI103,Fisiologi Tumbuhan,"Yusuf Pratama, M.Si.",Kamis,09:20-11:00,Ruang A103
-BI103,Fisiologi Tumbuhan,"Yusuf Pratama, M.Si.",Senin,07:30-09:10,Ruang A101
-BI103,Fisiologi Tumbuhan,"Yusuf Pratama, M.Si.",Rabu,07:30-09:10,Ruang A103
+SI101,Penambangan Data,"Dr. Rizki Kurniawan, M.Kom.",Senin,13:00-14:40,Ruang A101
+SI101,Penambangan Data,"Dr. Rizki Kurniawan, M.Kom.",Senin,11:10-12:50,Ruang A101
+SI101,Penambangan Data,"Dr. Rizki Kurniawan, M.Kom.",Selasa,13:00-14:40,Ruang A102
+MA101,Metode Numerik,"Prof. Dr. Indah Nugroho, M.Sc.",Senin,11:10-12:50,Ruang A103
+MA101,Metode Numerik,"Prof. Dr. Indah Nugroho, M.Sc.",Selasa,07:30-09:10,Ruang A102
+MA101,Metode Numerik,"Prof. Dr. Indah Nugroho, M.Sc.",Rabu,11:10-12:50,Ruang A103
+MA101,Metode Numerik,"Prof. Dr. Indah Nugroho, M.Sc.",Kamis,11:10-12:50,Ruang A102
+MA101,Metode Numerik,"Prof. Dr. Indah Nugroho, M.Sc.",Jumat,13:00-14:40,Ruang A101
+MA101,Metode Numerik,"Prof. Dr. Indah Nugroho, M.Sc.",Kamis,07:30-09:10,Ruang A102
+SI102,Visualisasi Data,"Dr. Citra Permata, M.M.",Selasa,11:10-12:50,Ruang A101
+SI102,Visualisasi Data,"Dr. Citra Permata, M.M.",Selasa,07:30-09:10,Ruang A101
+SI102,Visualisasi Data,"Dr. Citra Permata, M.M.",Jumat,09:20-11:00,Ruang A101
+SI102,Visualisasi Data,"Dr. Citra Permata, M.M.",Selasa,09:20-11:00,Ruang A103
+SI102,Visualisasi Data,"Dr. Citra Permata, M.M.",Jumat,11:10-12:50,Ruang A102
+ST101,Statistika Nonparametrik,"Dr. Rizki Kurniawan, M.Kom.",Senin,09:20-11:00,Ruang A103
+ST101,Statistika Nonparametrik,"Dr. Rizki Kurniawan, M.Kom.",Selasa,11:10-12:50,Ruang A103
+ST101,Statistika Nonparametrik,"Dr. Rizki Kurniawan, M.Kom.",Jumat,13:00-14:40,Ruang A102
+ST101,Statistika Nonparametrik,"Dr. Rizki Kurniawan, M.Kom.",Kamis,13:00-14:40,Ruang A103
+MKU101,Pendidikan Pancasila,"Dr. Citra Permata, M.M.",Senin,13:00-14:40,Ruang A103
+MKU101,Pendidikan Pancasila,"Dr. Citra Permata, M.M.",Kamis,13:00-14:40,Ruang A101
+MKU101,Pendidikan Pancasila,"Dr. Citra Permata, M.M.",Rabu,09:20-11:00,Ruang A103
+MA102,Analisis Real,"Prof. Dr. Indah Nugroho, M.Sc.",Jumat,11:10-12:50,Ruang A103
+MA102,Analisis Real,"Prof. Dr. Indah Nugroho, M.Sc.",Selasa,09:20-11:00,Ruang A102
+MA102,Analisis Real,"Prof. Dr. Indah Nugroho, M.Sc.",Senin,09:20-11:00,Ruang A102
+MA102,Analisis Real,"Prof. Dr. Indah Nugroho, M.Sc.",Kamis,13:00-14:40,Ruang A102
+MA102,Analisis Real,"Prof. Dr. Indah Nugroho, M.Sc.",Selasa,13:00-14:40,Ruang A103
+MA102,Analisis Real,"Prof. Dr. Indah Nugroho, M.Sc.",Jumat,09:20-11:00,Ruang A102
+MKU102,Kuliah Kerja Nyata,"Dr. Rizki Kurniawan, M.Kom.",Senin,07:30-09:10,Ruang A103
+MKU102,Kuliah Kerja Nyata,"Dr. Rizki Kurniawan, M.Kom.",Rabu,11:10-12:50,Ruang A102
+MKU102,Kuliah Kerja Nyata,"Dr. Rizki Kurniawan, M.Kom.",Kamis,07:30-09:10,Ruang A103
+MKU102,Kuliah Kerja Nyata,"Dr. Rizki Kurniawan, M.Kom.",Kamis,11:10-12:50,Ruang A101
+SI103,Enterprise Resource Planning,"Dr. Citra Permata, M.M.",Senin,09:20-11:00,Ruang A101
+SI103,Enterprise Resource Planning,"Dr. Citra Permata, M.M.",Rabu,13:00-14:40,Ruang A102
+SI103,Enterprise Resource Planning,"Dr. Citra Permata, M.M.",Kamis,07:30-09:10,Ruang A101
+SI103,Enterprise Resource Planning,"Dr. Citra Permata, M.M.",Rabu,07:30-09:10,Ruang A102
+ST102,Analisis Regresi,"Prof. Dr. Hadi Permata, M.Si.",Selasa,09:20-11:00,Ruang A101
+ST102,Analisis Regresi,"Prof. Dr. Hadi Permata, M.Si.",Kamis,09:20-11:00,Ruang A101
+ST102,Analisis Regresi,"Prof. Dr. Hadi Permata, M.Si.",Rabu,07:30-09:10,Ruang A101
+ST102,Analisis Regresi,"Prof. Dr. Hadi Permata, M.Si.",Rabu,11:10-12:50,Ruang A101
+ST102,Analisis Regresi,"Prof. Dr. Hadi Permata, M.Si.",Senin,13:00-14:40,Ruang A102
+ST102,Analisis Regresi,"Prof. Dr. Hadi Permata, M.Si.",Selasa,07:30-09:10,Ruang A103
+MA103,Riset Operasi,"Prof. Dr. Indah Nugroho, M.Sc.",Selasa,11:10-12:50,Ruang A102
+MA103,Riset Operasi,"Prof. Dr. Indah Nugroho, M.Sc.",Kamis,09:20-11:00,Ruang A103
+MA103,Riset Operasi,"Prof. Dr. Indah Nugroho, M.Sc.",Senin,07:30-09:10,Ruang A101
+MA103,Riset Operasi,"Prof. Dr. Indah Nugroho, M.Sc.",Rabu,07:30-09:10,Ruang A103

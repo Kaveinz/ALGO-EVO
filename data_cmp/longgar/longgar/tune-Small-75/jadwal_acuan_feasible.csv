@@ -1,0 +1,46 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MKU101,Kuliah Kerja Nyata,"Nina Handoko, M.Hum.",Senin,13:00-14:40,Ruang A101
+MKU101,Kuliah Kerja Nyata,"Nina Handoko, M.Hum.",Senin,11:10-12:50,Ruang A101
+MKU101,Kuliah Kerja Nyata,"Nina Handoko, M.Hum.",Selasa,13:00-14:40,Ruang A102
+KI101,Kimia Material,"Citra Rahayu, M.Si.",Senin,11:10-12:50,Ruang A103
+KI101,Kimia Material,"Citra Rahayu, M.Si.",Selasa,07:30-09:10,Ruang A102
+KI101,Kimia Material,"Citra Rahayu, M.Si.",Rabu,11:10-12:50,Ruang A103
+KI101,Kimia Material,"Citra Rahayu, M.Si.",Kamis,11:10-12:50,Ruang A102
+KI101,Kimia Material,"Citra Rahayu, M.Si.",Jumat,13:00-14:40,Ruang A101
+KI101,Kimia Material,"Citra Rahayu, M.Si.",Kamis,07:30-09:10,Ruang A102
+MA101,Aljabar Linear,"Prof. Dr. Maya Ramadhan, Ph.D.",Selasa,11:10-12:50,Ruang A101
+MA101,Aljabar Linear,"Prof. Dr. Maya Ramadhan, Ph.D.",Selasa,07:30-09:10,Ruang A101
+MA101,Aljabar Linear,"Prof. Dr. Maya Ramadhan, Ph.D.",Jumat,09:20-11:00,Ruang A101
+MA101,Aljabar Linear,"Prof. Dr. Maya Ramadhan, Ph.D.",Selasa,09:20-11:00,Ruang A103
+MA101,Aljabar Linear,"Prof. Dr. Maya Ramadhan, Ph.D.",Jumat,11:10-12:50,Ruang A102
+BI101,Botani,"Dr. Hendra Kurniawan, M.P.",Senin,09:20-11:00,Ruang A103
+BI101,Botani,"Dr. Hendra Kurniawan, M.P.",Selasa,11:10-12:50,Ruang A103
+BI101,Botani,"Dr. Hendra Kurniawan, M.P.",Jumat,13:00-14:40,Ruang A102
+BI101,Botani,"Dr. Hendra Kurniawan, M.P.",Kamis,13:00-14:40,Ruang A103
+MA102,Kalkulus I,"Prof. Dr. Maya Ramadhan, Ph.D.",Senin,13:00-14:40,Ruang A103
+MA102,Kalkulus I,"Prof. Dr. Maya Ramadhan, Ph.D.",Kamis,13:00-14:40,Ruang A101
+MA102,Kalkulus I,"Prof. Dr. Maya Ramadhan, Ph.D.",Rabu,09:20-11:00,Ruang A103
+KI102,Kimia Anorganik,"Prof. Dr. Nina Wijaya, M.Sc.",Jumat,11:10-12:50,Ruang A103
+KI102,Kimia Anorganik,"Prof. Dr. Nina Wijaya, M.Sc.",Selasa,09:20-11:00,Ruang A102
+KI102,Kimia Anorganik,"Prof. Dr. Nina Wijaya, M.Sc.",Senin,09:20-11:00,Ruang A102
+KI102,Kimia Anorganik,"Prof. Dr. Nina Wijaya, M.Sc.",Kamis,13:00-14:40,Ruang A102
+KI102,Kimia Anorganik,"Prof. Dr. Nina Wijaya, M.Sc.",Selasa,13:00-14:40,Ruang A103
+KI102,Kimia Anorganik,"Prof. Dr. Nina Wijaya, M.Sc.",Jumat,09:20-11:00,Ruang A102
+MA103,Persamaan Diferensial,"Dr. Hendra Kurniawan, M.P.",Senin,07:30-09:10,Ruang A103
+MA103,Persamaan Diferensial,"Dr. Hendra Kurniawan, M.P.",Rabu,11:10-12:50,Ruang A102
+MA103,Persamaan Diferensial,"Dr. Hendra Kurniawan, M.P.",Kamis,07:30-09:10,Ruang A103
+MA103,Persamaan Diferensial,"Dr. Hendra Kurniawan, M.P.",Kamis,11:10-12:50,Ruang A101
+MKU102,Kewarganegaraan,"Nina Handoko, M.Hum.",Senin,09:20-11:00,Ruang A101
+MKU102,Kewarganegaraan,"Nina Handoko, M.Hum.",Rabu,13:00-14:40,Ruang A102
+MKU102,Kewarganegaraan,"Nina Handoko, M.Hum.",Kamis,07:30-09:10,Ruang A101
+MKU102,Kewarganegaraan,"Nina Handoko, M.Hum.",Rabu,07:30-09:10,Ruang A102
+BI102,Fisiologi Tumbuhan,"Prof. Dr. Maya Permata, Ph.D.",Selasa,09:20-11:00,Ruang A101
+BI102,Fisiologi Tumbuhan,"Prof. Dr. Maya Permata, Ph.D.",Kamis,09:20-11:00,Ruang A101
+BI102,Fisiologi Tumbuhan,"Prof. Dr. Maya Permata, Ph.D.",Rabu,07:30-09:10,Ruang A101
+BI102,Fisiologi Tumbuhan,"Prof. Dr. Maya Permata, Ph.D.",Rabu,11:10-12:50,Ruang A101
+BI102,Fisiologi Tumbuhan,"Prof. Dr. Maya Permata, Ph.D.",Senin,13:00-14:40,Ruang A102
+BI102,Fisiologi Tumbuhan,"Prof. Dr. Maya Permata, Ph.D.",Selasa,07:30-09:10,Ruang A103
+KI103,Kimia Lingkungan,"Citra Rahayu, M.Si.",Selasa,11:10-12:50,Ruang A102
+KI103,Kimia Lingkungan,"Citra Rahayu, M.Si.",Kamis,09:20-11:00,Ruang A103
+KI103,Kimia Lingkungan,"Citra Rahayu, M.Si.",Senin,07:30-09:10,Ruang A101
+KI103,Kimia Lingkungan,"Citra Rahayu, M.Si.",Rabu,07:30-09:10,Ruang A103

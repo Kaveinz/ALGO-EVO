@@ -1,0 +1,113 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MA101,Aljabar Linear,"Eko Wijaya, Ph.D.",Rabu,14:50-16:30,Ruang A101
+MA101,Aljabar Linear,"Eko Wijaya, Ph.D.",Kamis,11:10-12:50,Ruang A101
+MA101,Aljabar Linear,"Eko Wijaya, Ph.D.",Kamis,16:40-18:20,Ruang A104
+MA101,Aljabar Linear,"Eko Wijaya, Ph.D.",Jumat,14:50-16:30,Ruang A101
+MKU101,Pendidikan Pancasila,"Dr. Hadi Kurniawan, M.Kom.",Jumat,13:00-14:40,Ruang A104
+MKU101,Pendidikan Pancasila,"Dr. Hadi Kurniawan, M.Kom.",Senin,16:40-18:20,Ruang A103
+IF101,Pengantar Data Science,"Prof. Dr. Dimas Ramadhan, Ph.D.",Senin,11:10-12:50,Ruang A102
+IF101,Pengantar Data Science,"Prof. Dr. Dimas Ramadhan, Ph.D.",Jumat,16:40-18:20,Ruang B101
+IF101,Pengantar Data Science,"Prof. Dr. Dimas Ramadhan, Ph.D.",Selasa,13:00-14:40,Ruang A103
+IF101,Pengantar Data Science,"Prof. Dr. Dimas Ramadhan, Ph.D.",Kamis,13:00-14:40,Ruang B101
+ST101,Analisis Data Kategorik,"Dr. Putri Firmansyah, M.Kom.",Selasa,13:00-14:40,Ruang A101
+ST101,Analisis Data Kategorik,"Dr. Putri Firmansyah, M.Kom.",Senin,16:40-18:20,Ruang A102
+FI101,Gelombang,"Ayu Kurniawan, M.Sc.",Senin,14:50-16:30,Ruang A103
+FI101,Gelombang,"Ayu Kurniawan, M.Sc.",Kamis,14:50-16:30,Ruang A101
+FI101,Gelombang,"Ayu Kurniawan, M.Sc.",Jumat,07:30-09:10,Ruang A104
+FI101,Gelombang,"Ayu Kurniawan, M.Sc.",Jumat,14:50-16:30,Ruang B101
+ST102,Komputasi Statistik,"Putri Ramadhan, M.M.",Jumat,16:40-18:20,Ruang A103
+ST102,Komputasi Statistik,"Putri Ramadhan, M.M.",Jumat,14:50-16:30,Ruang A103
+MA102,Kalkulus I,"Prof. Dr. Ratna Maharani, Ph.D.",Jumat,11:10-12:50,Ruang A102
+MA102,Kalkulus I,"Prof. Dr. Ratna Maharani, Ph.D.",Senin,14:50-16:30,Ruang B101
+MA102,Kalkulus I,"Prof. Dr. Ratna Maharani, Ph.D.",Kamis,07:30-09:10,Ruang A101
+MA102,Kalkulus I,"Prof. Dr. Ratna Maharani, Ph.D.",Rabu,13:00-14:40,Ruang B101
+BI101,Biokimia,"Prof. Dr. Ratna Maharani, Ph.D.",Selasa,09:20-11:00,Ruang B101
+BI101,Biokimia,"Prof. Dr. Ratna Maharani, Ph.D.",Selasa,11:10-12:50,Ruang B101
+BI101,Biokimia,"Prof. Dr. Ratna Maharani, Ph.D.",Senin,16:40-18:20,Ruang A101
+BI101,Biokimia,"Prof. Dr. Ratna Maharani, Ph.D.",Rabu,07:30-09:10,Ruang A104
+BI101,Biokimia,"Prof. Dr. Ratna Maharani, Ph.D.",Senin,07:30-09:10,Ruang A102
+BI101,Biokimia,"Prof. Dr. Ratna Maharani, Ph.D.",Senin,11:10-12:50,Ruang A104
+IF102,Machine Learning,"Dr. Hadi Kurniawan, M.Kom.",Senin,13:00-14:40,Ruang B101
+IF102,Machine Learning,"Dr. Hadi Kurniawan, M.Kom.",Selasa,11:10-12:50,Ruang A101
+IF102,Machine Learning,"Dr. Hadi Kurniawan, M.Kom.",Selasa,07:30-09:10,Ruang B101
+IF102,Machine Learning,"Dr. Hadi Kurniawan, M.Kom.",Jumat,09:20-11:00,Ruang A101
+IF102,Machine Learning,"Dr. Hadi Kurniawan, M.Kom.",Kamis,09:20-11:00,Ruang A102
+IF102,Machine Learning,"Dr. Hadi Kurniawan, M.Kom.",Rabu,11:10-12:50,Ruang A104
+IF103,Interaksi Manusia dan Komputer,"Lestari Purnama, Ph.D.",Jumat,07:30-09:10,Ruang B101
+IF103,Interaksi Manusia dan Komputer,"Lestari Purnama, Ph.D.",Senin,07:30-09:10,Ruang B101
+IF103,Interaksi Manusia dan Komputer,"Lestari Purnama, Ph.D.",Jumat,11:10-12:50,Ruang A101
+KI101,Biokimia Dasar,"Dr. Dimas Santoso, M.Sc.",Rabu,07:30-09:10,Ruang A102
+KI101,Biokimia Dasar,"Dr. Dimas Santoso, M.Sc.",Selasa,14:50-16:30,Ruang A104
+KI101,Biokimia Dasar,"Dr. Dimas Santoso, M.Sc.",Kamis,07:30-09:10,Ruang A104
+SI101,Business Intelligence,"Prof. Dr. Dimas Utami, M.M.",Kamis,14:50-16:30,Ruang A103
+SI101,Business Intelligence,"Prof. Dr. Dimas Utami, M.M.",Selasa,11:10-12:50,Ruang A102
+SI101,Business Intelligence,"Prof. Dr. Dimas Utami, M.M.",Rabu,09:20-11:00,Ruang B101
+SI101,Business Intelligence,"Prof. Dr. Dimas Utami, M.M.",Senin,09:20-11:00,Ruang B101
+MA103,Analisis Real,"Indah Kusuma, Ph.D.",Senin,13:00-14:40,Ruang A102
+MA103,Analisis Real,"Indah Kusuma, Ph.D.",Kamis,13:00-14:40,Ruang A103
+MA103,Analisis Real,"Indah Kusuma, Ph.D.",Jumat,07:30-09:10,Ruang A101
+BI102,Bioinformatika,"Indah Kusuma, Ph.D.",Kamis,16:40-18:20,Ruang A103
+BI102,Bioinformatika,"Indah Kusuma, Ph.D.",Rabu,09:20-11:00,Ruang A103
+BI102,Bioinformatika,"Indah Kusuma, Ph.D.",Jumat,16:40-18:20,Ruang A101
+BI102,Bioinformatika,"Indah Kusuma, Ph.D.",Rabu,13:00-14:40,Ruang A101
+BI102,Bioinformatika,"Indah Kusuma, Ph.D.",Kamis,14:50-16:30,Ruang A102
+BI102,Bioinformatika,"Indah Kusuma, Ph.D.",Jumat,11:10-12:50,Ruang A103
+MA104,Matematika Diskrit,"Dr. Eko Kusuma, M.Si.",Selasa,14:50-16:30,Ruang A102
+MA104,Matematika Diskrit,"Dr. Eko Kusuma, M.Si.",Jumat,13:00-14:40,Ruang A103
+MA104,Matematika Diskrit,"Dr. Eko Kusuma, M.Si.",Senin,07:30-09:10,Ruang A101
+SI102,Pemodelan Proses Bisnis,"Prof. Dr. Dimas Utami, M.M.",Jumat,11:10-12:50,Ruang B101
+SI102,Pemodelan Proses Bisnis,"Prof. Dr. Dimas Utami, M.M.",Senin,13:00-14:40,Ruang A103
+SI102,Pemodelan Proses Bisnis,"Prof. Dr. Dimas Utami, M.M.",Jumat,07:30-09:10,Ruang A102
+SI102,Pemodelan Proses Bisnis,"Prof. Dr. Dimas Utami, M.M.",Rabu,16:40-18:20,Ruang A104
+SI102,Pemodelan Proses Bisnis,"Prof. Dr. Dimas Utami, M.M.",Rabu,07:30-09:10,Ruang B101
+KI102,Kimia Polimer,"Dr. Rudi Nugroho, M.Sc.",Senin,14:50-16:30,Ruang A101
+KI102,Kimia Polimer,"Dr. Rudi Nugroho, M.Sc.",Rabu,16:40-18:20,Ruang A101
+KI102,Kimia Polimer,"Dr. Rudi Nugroho, M.Sc.",Kamis,14:50-16:30,Ruang B101
+KI102,Kimia Polimer,"Dr. Rudi Nugroho, M.Sc.",Kamis,09:20-11:00,Ruang A104
+FI102,Optika,"Hadi Firmansyah, M.Sc.",Selasa,09:20-11:00,Ruang A101
+FI102,Optika,"Hadi Firmansyah, M.Sc.",Kamis,09:20-11:00,Ruang A103
+FI102,Optika,"Hadi Firmansyah, M.Sc.",Jumat,13:00-14:40,Ruang B101
+SI103,Enterprise Resource Planning,"Putri Ramadhan, M.M.",Jumat,09:20-11:00,Ruang A103
+SI103,Enterprise Resource Planning,"Putri Ramadhan, M.M.",Kamis,11:10-12:50,Ruang B101
+SI103,Enterprise Resource Planning,"Putri Ramadhan, M.M.",Selasa,16:40-18:20,Ruang A103
+SI103,Enterprise Resource Planning,"Putri Ramadhan, M.M.",Senin,07:30-09:10,Ruang A103
+FI103,Fisika Modern,"Hadi Firmansyah, M.Sc.",Kamis,11:10-12:50,Ruang A103
+FI103,Fisika Modern,"Hadi Firmansyah, M.Sc.",Jumat,16:40-18:20,Ruang A104
+FI103,Fisika Modern,"Hadi Firmansyah, M.Sc.",Kamis,07:30-09:10,Ruang A103
+FI103,Fisika Modern,"Hadi Firmansyah, M.Sc.",Senin,09:20-11:00,Ruang A101
+ST103,Statistika Nonparametrik,"Dr. Eko Kusuma, M.Si.",Senin,09:20-11:00,Ruang A103
+ST103,Statistika Nonparametrik,"Dr. Eko Kusuma, M.Si.",Senin,11:10-12:50,Ruang A103
+ST103,Statistika Nonparametrik,"Dr. Eko Kusuma, M.Si.",Jumat,11:10-12:50,Ruang A104
+SI104,Analisis dan Perancangan Sistem,"Lestari Purnama, Ph.D.",Kamis,13:00-14:40,Ruang A104
+SI104,Analisis dan Perancangan Sistem,"Lestari Purnama, Ph.D.",Senin,11:10-12:50,Ruang B101
+SI104,Analisis dan Perancangan Sistem,"Lestari Purnama, Ph.D.",Kamis,16:40-18:20,Ruang A101
+SI104,Analisis dan Perancangan Sistem,"Lestari Purnama, Ph.D.",Kamis,07:30-09:10,Ruang A102
+SI104,Analisis dan Perancangan Sistem,"Lestari Purnama, Ph.D.",Selasa,14:50-16:30,Ruang A101
+FI104,Mekanika,"Ayu Kurniawan, M.Sc.",Rabu,13:00-14:40,Ruang A102
+FI104,Mekanika,"Ayu Kurniawan, M.Sc.",Jumat,09:20-11:00,Ruang A102
+FI104,Mekanika,"Ayu Kurniawan, M.Sc.",Senin,13:00-14:40,Ruang A104
+FI104,Mekanika,"Ayu Kurniawan, M.Sc.",Selasa,11:10-12:50,Ruang A103
+FI104,Mekanika,"Ayu Kurniawan, M.Sc.",Selasa,07:30-09:10,Ruang A102
+ST104,Analisis Multivariat,"Dr. Indah Lestari, M.Si.",Senin,13:00-14:40,Ruang A101
+ST104,Analisis Multivariat,"Dr. Indah Lestari, M.Si.",Kamis,13:00-14:40,Ruang A102
+KI103,Kimia Fisika,"Dr. Rudi Nugroho, M.Sc.",Selasa,11:10-12:50,Ruang A104
+KI103,Kimia Fisika,"Dr. Rudi Nugroho, M.Sc.",Senin,09:20-11:00,Ruang A102
+KI103,Kimia Fisika,"Dr. Rudi Nugroho, M.Sc.",Rabu,09:20-11:00,Ruang A104
+KI104,Kimia Lingkungan,"Rizki Hidayat, Ph.D.",Selasa,09:20-11:00,Ruang A103
+KI104,Kimia Lingkungan,"Rizki Hidayat, Ph.D.",Selasa,07:30-09:10,Ruang A104
+KI104,Kimia Lingkungan,"Rizki Hidayat, Ph.D.",Selasa,16:40-18:20,Ruang A104
+IF104,Kecerdasan Buatan,"Dr. Putri Firmansyah, M.Kom.",Selasa,14:50-16:30,Ruang B101
+IF104,Kecerdasan Buatan,"Dr. Putri Firmansyah, M.Kom.",Kamis,16:40-18:20,Ruang B101
+IF104,Kecerdasan Buatan,"Dr. Putri Firmansyah, M.Kom.",Kamis,11:10-12:50,Ruang A104
+IF104,Kecerdasan Buatan,"Dr. Putri Firmansyah, M.Kom.",Rabu,14:50-16:30,Ruang B101
+IF104,Kecerdasan Buatan,"Dr. Putri Firmansyah, M.Kom.",Senin,14:50-16:30,Ruang A102
+BI103,Botani,"Rizki Hidayat, Ph.D.",Kamis,07:30-09:10,Ruang B101
+BI103,Botani,"Rizki Hidayat, Ph.D.",Jumat,09:20-11:00,Ruang B101
+BI103,Botani,"Rizki Hidayat, Ph.D.",Selasa,13:00-14:40,Ruang A104
+BI103,Botani,"Rizki Hidayat, Ph.D.",Jumat,07:30-09:10,Ruang A103
+BI103,Botani,"Rizki Hidayat, Ph.D.",Kamis,09:20-11:00,Ruang A101
+MKU102,Kewirausahaan,"Dr. Dimas Santoso, M.Sc.",Rabu,14:50-16:30,Ruang A102
+MKU102,Kewirausahaan,"Dr. Dimas Santoso, M.Sc.",Selasa,09:20-11:00,Ruang A102
+BI104,Biologi Sel,"Eko Wijaya, Ph.D.",Rabu,16:40-18:20,Ruang A102
+BI104,Biologi Sel,"Eko Wijaya, Ph.D.",Selasa,07:30-09:10,Ruang A103
+BI104,Biologi Sel,"Eko Wijaya, Ph.D.",Senin,09:20-11:00,Ruang A104

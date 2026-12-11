@@ -1,31 +1,31 @@
 course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
-MD101,Logika dan Himpunan,Mata Kuliah Dasar,D006,"Joko Setiawan, M.P.",3,39,3
-ST101,Analisis Multivariat,Statistika,D004,"Dr. Hendra Firmansyah, M.M.",3,15,1
-SI101,Analisis dan Perancangan Sistem,Sistem Informasi,D008,"Dr. Ahmad Wijaya, M.Kom.",2,27,2
-ST102,Statistika Matematika,Statistika,D007,"Dr. Rudi Hidayat, Ph.D.",3,60,2
-ST103,Probabilitas,Statistika,D003,"Ahmad Purnama, M.Kom.",2,46,2
-SI102,Basis Data Lanjut,Sistem Informasi,D005,"Dr. Yusuf Wijaya, M.Sc.",2,26,1
-SI103,Visualisasi Data,Sistem Informasi,D001,"Dr. Wahyu Utami, M.T.",3,57,2
-MD102,Fisika Dasar,Mata Kuliah Dasar,D008,"Dr. Ahmad Wijaya, M.Kom.",3,21,1
-MD103,Biologi Dasar,Mata Kuliah Dasar,D005,"Dr. Yusuf Wijaya, M.Sc.",3,54,1
-MA101,Metode Numerik,Matematika,D002,"Dr. Rudi Susanto, Ph.D.",2,29,2
-ST104,Analisis Regresi,Statistika,D004,"Dr. Hendra Firmansyah, M.M.",3,34,1
-BI101,Biologi Sel,Biologi,D006,"Joko Setiawan, M.P.",2,20,2
-ST105,Analisis Data Kategorik,Statistika,D003,"Ahmad Purnama, M.Kom.",3,51,2
-MD104,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D007,"Dr. Rudi Hidayat, Ph.D.",3,23,2
-IF101,Jaringan Komputer,Teknik Informatika,D001,"Dr. Wahyu Utami, M.T.",2,24,2
-MD105,Statistika Dasar,Mata Kuliah Dasar,D002,"Dr. Rudi Susanto, Ph.D.",5,24,3
-ST106,Komputasi Statistik,Statistika,D003,"Ahmad Purnama, M.Kom.",5,20,5
-MD106,Kimia Dasar,Mata Kuliah Dasar,D008,"Dr. Ahmad Wijaya, M.Kom.",2,38,1
-MD107,Algoritma Dasar,Mata Kuliah Dasar,D001,"Dr. Wahyu Utami, M.T.",4,54,4
-MA102,Teori Graf,Matematika,D005,"Dr. Yusuf Wijaya, M.Sc.",3,28,3
-MA103,Aljabar Abstrak,Matematika,D007,"Dr. Rudi Hidayat, Ph.D.",2,24,1
-SI104,Penambangan Data,Sistem Informasi,D003,"Ahmad Purnama, M.Kom.",3,52,3
-MD108,Matematika Dasar,Mata Kuliah Dasar,D002,"Dr. Rudi Susanto, Ph.D.",5,19,5
-MD109,Bahasa Inggris,Mata Kuliah Dasar,D006,"Joko Setiawan, M.P.",6,52,3
-MA104,Pemodelan Matematika,Matematika,D007,"Dr. Rudi Hidayat, Ph.D.",2,46,1
-MD110,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D005,"Dr. Yusuf Wijaya, M.Sc.",3,21,1
-MA105,Matematika Diskrit,Matematika,D001,"Dr. Wahyu Utami, M.T.",2,32,1
-SI105,Business Intelligence,Sistem Informasi,D004,"Dr. Hendra Firmansyah, M.M.",5,51,5
-MA106,Kalkulus I,Matematika,D002,"Dr. Rudi Susanto, Ph.D.",2,23,2
-SI106,Sistem Informasi Manajemen,Sistem Informasi,D004,"Dr. Hendra Firmansyah, M.M.",2,56,1
+MD101,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D005,"Prof. Dr. Ratna Handoko, M.P.",3,68,3
+MD102,Statistika Dasar,Mata Kuliah Dasar,D003,"Dr. Maya Santoso, Ph.D.",3,62,3
+SI101,E-Commerce,Sistem Informasi,D006,"Nur Permata, M.Kom.",2,53,2
+MD103,Fisika Dasar,Mata Kuliah Dasar,D008,"Dr. Eko Wijaya, Ph.D.",3,36,3
+IF101,Pemrograman Web,Teknik Informatika,D001,"Dr. Tony Kusuma, M.T.",2,35,2
+MD104,Algoritma Dasar,Mata Kuliah Dasar,D003,"Dr. Maya Santoso, Ph.D.",2,63,1
+FI101,Mekanika,Fisika,D002,"Dr. Nur Maharani, M.Sc.",3,21,3
+KI101,Elektrokimia,Kimia,D004,"Dr. Yusuf Wibowo, Ph.D.",3,64,3
+MD105,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D007,"Dr. Wahyu Susanto, M.T.",3,21,3
+ST101,Statistika Matematika,Statistika,D001,"Dr. Tony Kusuma, M.T.",2,29,2
+SI102,Visualisasi Data,Sistem Informasi,D006,"Nur Permata, M.Kom.",3,52,2
+MA101,Pemodelan Matematika,Matematika,D003,"Dr. Maya Santoso, Ph.D.",2,81,2
+IF102,Algoritma dan Pemrograman,Teknik Informatika,D007,"Dr. Wahyu Susanto, M.T.",3,64,3
+BI101,Mikrobiologi,Biologi,D005,"Prof. Dr. Ratna Handoko, M.P.",3,28,2
+IF103,Rekayasa Perangkat Lunak,Teknik Informatika,D001,"Dr. Tony Kusuma, M.T.",2,50,2
+KI102,Kimia Material,Kimia,D002,"Dr. Nur Maharani, M.Sc.",5,50,5
+SI103,Pemodelan Proses Bisnis,Sistem Informasi,D007,"Dr. Wahyu Susanto, M.T.",5,39,4
+MD106,Matematika Dasar,Mata Kuliah Dasar,D004,"Dr. Yusuf Wibowo, Ph.D.",2,33,2
+MD107,Logika dan Himpunan,Mata Kuliah Dasar,D002,"Dr. Nur Maharani, M.Sc.",4,84,4
+FI102,Fisika Inti,Fisika,D003,"Dr. Maya Santoso, Ph.D.",3,84,3
+FI103,Optika,Fisika,D004,"Dr. Yusuf Wibowo, Ph.D.",2,31,2
+MD108,Biologi Dasar,Mata Kuliah Dasar,D007,"Dr. Wahyu Susanto, M.T.",3,42,3
+KI103,Kimia Organik,Kimia,D005,"Prof. Dr. Ratna Handoko, M.P.",5,82,5
+MD109,Kimia Dasar,Mata Kuliah Dasar,D009,"Andi Permata, M.Sc.",6,23,5
+SI104,Tata Kelola TI,Sistem Informasi,D006,"Nur Permata, M.Kom.",2,44,2
+KI104,Kimia Analitik,Kimia,D008,"Dr. Eko Wijaya, Ph.D.",3,83,2
+MD110,Bahasa Inggris,Mata Kuliah Dasar,D004,"Dr. Yusuf Wibowo, Ph.D.",2,60,1
+MD111,Biologi Dasar Lanjut,Mata Kuliah Dasar,D001,"Dr. Tony Kusuma, M.T.",5,38,5
+FI104,Fisika Zat Padat,Fisika,D002,"Dr. Nur Maharani, M.Sc.",2,82,1
+SI105,Enterprise Resource Planning,Sistem Informasi,D006,"Nur Permata, M.Kom.",2,77,1

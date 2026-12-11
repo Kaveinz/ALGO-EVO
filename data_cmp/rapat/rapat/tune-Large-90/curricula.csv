@@ -1,0 +1,33 @@
+curriculum_id,curriculum_name,course_id,course_name
+BI-S1,Biologi - Semester 1,BI102,Biologi Sel
+BI-S1,Biologi - Semester 1,BI101,Zoologi
+BI-S1,Biologi - Semester 1,BI103,Mikrobiologi
+BI-S1,Biologi - Semester 1,BI104,Biologi Molekuler
+SI-S7,Sistem Informasi - Semester 7,SI101,Audit Sistem Informasi
+SI-S7,Sistem Informasi - Semester 7,MD104,Biologi Dasar
+SI-S7,Sistem Informasi - Semester 7,SI102,Enterprise Resource Planning
+SI-S7,Sistem Informasi - Semester 7,SI103,Analisis dan Perancangan Sistem
+FI-S7,Fisika - Semester 7,FI102,Elektromagnetika
+FI-S7,Fisika - Semester 7,FI103,Optika
+FI-S7,Fisika - Semester 7,MD102,Fisika Dasar
+FI-S7,Fisika - Semester 7,MD101,Matematika Dasar
+FI-S7,Fisika - Semester 7,FI104,Fisika Inti
+FI-S7,Fisika - Semester 7,FI101,Termodinamika
+ST-S5,Statistika - Semester 5,ST101,Data Science
+ST-S5,Statistika - Semester 5,ST104,Deret Waktu
+ST-S5,Statistika - Semester 5,ST103,Analisis Multivariat
+ST-S5,Statistika - Semester 5,ST102,Komputasi Statistik
+KI-S1,Kimia - Semester 1,KI101,Spektroskopi
+KI-S1,Kimia - Semester 1,KI103,Kimia Anorganik
+KI-S1,Kimia - Semester 1,KI102,Kimia Lingkungan
+KI-S1,Kimia - Semester 1,MD103,Ilmu Pengetahuan Alam Dasar
+MA-S5,Matematika - Semester 5,MA101,Aljabar Abstrak
+MA-S5,Matematika - Semester 5,MA102,Matematika Diskrit
+MA-S5,Matematika - Semester 5,MD104,Biologi Dasar
+MA-S5,Matematika - Semester 5,MD101,Matematika Dasar
+IF-S5,Teknik Informatika - Semester 5,IF101,Pemrograman Web
+IF-S5,Teknik Informatika - Semester 5,IF103,Sistem Operasi
+IF-S5,Teknik Informatika - Semester 5,IF102,Machine Learning
+IF-S5,Teknik Informatika - Semester 5,IF104,Pemrograman Mobile
+IF-S5,Teknik Informatika - Semester 5,MD103,Ilmu Pengetahuan Alam Dasar
+IF-S5,Teknik Informatika - Semester 5,MD102,Fisika Dasar

@@ -1,19 +1,19 @@
 curriculum_id,curriculum_name,course_id,course_name
-IF-S7,Teknik Informatika - Semester 7,IF103,Basis Data
-IF-S7,Teknik Informatika - Semester 7,IF102,Komputasi Awan
-IF-S7,Teknik Informatika - Semester 7,IF101,Pengantar Data Science
-SI-S3,Sistem Informasi - Semester 3,SI102,Analisis dan Perancangan Sistem
-SI-S3,Sistem Informasi - Semester 3,MD102,Ilmu Pengetahuan Alam Dasar
-SI-S3,Sistem Informasi - Semester 3,SI101,Sistem Informasi Manajemen
-SI-S3,Sistem Informasi - Semester 3,MD101,Logika dan Himpunan
+ST-S5,Statistika - Semester 5,ST103,Analisis Regresi
+ST-S5,Statistika - Semester 5,ST102,Metode Survei
+ST-S5,Statistika - Semester 5,ST101,Analisis Multivariat
+IF-S3,Teknik Informatika - Semester 3,IF102,Machine Learning
+IF-S3,Teknik Informatika - Semester 3,MD102,Kimia Dasar
+IF-S3,Teknik Informatika - Semester 3,IF101,Interaksi Manusia dan Komputer
+IF-S3,Teknik Informatika - Semester 3,MD101,Bahasa Inggris
+MA-S5,Matematika - Semester 5,MA102,Kalkulus I
+MA-S5,Matematika - Semester 5,MA103,Analisis Real
+MA-S5,Matematika - Semester 5,MA104,Metode Numerik
+MA-S5,Matematika - Semester 5,MA101,Aljabar Linear
+SI-S5,Sistem Informasi - Semester 5,SI101,Sistem Informasi Manajemen
+SI-S5,Sistem Informasi - Semester 5,SI103,Analisis dan Perancangan Sistem
+SI-S5,Sistem Informasi - Semester 5,SI102,Pemodelan Proses Bisnis
 BI-S5,Biologi - Semester 5,BI102,Bioinformatika
-BI-S5,Biologi - Semester 5,BI103,Biologi Molekuler
-BI-S5,Biologi - Semester 5,BI104,Biologi Sel
-BI-S5,Biologi - Semester 5,BI101,Ekologi
-ST-S3,Statistika - Semester 3,ST101,Deret Waktu
-ST-S3,Statistika - Semester 3,ST103,Data Science
-ST-S3,Statistika - Semester 3,ST102,Analisis Multivariat
-FI-S1,Fisika - Semester 1,FI102,Elektromagnetika
-FI-S1,Fisika - Semester 1,FI101,Fisika Zat Padat
-FI-S1,Fisika - Semester 1,MD102,Ilmu Pengetahuan Alam Dasar
-FI-S1,Fisika - Semester 1,MD101,Logika dan Himpunan
+BI-S5,Biologi - Semester 5,BI101,Biologi Sel
+BI-S5,Biologi - Semester 5,MD102,Kimia Dasar
+BI-S5,Biologi - Semester 5,MD101,Bahasa Inggris

@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+BI101,Zoologi,Biologi,D003,"Dr. Dewi Ramadhan, M.Si.",4,48,4
+FI101,Mekanika,Fisika,D010,"Fitri Hidayat, Ph.D.",3,64,3
+FI102,Fisika Zat Padat,Fisika,D009,"Maya Kurniawan, M.Sc.",2,52,2
+ST101,Deret Waktu,Statistika,D011,"Nina Lestari, Ph.D.",6,61,5
+BI102,Fisiologi Tumbuhan,Biologi,D007,"Eko Nugroho, M.Si.",6,25,5
+KI101,Spektroskopi,Kimia,D006,"Dr. Ahmad Hidayat, M.Si.",4,74,4
+FI103,Optika,Fisika,D009,"Maya Kurniawan, M.Sc.",5,63,5
+BI103,Bioinformatika,Biologi,D007,"Eko Nugroho, M.Si.",4,73,4
+IF101,Pengolahan Citra Digital,Teknik Informatika,D004,"Dr. Ratna Saputra, Ph.D.",3,75,3
+FI104,Fisika Modern,Fisika,D005,"Hadi Permata, Ph.D.",3,27,2
+ST102,Analisis Data Kategorik,Statistika,D001,"Budi Santoso, M.Stat.",6,26,4
+ST103,Komputasi Statistik,Statistika,D004,"Dr. Ratna Saputra, Ph.D.",2,47,1
+KI102,Biokimia Dasar,Kimia,D006,"Dr. Ahmad Hidayat, M.Si.",6,42,5
+IF102,Interaksi Manusia dan Komputer,Teknik Informatika,D002,"Prof. Dr. Yusuf Saputra, M.Kom.",2,68,2
+KI103,Kimia Analitik,Kimia,D012,"Dr. Budi Maharani, M.Sc.",4,56,4
+MKU101,Seminar,Mata Kuliah Umum,D003,"Dr. Dewi Ramadhan, M.Si.",3,59,2
+ST104,Analisis Regresi,Statistika,D001,"Budi Santoso, M.Stat.",3,36,3
+MKU102,Kewarganegaraan,Mata Kuliah Umum,D002,"Prof. Dr. Yusuf Saputra, M.Kom.",3,45,3
+KI104,Kimia Anorganik,Kimia,D005,"Hadi Permata, Ph.D.",3,59,3
+IF103,Pengantar Data Science,Teknik Informatika,D008,"Dr. Citra Wibowo, M.Kom.",3,64,3

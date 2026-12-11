@@ -1,0 +1,29 @@
+curriculum_id,curriculum_name,course_id,course_name
+BI-S5,Biologi - Semester 5,BI101,Biokimia
+BI-S5,Biologi - Semester 5,BI102,Bioinformatika
+BI-S5,Biologi - Semester 5,BI103,Botani
+BI-S5,Biologi - Semester 5,BI104,Biologi Sel
+IF-S3,Teknik Informatika - Semester 3,IF102,Machine Learning
+IF-S3,Teknik Informatika - Semester 3,IF104,Kecerdasan Buatan
+IF-S3,Teknik Informatika - Semester 3,IF101,Pengantar Data Science
+IF-S3,Teknik Informatika - Semester 3,IF103,Interaksi Manusia dan Komputer
+SI-S1,Sistem Informasi - Semester 1,SI102,Pemodelan Proses Bisnis
+SI-S1,Sistem Informasi - Semester 1,SI104,Analisis dan Perancangan Sistem
+SI-S1,Sistem Informasi - Semester 1,SI103,Enterprise Resource Planning
+SI-S1,Sistem Informasi - Semester 1,SI101,Business Intelligence
+FI-S5,Fisika - Semester 5,FI104,Mekanika
+FI-S5,Fisika - Semester 5,FI103,Fisika Modern
+FI-S5,Fisika - Semester 5,FI101,Gelombang
+FI-S5,Fisika - Semester 5,FI102,Optika
+MA-S3,Matematika - Semester 3,MA102,Kalkulus I
+MA-S3,Matematika - Semester 3,MA101,Aljabar Linear
+MA-S3,Matematika - Semester 3,MA104,Matematika Diskrit
+MA-S3,Matematika - Semester 3,MA103,Analisis Real
+KI-S7,Kimia - Semester 7,KI102,Kimia Polimer
+KI-S7,Kimia - Semester 7,KI103,Kimia Fisika
+KI-S7,Kimia - Semester 7,KI101,Biokimia Dasar
+KI-S7,Kimia - Semester 7,KI104,Kimia Lingkungan
+ST-S1,Statistika - Semester 1,ST103,Statistika Nonparametrik
+ST-S1,Statistika - Semester 1,ST101,Analisis Data Kategorik
+ST-S1,Statistika - Semester 1,ST104,Analisis Multivariat
+ST-S1,Statistika - Semester 1,ST102,Komputasi Statistik

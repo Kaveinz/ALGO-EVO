@@ -1,0 +1,37 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+FI101,Termodinamika,"Ayu Saputra, M.Si.",Selasa,11:10-12:50,Ruang A101
+FI101,Termodinamika,"Ayu Saputra, M.Si.",Kamis,09:20-11:00,Ruang A102
+FI101,Termodinamika,"Ayu Saputra, M.Si.",Selasa,09:20-11:00,Ruang A103
+FI101,Termodinamika,"Ayu Saputra, M.Si.",Rabu,09:20-11:00,Ruang A102
+ST101,Rancangan Percobaan,"Dr. Joko Susanto, M.Si.",Jumat,09:20-11:00,Ruang A103
+ST101,Rancangan Percobaan,"Dr. Joko Susanto, M.Si.",Kamis,07:30-09:10,Ruang A103
+ST101,Rancangan Percobaan,"Dr. Joko Susanto, M.Si.",Senin,07:30-09:10,Ruang A102
+ST102,Statistika Bayesian,"Rudi Hidayat, Ph.D.",Selasa,11:10-12:50,Ruang A103
+ST102,Statistika Bayesian,"Rudi Hidayat, Ph.D.",Senin,11:10-12:50,Ruang A103
+ST102,Statistika Bayesian,"Rudi Hidayat, Ph.D.",Jumat,11:10-12:50,Ruang A103
+FI102,Fisika Kuantum,"Ayu Saputra, M.Si.",Senin,09:20-11:00,Ruang A101
+FI102,Fisika Kuantum,"Ayu Saputra, M.Si.",Selasa,13:00-14:40,Ruang A103
+FI102,Fisika Kuantum,"Ayu Saputra, M.Si.",Jumat,07:30-09:10,Ruang A101
+FI102,Fisika Kuantum,"Ayu Saputra, M.Si.",Rabu,07:30-09:10,Ruang A103
+FI102,Fisika Kuantum,"Ayu Saputra, M.Si.",Rabu,11:10-12:50,Ruang A102
+FI103,Fisika Inti,"Dr. Nina Susanto, M.Si.",Senin,07:30-09:10,Ruang A101
+FI103,Fisika Inti,"Dr. Nina Susanto, M.Si.",Selasa,07:30-09:10,Ruang A102
+FI103,Fisika Inti,"Dr. Nina Susanto, M.Si.",Kamis,11:10-12:50,Ruang A102
+FI104,Fisika Modern,"Dr. Nina Susanto, M.Si.",Jumat,11:10-12:50,Ruang A101
+FI104,Fisika Modern,"Dr. Nina Susanto, M.Si.",Kamis,07:30-09:10,Ruang A101
+FI104,Fisika Modern,"Dr. Nina Susanto, M.Si.",Jumat,13:00-14:40,Ruang A102
+IF101,Pemrograman Mobile,"Dr. Eko Santoso, Ph.D.",Kamis,13:00-14:40,Ruang A102
+IF101,Pemrograman Mobile,"Dr. Eko Santoso, Ph.D.",Rabu,11:10-12:50,Ruang A101
+IF101,Pemrograman Mobile,"Dr. Eko Santoso, Ph.D.",Senin,13:00-14:40,Ruang A101
+IF101,Pemrograman Mobile,"Dr. Eko Santoso, Ph.D.",Jumat,09:20-11:00,Ruang A102
+ST103,Statistika Nonparametrik,"Rudi Hidayat, Ph.D.",Kamis,13:00-14:40,Ruang A101
+ST103,Statistika Nonparametrik,"Rudi Hidayat, Ph.D.",Rabu,13:00-14:40,Ruang A103
+ST103,Statistika Nonparametrik,"Rudi Hidayat, Ph.D.",Jumat,07:30-09:10,Ruang A102
+ST103,Statistika Nonparametrik,"Rudi Hidayat, Ph.D.",Rabu,07:30-09:10,Ruang A102
+IF102,Kecerdasan Buatan,"Fajar Firmansyah, Ph.D.",Selasa,13:00-14:40,Ruang A101
+IF102,Kecerdasan Buatan,"Fajar Firmansyah, Ph.D.",Kamis,09:20-11:00,Ruang A103
+IF102,Kecerdasan Buatan,"Fajar Firmansyah, Ph.D.",Jumat,07:30-09:10,Ruang A103
+ST104,Data Science,"Fajar Firmansyah, Ph.D.",Kamis,11:10-12:50,Ruang A101
+ST104,Data Science,"Fajar Firmansyah, Ph.D.",Selasa,09:20-11:00,Ruang A101
+ST104,Data Science,"Fajar Firmansyah, Ph.D.",Senin,09:20-11:00,Ruang A102
+ST104,Data Science,"Fajar Firmansyah, Ph.D.",Jumat,13:00-14:40,Ruang A101

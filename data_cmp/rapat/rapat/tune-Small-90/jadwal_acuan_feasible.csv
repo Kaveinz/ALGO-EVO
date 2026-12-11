@@ -1,0 +1,55 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MKU101,Metodologi Penelitian,"Dr. Siti Permata, M.Si.",Kamis,09:20-11:00,Ruang A102
+MKU101,Metodologi Penelitian,"Dr. Siti Permata, M.Si.",Jumat,09:20-11:00,Ruang A103
+MKU101,Metodologi Penelitian,"Dr. Siti Permata, M.Si.",Senin,13:00-14:40,Ruang A103
+MKU101,Metodologi Penelitian,"Dr. Siti Permata, M.Si.",Selasa,09:20-11:00,Ruang A102
+MKU101,Metodologi Penelitian,"Dr. Siti Permata, M.Si.",Selasa,13:00-14:40,Ruang A103
+IF101,Komputasi Awan,"Dr. Putri Rahayu, M.Kom.",Senin,09:20-11:00,Ruang A101
+IF101,Komputasi Awan,"Dr. Putri Rahayu, M.Kom.",Jumat,13:00-14:40,Ruang A103
+IF101,Komputasi Awan,"Dr. Putri Rahayu, M.Kom.",Kamis,07:30-09:10,Ruang A103
+IF101,Komputasi Awan,"Dr. Putri Rahayu, M.Kom.",Rabu,13:00-14:40,Ruang A101
+FI101,Gelombang,"Dr. Siti Permata, M.Si.",Kamis,07:30-09:10,Ruang A101
+FI101,Gelombang,"Dr. Siti Permata, M.Si.",Rabu,09:20-11:00,Ruang A103
+FI101,Gelombang,"Dr. Siti Permata, M.Si.",Selasa,11:10-12:50,Ruang A101
+FI101,Gelombang,"Dr. Siti Permata, M.Si.",Rabu,07:30-09:10,Ruang A103
+FI101,Gelombang,"Dr. Siti Permata, M.Si.",Selasa,07:30-09:10,Ruang A101
+FI101,Gelombang,"Dr. Siti Permata, M.Si.",Jumat,07:30-09:10,Ruang A102
+ST101,Analisis Multivariat,"Rina Nugroho, M.Stat.",Jumat,11:10-12:50,Ruang A101
+ST101,Analisis Multivariat,"Rina Nugroho, M.Stat.",Kamis,11:10-12:50,Ruang A102
+ST101,Analisis Multivariat,"Rina Nugroho, M.Stat.",Kamis,13:00-14:40,Ruang A101
+ST101,Analisis Multivariat,"Rina Nugroho, M.Stat.",Jumat,13:00-14:40,Ruang A102
+ST101,Analisis Multivariat,"Rina Nugroho, M.Stat.",Jumat,09:20-11:00,Ruang A102
+ST101,Analisis Multivariat,"Rina Nugroho, M.Stat.",Senin,11:10-12:50,Ruang A101
+ST101,Analisis Multivariat,"Rina Nugroho, M.Stat.",Rabu,09:20-11:00,Ruang A101
+MKU102,Pendidikan Pancasila,"Dr. Fitri Utami, Ph.D.",Jumat,13:00-14:40,Ruang A101
+MKU102,Pendidikan Pancasila,"Dr. Fitri Utami, Ph.D.",Selasa,13:00-14:40,Ruang A101
+MKU102,Pendidikan Pancasila,"Dr. Fitri Utami, Ph.D.",Selasa,07:30-09:10,Ruang A103
+MKU102,Pendidikan Pancasila,"Dr. Fitri Utami, Ph.D.",Senin,07:30-09:10,Ruang A101
+IF102,Pengolahan Citra Digital,"Dr. Putri Rahayu, M.Kom.",Senin,13:00-14:40,Ruang A101
+IF102,Pengolahan Citra Digital,"Dr. Putri Rahayu, M.Kom.",Jumat,09:20-11:00,Ruang A101
+IF102,Pengolahan Citra Digital,"Dr. Putri Rahayu, M.Kom.",Senin,07:30-09:10,Ruang A103
+IF102,Pengolahan Citra Digital,"Dr. Putri Rahayu, M.Kom.",Senin,11:10-12:50,Ruang A103
+IF102,Pengolahan Citra Digital,"Dr. Putri Rahayu, M.Kom.",Kamis,13:00-14:40,Ruang A103
+IF103,Rekayasa Perangkat Lunak,"Dr. Putri Rahayu, M.Kom.",Jumat,07:30-09:10,Ruang A101
+IF103,Rekayasa Perangkat Lunak,"Dr. Putri Rahayu, M.Kom.",Rabu,07:30-09:10,Ruang A102
+IF103,Rekayasa Perangkat Lunak,"Dr. Putri Rahayu, M.Kom.",Kamis,09:20-11:00,Ruang A101
+IF103,Rekayasa Perangkat Lunak,"Dr. Putri Rahayu, M.Kom.",Selasa,07:30-09:10,Ruang A102
+IF103,Rekayasa Perangkat Lunak,"Dr. Putri Rahayu, M.Kom.",Selasa,11:10-12:50,Ruang A102
+IF103,Rekayasa Perangkat Lunak,"Dr. Putri Rahayu, M.Kom.",Selasa,13:00-14:40,Ruang A102
+IF103,Rekayasa Perangkat Lunak,"Dr. Putri Rahayu, M.Kom.",Rabu,09:20-11:00,Ruang A102
+ST102,Metode Survei,"Dr. Fitri Utami, Ph.D.",Jumat,07:30-09:10,Ruang A103
+ST102,Metode Survei,"Dr. Fitri Utami, Ph.D.",Rabu,13:00-14:40,Ruang A102
+ST102,Metode Survei,"Dr. Fitri Utami, Ph.D.",Selasa,09:20-11:00,Ruang A101
+ST102,Metode Survei,"Dr. Fitri Utami, Ph.D.",Kamis,07:30-09:10,Ruang A102
+ST102,Metode Survei,"Dr. Fitri Utami, Ph.D.",Rabu,07:30-09:10,Ruang A101
+MKU103,Kewirausahaan,"Dr. Siti Permata, M.Si.",Kamis,11:10-12:50,Ruang A103
+MKU103,Kewirausahaan,"Dr. Siti Permata, M.Si.",Senin,11:10-12:50,Ruang A102
+MKU103,Kewirausahaan,"Dr. Siti Permata, M.Si.",Jumat,11:10-12:50,Ruang A102
+MKU103,Kewirausahaan,"Dr. Siti Permata, M.Si.",Senin,09:20-11:00,Ruang A103
+FI102,Fisika Kuantum,"Dr. Andi Ramadhan, M.Sc.",Senin,07:30-09:10,Ruang A102
+FI102,Fisika Kuantum,"Dr. Andi Ramadhan, M.Sc.",Kamis,09:20-11:00,Ruang A103
+FI102,Fisika Kuantum,"Dr. Andi Ramadhan, M.Sc.",Rabu,11:10-12:50,Ruang A103
+FI102,Fisika Kuantum,"Dr. Andi Ramadhan, M.Sc.",Kamis,13:00-14:40,Ruang A102
+FI102,Fisika Kuantum,"Dr. Andi Ramadhan, M.Sc.",Senin,09:20-11:00,Ruang A102
+FI102,Fisika Kuantum,"Dr. Andi Ramadhan, M.Sc.",Kamis,11:10-12:50,Ruang A101
+FI102,Fisika Kuantum,"Dr. Andi Ramadhan, M.Sc.",Senin,13:00-14:40,Ruang A102

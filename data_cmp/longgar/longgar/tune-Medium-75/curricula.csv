@@ -1,0 +1,19 @@
+curriculum_id,curriculum_name,course_id,course_name
+BI-S7,Biologi - Semester 7,BI102,Fisiologi Tumbuhan
+BI-S7,Biologi - Semester 7,BI101,Zoologi
+BI-S7,Biologi - Semester 7,BI103,Bioinformatika
+KI-S1,Kimia - Semester 1,KI102,Biokimia Dasar
+KI-S1,Kimia - Semester 1,KI101,Spektroskopi
+KI-S1,Kimia - Semester 1,KI103,Kimia Analitik
+KI-S1,Kimia - Semester 1,KI104,Kimia Anorganik
+ST-S5,Statistika - Semester 5,ST102,Analisis Data Kategorik
+ST-S5,Statistika - Semester 5,ST101,Deret Waktu
+ST-S5,Statistika - Semester 5,ST104,Analisis Regresi
+ST-S5,Statistika - Semester 5,ST103,Komputasi Statistik
+FI-S7,Fisika - Semester 7,FI103,Optika
+FI-S7,Fisika - Semester 7,FI101,Mekanika
+FI-S7,Fisika - Semester 7,FI104,Fisika Modern
+FI-S7,Fisika - Semester 7,FI102,Fisika Zat Padat
+IF-S5,Teknik Informatika - Semester 5,IF101,Pengolahan Citra Digital
+IF-S5,Teknik Informatika - Semester 5,IF103,Pengantar Data Science
+IF-S5,Teknik Informatika - Semester 5,IF102,Interaksi Manusia dan Komputer

@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+KI101,Kimia Material,Kimia,D004,"Andi Maharani, M.Si.",2,22,2
+KI102,Kimia Polimer,Kimia,D004,"Andi Maharani, M.Si.",2,26,2
+ST101,Probabilitas,Statistika,D005,"Rudi Rahayu, Ph.D.",3,46,3
+IF101,Machine Learning,Teknik Informatika,D008,"Dr. Yusuf Wijaya, Ph.D.",4,32,3
+ST102,Komputasi Statistik,Statistika,D003,"Dr. Putri Setiawan, M.Stat.",3,61,3
+IF102,Pemrograman Web,Teknik Informatika,D006,"Dr. Hadi Kusuma, Ph.D.",2,26,1
+KI103,Kimia Anorganik,Kimia,D001,"Dr. Nina Purnama, Ph.D.",3,28,3
+MKU101,Metodologi Penelitian,Mata Kuliah Umum,D001,"Dr. Nina Purnama, Ph.D.",3,25,3
+KI104,Kimia Fisika,Kimia,D002,"Hendra Handoko, M.Si.",4,34,4
+MA101,Kalkulus II,Matematika,D007,"Prof. Dr. Siti Utami, M.Kom.",7,28,5
+MA102,Aljabar Abstrak,Matematika,D002,"Hendra Handoko, M.Si.",6,30,4
+MKU102,Pendidikan Agama,Mata Kuliah Umum,D010,"Prof. Dr. Ayu Wibowo, M.Pd.",3,66,3
+SI101,Manajemen Proyek TI,Sistem Informasi,D009,"Dimas Lestari, Ph.D.",4,74,4
+ST103,Statistika Bayesian,Statistika,D006,"Dr. Hadi Kusuma, Ph.D.",7,31,5
+SI102,Basis Data Lanjut,Sistem Informasi,D009,"Dimas Lestari, Ph.D.",5,24,5
+SI103,Pemodelan Proses Bisnis,Sistem Informasi,D005,"Rudi Rahayu, Ph.D.",4,68,3
+ST104,Analisis Multivariat,Statistika,D003,"Dr. Putri Setiawan, M.Stat.",4,36,4
+MA103,Kalkulus I,Matematika,D011,"Eko Maharani, M.Si.",4,30,3
+SI104,Sistem Informasi Manajemen,Sistem Informasi,D008,"Dr. Yusuf Wijaya, Ph.D.",2,21,2
+IF103,Rekayasa Perangkat Lunak,Teknik Informatika,D007,"Prof. Dr. Siti Utami, M.Kom.",3,50,3

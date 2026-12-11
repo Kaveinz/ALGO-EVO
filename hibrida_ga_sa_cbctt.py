@@ -18,6 +18,9 @@ Perbaikan utama dibanding notebook:
      benar-benar terpakai).
   4. Neighbourhood N2 (tukar) tidak lagi menukar dua kuliah dari course yang sama.
   5. Tidak memakai `display()` (jalan di luar Colab). Grafik disimpan sebagai PNG.
+  6. Batasan soft data dummy dibuat bertekanan (kapasitas ruang, minimum hari, dsb.)
+     agar soft cost non-trivial dan menyebar, bukan ~0-2. Kerapatan diatur via
+     TIGHTNESS (longgar/sedang/rapat).
 
 Cara pakai:
     python hibrida_ga_sa_cbctt.py --mode demo        # cepat (Small saja)
@@ -61,7 +64,7 @@ warnings.filterwarnings("ignore", message="All-NaN slice encountered")
 # KONFIGURASI
 # ============================================================================
 
-GENERATOR_VERSION = "3.0.0"          # naikkan bila generator berubah -> data regenerasi
+GENERATOR_VERSION = "3.2.0"          # naikkan bila generator berubah -> data regenerasi
 BASE_SEED = 2026
 
 MODES = {
@@ -101,12 +104,20 @@ SCENARIOS = {
 # Hasil tuning (diisi oleh --tuning). Struktur: {"ga": {...}, "sa": {...}, "hybrid": {...}}
 TUNED = {"ga": {}, "sa": {}, "hybrid": {}}
 
-# Tingkat kerapatan konflik data dummy. Dipakai sebagai SATU-SATUNYA setelan
-# kerapatan (menggantikan tumpukan generator lama).
+# Kerapatan/realisme data dummy (satu-satunya setelan kerapatan).
+#   unav_frac   : porsi periode non-jadwal-tersembunyi yang dinyatakan tidak tersedia
+#   teacher_max : maksimum course per dosen (semakin besar -> konflik makin padat)
+#   curr_min/max: ukuran kurikulum (jumlah course per kurikulum)
+#   reuse       : boleh 1 course masuk beberapa kurikulum (seperti data nyata)
+#   cap_lo/cap_hi: rentang kapasitas ruang  -> makin kecil, batasan S1 (kapasitas) makin ketat
+#   students_hi : ukuran kelas maksimum     -> makin besar, S1 makin berat/menyebar
 TIGHTNESS = {
-    "longgar": dict(unav_frac=0.15, teacher_max=2, curr_min=3, curr_max=4, reuse=False),
-    "sedang":  dict(unav_frac=0.30, teacher_max=3, curr_min=4, curr_max=5, reuse=True),
-    "rapat":   dict(unav_frac=0.45, teacher_max=4, curr_min=4, curr_max=6, reuse=True),
+    "longgar": dict(unav_frac=0.15, teacher_max=2, curr_min=3, curr_max=4, reuse=False,
+                    cap_lo=35, cap_hi=85, students_hi=75),
+    "sedang":  dict(unav_frac=0.30, teacher_max=3, curr_min=4, curr_max=5, reuse=True,
+                    cap_lo=28, cap_hi=80, students_hi=82),
+    "rapat":   dict(unav_frac=0.45, teacher_max=4, curr_min=4, curr_max=6, reuse=True,
+                    cap_lo=28, cap_hi=82, students_hi=84),
 }
 DEFAULT_TIGHTNESS = "rapat"
 
@@ -299,11 +310,13 @@ def generate_instance(name, n_courses, n_rooms, spd, n_curricula, util, seed, da
     else:
         raise RuntimeError("Gagal membangkitkan jadwal tersembunyi; turunkan utilisasi.")
 
-    # --- 2. course dan ruang ---
-    m_c = [int(rng.integers(max(1, l // 2), min(l, days) + 1)) for l in l_c]
-    n_c = [int(rng.integers(15, 61)) for _ in range(n_courses)]
-    cap = [int(x) for x in rng.choice([40, 50, 60, 80], size=n_rooms)]
-    cap[int(rng.integers(n_rooms))] = max(max(cap), max(n_c))   # minimal satu ruang muat course terbesar
+    # --- 2. course dan ruang (lebih realistis: S1 & S2 bertekanan) ---
+    # m_c: kuliah diusahakan tersebar di banyak hari (minimum working days ketat)
+    m_c = [int(min(l, days) if rng.random() < 0.7 else max(1, min(l, days) - 1)) for l in l_c]
+    # kapasitas ruang bertingkat; ukuran kelas bervariasi sehingga banyak yang hanya muat di ruang besar
+    cap = sorted(int(x) for x in rng.integers(tp["cap_lo"], tp["cap_hi"] + 1, size=n_rooms))
+    n_c = [int(rng.integers(20, tp["students_hi"] + 1)) for _ in range(n_courses)]
+    cap[-1] = max(cap[-1], max(n_c))     # ruang terbesar selalu memuat kelas terbesar
 
     # --- 3. kurikulum: anggota harus periodenya saling lepas (agar jadwal
     #        tersembunyi tetap feasible) dan ukuran dibatasi curr_min/curr_max ---
@@ -429,6 +442,8 @@ def verify_instance(inst):
     free_cells = inst.P * inst.R - inst.L
     return dict(instance=inst.name, **{k: v for k, v in inst.summary().items() if k != "instance"},
                 free_cells=free_cells, avg_lectures=round(float(np.mean(inst.l_c)), 2),
+                S1cap=inst.S_bounds["S1"], S2days=inst.S_bounds["S2"],
+                S3comp=inst.S_bounds["S3"], S4stab=inst.S_bounds["S4"],
                 hidden_S=st.S, konflik_per_course=round(float(np.mean([len(x) for x in inst.conf_list])), 1),
                 kurikulum_per_course=round(float(np.mean([len(inst.curr_of[c]) for c in range(C)])), 2),
                 tidak_tersedia_pct=round(float(inst.unav.mean() * 100), 1),
@@ -1258,13 +1273,14 @@ def make_plots(df, summary, traces, sols, sa_infos, insts, outdir, c_budget):
 
 def prepare_data(data_dir, tightness, sizes, export=True):
     """SELALU bangkitkan ulang data dari kode terbaru (satu-satunya sumber).
-    Stempel versi generator ditulis ke manifest.json."""
-    if os.path.isdir(data_dir):
-        shutil.rmtree(data_dir, ignore_errors=True)
+    Stempel versi generator ditulis ke manifest.json. Folder hanya dihapus/ditulis
+    ketika `export=True` (jangan menghapus data lama saat --no-export)."""
     test, tune = build_dataset(tightness)
     utils = {int(round(u * 100)) for u in UTILS}
     insts = [i for i in test if i.name.split("-")[0] in sizes and int(i.name.split("-")[-1]) in utils]
     if export:
+        if os.path.isdir(data_dir):
+            shutil.rmtree(data_dir, ignore_errors=True)
         for i in test + tune:
             export_csv(i, os.path.join(data_dir, tightness, i.name))
         os.makedirs(os.path.join(data_dir, tightness), exist_ok=True)

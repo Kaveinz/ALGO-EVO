@@ -1,0 +1,42 @@
+curriculum_id,curriculum_name,course_id,course_name
+BI-S1,Biologi - Semester 1,MD109,Kimia Dasar
+BI-S1,Biologi - Semester 1,MD107,Logika dan Himpunan
+BI-S1,Biologi - Semester 1,MD101,Pengantar Teknologi Informasi
+BI-S1,Biologi - Semester 1,BI101,Mikrobiologi
+BI-S1,Biologi - Semester 1,MD105,Ilmu Pengetahuan Alam Dasar
+BI-S1,Biologi - Semester 1,MD106,Matematika Dasar
+KI-S5,Kimia - Semester 5,KI103,Kimia Organik
+KI-S5,Kimia - Semester 5,KI102,Kimia Material
+KI-S5,Kimia - Semester 5,KI104,Kimia Analitik
+KI-S5,Kimia - Semester 5,MD102,Statistika Dasar
+KI-S5,Kimia - Semester 5,KI101,Elektrokimia
+IF-S7,Teknik Informatika - Semester 7,MD111,Biologi Dasar Lanjut
+IF-S7,Teknik Informatika - Semester 7,IF102,Algoritma dan Pemrograman
+IF-S7,Teknik Informatika - Semester 7,MD108,Biologi Dasar
+IF-S7,Teknik Informatika - Semester 7,MD103,Fisika Dasar
+IF-S7,Teknik Informatika - Semester 7,IF103,Rekayasa Perangkat Lunak
+IF-S7,Teknik Informatika - Semester 7,IF101,Pemrograman Web
+SI-S7,Sistem Informasi - Semester 7,SI103,Pemodelan Proses Bisnis
+SI-S7,Sistem Informasi - Semester 7,SI102,Visualisasi Data
+SI-S7,Sistem Informasi - Semester 7,SI104,Tata Kelola TI
+SI-S7,Sistem Informasi - Semester 7,SI101,E-Commerce
+SI-S7,Sistem Informasi - Semester 7,SI105,Enterprise Resource Planning
+SI-S7,Sistem Informasi - Semester 7,MD102,Statistika Dasar
+FI-S7,Fisika - Semester 7,FI101,Mekanika
+FI-S7,Fisika - Semester 7,FI102,Fisika Inti
+FI-S7,Fisika - Semester 7,MD104,Algoritma Dasar
+FI-S7,Fisika - Semester 7,MD110,Bahasa Inggris
+FI-S7,Fisika - Semester 7,FI103,Optika
+FI-S7,Fisika - Semester 7,FI104,Fisika Zat Padat
+ST-S1,Statistika - Semester 1,ST101,Statistika Matematika
+ST-S1,Statistika - Semester 1,MD109,Kimia Dasar
+ST-S1,Statistika - Semester 1,MD101,Pengantar Teknologi Informasi
+ST-S1,Statistika - Semester 1,MD105,Ilmu Pengetahuan Alam Dasar
+ST-S1,Statistika - Semester 1,MD110,Bahasa Inggris
+ST-S1,Statistika - Semester 1,MD106,Matematika Dasar
+MA-S5,Matematika - Semester 5,MA101,Pemodelan Matematika
+MA-S5,Matematika - Semester 5,MD111,Biologi Dasar Lanjut
+MA-S5,Matematika - Semester 5,MD107,Logika dan Himpunan
+MA-S5,Matematika - Semester 5,MD108,Biologi Dasar
+MA-S5,Matematika - Semester 5,MD103,Fisika Dasar
+MA-S5,Matematika - Semester 5,MD104,Algoritma Dasar

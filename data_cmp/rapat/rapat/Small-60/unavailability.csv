@@ -1,0 +1,75 @@
+course_id,course_name,day,day_name,period,time
+SI101,Basis Data Lanjut,1,Selasa,1,09:20-11:00
+SI101,Basis Data Lanjut,1,Selasa,3,13:00-14:40
+SI101,Basis Data Lanjut,2,Rabu,3,13:00-14:40
+SI101,Basis Data Lanjut,3,Kamis,1,09:20-11:00
+SI101,Basis Data Lanjut,4,Jumat,0,07:30-09:10
+SI101,Basis Data Lanjut,4,Jumat,1,09:20-11:00
+SI101,Basis Data Lanjut,4,Jumat,3,13:00-14:40
+ST101,Deret Waktu,0,Senin,0,07:30-09:10
+ST101,Deret Waktu,0,Senin,1,09:20-11:00
+ST101,Deret Waktu,0,Senin,3,13:00-14:40
+ST101,Deret Waktu,1,Selasa,1,09:20-11:00
+ST101,Deret Waktu,4,Jumat,0,07:30-09:10
+ST101,Deret Waktu,4,Jumat,1,09:20-11:00
+ST101,Deret Waktu,4,Jumat,3,13:00-14:40
+SI102,Sistem Informasi Manajemen,0,Senin,0,07:30-09:10
+SI102,Sistem Informasi Manajemen,1,Selasa,0,07:30-09:10
+SI102,Sistem Informasi Manajemen,1,Selasa,2,11:10-12:50
+SI102,Sistem Informasi Manajemen,2,Rabu,1,09:20-11:00
+SI102,Sistem Informasi Manajemen,2,Rabu,3,13:00-14:40
+SI102,Sistem Informasi Manajemen,3,Kamis,1,09:20-11:00
+SI102,Sistem Informasi Manajemen,4,Jumat,0,07:30-09:10
+SI102,Sistem Informasi Manajemen,4,Jumat,1,09:20-11:00
+SI103,Tata Kelola TI,0,Senin,1,09:20-11:00
+SI103,Tata Kelola TI,0,Senin,3,13:00-14:40
+SI103,Tata Kelola TI,1,Selasa,3,13:00-14:40
+SI103,Tata Kelola TI,2,Rabu,3,13:00-14:40
+SI103,Tata Kelola TI,3,Kamis,1,09:20-11:00
+SI103,Tata Kelola TI,3,Kamis,3,13:00-14:40
+SI103,Tata Kelola TI,4,Jumat,0,07:30-09:10
+MKU101,Pendidikan Pancasila,0,Senin,0,07:30-09:10
+MKU101,Pendidikan Pancasila,1,Selasa,0,07:30-09:10
+MKU101,Pendidikan Pancasila,1,Selasa,1,09:20-11:00
+MKU101,Pendidikan Pancasila,2,Rabu,2,11:10-12:50
+MKU101,Pendidikan Pancasila,3,Kamis,2,11:10-12:50
+MKU101,Pendidikan Pancasila,4,Jumat,1,09:20-11:00
+MKU101,Pendidikan Pancasila,4,Jumat,2,11:10-12:50
+MKU101,Pendidikan Pancasila,4,Jumat,3,13:00-14:40
+FI101,Fisika Inti,0,Senin,0,07:30-09:10
+FI101,Fisika Inti,0,Senin,2,11:10-12:50
+FI101,Fisika Inti,1,Selasa,0,07:30-09:10
+FI101,Fisika Inti,1,Selasa,2,11:10-12:50
+FI101,Fisika Inti,2,Rabu,0,07:30-09:10
+FI101,Fisika Inti,2,Rabu,3,13:00-14:40
+FI101,Fisika Inti,4,Jumat,0,07:30-09:10
+FI101,Fisika Inti,4,Jumat,1,09:20-11:00
+FI102,Fisika Kuantum,0,Senin,3,13:00-14:40
+FI102,Fisika Kuantum,1,Selasa,0,07:30-09:10
+FI102,Fisika Kuantum,1,Selasa,3,13:00-14:40
+FI102,Fisika Kuantum,2,Rabu,1,09:20-11:00
+FI102,Fisika Kuantum,3,Kamis,1,09:20-11:00
+FI102,Fisika Kuantum,3,Kamis,3,13:00-14:40
+FI102,Fisika Kuantum,4,Jumat,0,07:30-09:10
+ST102,Komputasi Statistik,0,Senin,2,11:10-12:50
+ST102,Komputasi Statistik,1,Selasa,0,07:30-09:10
+ST102,Komputasi Statistik,1,Selasa,3,13:00-14:40
+ST102,Komputasi Statistik,2,Rabu,1,09:20-11:00
+ST102,Komputasi Statistik,3,Kamis,0,07:30-09:10
+ST102,Komputasi Statistik,3,Kamis,1,09:20-11:00
+ST102,Komputasi Statistik,4,Jumat,2,11:10-12:50
+FI103,Termodinamika,0,Senin,0,07:30-09:10
+FI103,Termodinamika,2,Rabu,1,09:20-11:00
+FI103,Termodinamika,3,Kamis,0,07:30-09:10
+FI103,Termodinamika,3,Kamis,1,09:20-11:00
+FI103,Termodinamika,3,Kamis,2,11:10-12:50
+FI103,Termodinamika,4,Jumat,0,07:30-09:10
+FI103,Termodinamika,4,Jumat,3,13:00-14:40
+MD101,Ilmu Pengetahuan Alam Dasar,0,Senin,1,09:20-11:00
+MD101,Ilmu Pengetahuan Alam Dasar,0,Senin,3,13:00-14:40
+MD101,Ilmu Pengetahuan Alam Dasar,1,Selasa,0,07:30-09:10
+MD101,Ilmu Pengetahuan Alam Dasar,2,Rabu,2,11:10-12:50
+MD101,Ilmu Pengetahuan Alam Dasar,3,Kamis,1,09:20-11:00
+MD101,Ilmu Pengetahuan Alam Dasar,3,Kamis,3,13:00-14:40
+MD101,Ilmu Pengetahuan Alam Dasar,4,Jumat,2,11:10-12:50
+MD101,Ilmu Pengetahuan Alam Dasar,4,Jumat,3,13:00-14:40

@@ -1,0 +1,46 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+KI101,Kimia Organik,"Andi Santoso, M.Si.",Kamis,09:20-11:00,Ruang A103
+KI101,Kimia Organik,"Andi Santoso, M.Si.",Rabu,13:00-14:40,Ruang A103
+KI101,Kimia Organik,"Andi Santoso, M.Si.",Jumat,07:30-09:10,Ruang A101
+KI101,Kimia Organik,"Andi Santoso, M.Si.",Jumat,13:00-14:40,Ruang A103
+KI101,Kimia Organik,"Andi Santoso, M.Si.",Selasa,07:30-09:10,Ruang A102
+KI101,Kimia Organik,"Andi Santoso, M.Si.",Senin,09:20-11:00,Ruang A103
+MKU101,Pendidikan Agama,"Dr. Sri Kusuma, Ph.D.",Kamis,07:30-09:10,Ruang A102
+MKU101,Pendidikan Agama,"Dr. Sri Kusuma, Ph.D.",Jumat,07:30-09:10,Ruang A102
+MKU101,Pendidikan Agama,"Dr. Sri Kusuma, Ph.D.",Jumat,09:20-11:00,Ruang A102
+MKU101,Pendidikan Agama,"Dr. Sri Kusuma, Ph.D.",Rabu,11:10-12:50,Ruang A102
+MKU101,Pendidikan Agama,"Dr. Sri Kusuma, Ph.D.",Kamis,13:00-14:40,Ruang A102
+MKU102,Penulisan Ilmiah,"Dr. Sri Kusuma, Ph.D.",Senin,13:00-14:40,Ruang A103
+MKU102,Penulisan Ilmiah,"Dr. Sri Kusuma, Ph.D.",Kamis,11:10-12:50,Ruang A101
+MKU102,Penulisan Ilmiah,"Dr. Sri Kusuma, Ph.D.",Jumat,11:10-12:50,Ruang A101
+MKU102,Penulisan Ilmiah,"Dr. Sri Kusuma, Ph.D.",Kamis,09:20-11:00,Ruang A102
+FI101,Fisika Zat Padat,"Dr. Eko Nugroho, M.Si.",Selasa,07:30-09:10,Ruang A103
+FI101,Fisika Zat Padat,"Dr. Eko Nugroho, M.Si.",Senin,07:30-09:10,Ruang A101
+FI101,Fisika Zat Padat,"Dr. Eko Nugroho, M.Si.",Selasa,11:10-12:50,Ruang A103
+FI101,Fisika Zat Padat,"Dr. Eko Nugroho, M.Si.",Rabu,09:20-11:00,Ruang A103
+IF101,Pemrograman Web,"Dr. Rudi Setiawan, Ph.D.",Senin,09:20-11:00,Ruang A101
+IF101,Pemrograman Web,"Dr. Rudi Setiawan, Ph.D.",Rabu,13:00-14:40,Ruang A102
+IF101,Pemrograman Web,"Dr. Rudi Setiawan, Ph.D.",Jumat,11:10-12:50,Ruang A103
+IF101,Pemrograman Web,"Dr. Rudi Setiawan, Ph.D.",Rabu,07:30-09:10,Ruang A103
+IF101,Pemrograman Web,"Dr. Rudi Setiawan, Ph.D.",Rabu,11:10-12:50,Ruang A101
+IF102,Struktur Data,"Dr. Rudi Setiawan, Ph.D.",Selasa,13:00-14:40,Ruang A101
+IF102,Struktur Data,"Dr. Rudi Setiawan, Ph.D.",Selasa,11:10-12:50,Ruang A102
+IF102,Struktur Data,"Dr. Rudi Setiawan, Ph.D.",Jumat,07:30-09:10,Ruang A103
+IF102,Struktur Data,"Dr. Rudi Setiawan, Ph.D.",Senin,13:00-14:40,Ruang A101
+IF102,Struktur Data,"Dr. Rudi Setiawan, Ph.D.",Jumat,09:20-11:00,Ruang A101
+FI102,Mekanika,"Dr. Eko Nugroho, M.Si.",Kamis,07:30-09:10,Ruang A101
+FI102,Mekanika,"Dr. Eko Nugroho, M.Si.",Senin,13:00-14:40,Ruang A102
+FI102,Mekanika,"Dr. Eko Nugroho, M.Si.",Rabu,13:00-14:40,Ruang A101
+FI102,Mekanika,"Dr. Eko Nugroho, M.Si.",Jumat,13:00-14:40,Ruang A102
+FI102,Mekanika,"Dr. Eko Nugroho, M.Si.",Senin,11:10-12:50,Ruang A103
+FI102,Mekanika,"Dr. Eko Nugroho, M.Si.",Kamis,09:20-11:00,Ruang A101
+IF103,Sistem Operasi,"Dr. Sri Kusuma, Ph.D.",Selasa,07:30-09:10,Ruang A101
+IF103,Sistem Operasi,"Dr. Sri Kusuma, Ph.D.",Selasa,09:20-11:00,Ruang A103
+IF103,Sistem Operasi,"Dr. Sri Kusuma, Ph.D.",Senin,11:10-12:50,Ruang A102
+IF103,Sistem Operasi,"Dr. Sri Kusuma, Ph.D.",Jumat,13:00-14:40,Ruang A101
+IF103,Sistem Operasi,"Dr. Sri Kusuma, Ph.D.",Rabu,09:20-11:00,Ruang A101
+MD101,Ilmu Pengetahuan Alam Dasar,"Andi Santoso, M.Si.",Kamis,11:10-12:50,Ruang A103
+MD101,Ilmu Pengetahuan Alam Dasar,"Andi Santoso, M.Si.",Rabu,07:30-09:10,Ruang A102
+KI102,Kimia Polimer,"Andi Santoso, M.Si.",Jumat,09:20-11:00,Ruang A103
+KI102,Kimia Polimer,"Andi Santoso, M.Si.",Rabu,11:10-12:50,Ruang A103
+KI102,Kimia Polimer,"Andi Santoso, M.Si.",Senin,11:10-12:50,Ruang A101

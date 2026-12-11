@@ -1,0 +1,25 @@
+course_id,course_name,day,day_name,period,time
+IF101,Basis Data,1,Selasa,1,09:20-11:00
+IF101,Basis Data,2,Rabu,0,07:30-09:10
+MA101,Analisis Real,4,Jumat,2,11:10-12:50
+MA101,Analisis Real,4,Jumat,3,13:00-14:40
+IF102,Sistem Operasi,2,Rabu,1,09:20-11:00
+IF102,Sistem Operasi,3,Kamis,1,09:20-11:00
+IF102,Sistem Operasi,4,Jumat,2,11:10-12:50
+IF103,Interaksi Manusia dan Komputer,1,Selasa,2,11:10-12:50
+IF103,Interaksi Manusia dan Komputer,2,Rabu,1,09:20-11:00
+MKU101,Pendidikan Agama,3,Kamis,0,07:30-09:10
+MKU101,Pendidikan Agama,3,Kamis,1,09:20-11:00
+MKU101,Pendidikan Agama,4,Jumat,2,11:10-12:50
+BI101,Genetika,1,Selasa,1,09:20-11:00
+BI101,Genetika,2,Rabu,3,13:00-14:40
+BI101,Genetika,3,Kamis,0,07:30-09:10
+BI102,Biokimia,1,Selasa,3,13:00-14:40
+BI102,Biokimia,2,Rabu,0,07:30-09:10
+MA102,Pemodelan Matematika,0,Senin,0,07:30-09:10
+MA102,Pemodelan Matematika,0,Senin,2,11:10-12:50
+BI103,Biologi Molekuler,2,Rabu,0,07:30-09:10
+BI103,Biologi Molekuler,4,Jumat,3,13:00-14:40
+MA103,Matematika Diskrit,0,Senin,0,07:30-09:10
+MA103,Matematika Diskrit,0,Senin,1,09:20-11:00
+MA103,Matematika Diskrit,0,Senin,3,13:00-14:40

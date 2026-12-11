@@ -1,20 +1,20 @@
 curriculum_id,curriculum_name,course_id,course_name
-KI-S1,Kimia - Semester 1,KI101,Elektrokimia
-KI-S1,Kimia - Semester 1,KI102,Biokimia Dasar
-KI-S1,Kimia - Semester 1,KI103,Kimia Analitik
-FI-S1,Fisika - Semester 1,FI102,Fisika Zat Padat
-FI-S1,Fisika - Semester 1,FI101,Elektromagnetika
-FI-S1,Fisika - Semester 1,MD101,Kimia Dasar
-SI-S1,Sistem Informasi - Semester 1,SI102,Sistem Informasi Manajemen
-SI-S1,Sistem Informasi - Semester 1,SI103,Enterprise Resource Planning
-SI-S1,Sistem Informasi - Semester 1,SI101,Business Intelligence
-SI-S1,Sistem Informasi - Semester 1,MD101,Kimia Dasar
-MA-S1,Matematika - Semester 1,MA103,Riset Operasi
-MA-S1,Matematika - Semester 1,MA102,Kalkulus I
-MA-S1,Matematika - Semester 1,MA101,Aljabar Linear
-MA-S1,Matematika - Semester 1,MD102,Pengantar Teknologi Informasi
-ST-S7,Statistika - Semester 7,ST102,Statistika Bayesian
-ST-S7,Statistika - Semester 7,ST104,Komputasi Statistik
-ST-S7,Statistika - Semester 7,ST101,Analisis Multivariat
-ST-S7,Statistika - Semester 7,ST103,Statistika Nonparametrik
-ST-S7,Statistika - Semester 7,MD102,Pengantar Teknologi Informasi
+MA-S3,Matematika - Semester 3,MA102,Teori Graf
+MA-S3,Matematika - Semester 3,MA101,Persamaan Diferensial
+MA-S3,Matematika - Semester 3,MD101,Kimia Dasar
+SI-S7,Sistem Informasi - Semester 7,SI101,Analisis dan Perancangan Sistem
+SI-S7,Sistem Informasi - Semester 7,SI102,Audit Sistem Informasi
+SI-S7,Sistem Informasi - Semester 7,SI103,Enterprise Resource Planning
+FI-S3,Fisika - Semester 3,FI102,Mekanika
+FI-S3,Fisika - Semester 3,FI103,Fisika Kuantum
+FI-S3,Fisika - Semester 3,FI101,Fisika Zat Padat
+FI-S3,Fisika - Semester 3,MD101,Kimia Dasar
+BI-S7,Biologi - Semester 7,BI103,Ekologi
+BI-S7,Biologi - Semester 7,BI102,Zoologi
+BI-S7,Biologi - Semester 7,BI101,Bioinformatika
+BI-S7,Biologi - Semester 7,MD102,Pengantar Teknologi Informasi
+KI-S5,Kimia - Semester 5,KI102,Kimia Organik
+KI-S5,Kimia - Semester 5,KI104,Kimia Fisika
+KI-S5,Kimia - Semester 5,KI101,Spektroskopi
+KI-S5,Kimia - Semester 5,KI103,Kimia Polimer
+KI-S5,Kimia - Semester 5,MD102,Pengantar Teknologi Informasi

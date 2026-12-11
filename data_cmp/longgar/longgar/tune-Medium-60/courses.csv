@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+KI101,Kimia Polimer,Kimia,D008,"Hendra Utami, M.Sc.",4,65,4
+IF101,Basis Data,Teknik Informatika,D006,"Dr. Hadi Kurniawan, M.Kom.",2,68,2
+IF102,Keamanan Informasi,Teknik Informatika,D006,"Dr. Hadi Kurniawan, M.Kom.",2,21,2
+BI101,Botani,Biologi,D010,"Dr. Ratna Hidayat, M.Si.",3,45,3
+MA101,Kalkulus II,Matematika,D004,"Dr. Eko Firmansyah, Ph.D.",2,65,2
+MA102,Aljabar Linear,Matematika,D005,"Joko Susanto, Ph.D.",2,21,2
+IF103,Komputasi Awan,Teknik Informatika,D009,"Dr. Bambang Santoso, M.Kom.",3,68,3
+BI102,Genetika,Biologi,D005,"Joko Susanto, Ph.D.",3,61,3
+BI103,Zoologi,Biologi,D010,"Dr. Ratna Hidayat, M.Si.",3,69,3
+BI104,Ekologi,Biologi,D003,"Putri Ramadhan, M.Si.",4,27,4
+SI101,Visualisasi Data,Sistem Informasi,D004,"Dr. Eko Firmansyah, Ph.D.",4,41,4
+MA103,Metode Numerik,Matematika,D002,"Fitri Maharani, M.T.",2,45,2
+MA104,Kalkulus I,Matematika,D001,"Dr. Maya Pratama, M.Si.",2,39,2
+SI102,Sistem Informasi Manajemen,Sistem Informasi,D001,"Dr. Maya Pratama, M.Si.",3,22,3
+KI102,Kimia Analitik,Kimia,D008,"Hendra Utami, M.Sc.",3,72,3
+KI103,Spektroskopi,Kimia,D003,"Putri Ramadhan, M.Si.",3,24,3
+SI103,Penambangan Data,Sistem Informasi,D007,"Indah Santoso, M.Kom.",6,34,5
+IF104,Struktur Data,Teknik Informatika,D002,"Fitri Maharani, M.T.",3,51,3
+SI104,Enterprise Resource Planning,Sistem Informasi,D007,"Indah Santoso, M.Kom.",3,66,3
+KI104,Elektrokimia,Kimia,D011,"Dr. Siti Wijaya, Ph.D.",3,27,2

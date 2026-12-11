@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+IF101,Basis Data,Teknik Informatika,D004,"Dr. Fajar Handoko, M.T.",4,54,3
+MA101,Analisis Real,Matematika,D001,"Prof. Dr. Maya Kusuma, M.P.",4,36,3
+IF102,Sistem Operasi,Teknik Informatika,D006,"Dr. Putri Kusuma, Ph.D.",2,28,2
+IF103,Interaksi Manusia dan Komputer,Teknik Informatika,D004,"Dr. Fajar Handoko, M.T.",5,25,5
+MKU101,Pendidikan Agama,Mata Kuliah Umum,D003,"Hadi Setiawan, Ph.D.",3,73,2
+BI101,Genetika,Biologi,D005,"Prof. Dr. Indah Saputra, M.P.",2,35,2
+BI102,Biokimia,Biologi,D001,"Prof. Dr. Maya Kusuma, M.P.",4,21,4
+MA102,Pemodelan Matematika,Matematika,D002,"Dr. Siti Kurniawan, M.Sc.",5,22,5
+BI103,Biologi Molekuler,Biologi,D003,"Hadi Setiawan, Ph.D.",4,36,3
+MA103,Matematika Diskrit,Matematika,D002,"Dr. Siti Kurniawan, M.Sc.",3,74,2

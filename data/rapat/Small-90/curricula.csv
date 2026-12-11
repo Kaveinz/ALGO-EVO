@@ -1,7 +1,7 @@
 curriculum_id,curriculum_name,course_id,course_name
-SI-S3,Sistem Informasi - Semester 3,SI102,Tata Kelola TI
-SI-S3,Sistem Informasi - Semester 3,SI101,Audit Sistem Informasi
-KI-S5,Kimia - Semester 5,KI101,Biokimia Dasar
-KI-S5,Kimia - Semester 5,KI102,Elektrokimia
-IF-S5,Teknik Informatika - Semester 5,IF101,Basis Data
-IF-S5,Teknik Informatika - Semester 5,IF102,Pengantar Data Science
+ST-S3,Statistika - Semester 3,ST102,Data Science
+ST-S3,Statistika - Semester 3,ST101,Statistika Nonparametrik
+IF-S1,Teknik Informatika - Semester 1,IF101,Machine Learning
+IF-S1,Teknik Informatika - Semester 1,IF102,Jaringan Komputer
+FI-S7,Fisika - Semester 7,FI102,Fisika Kuantum
+FI-S7,Fisika - Semester 7,FI101,Fisika Komputasi

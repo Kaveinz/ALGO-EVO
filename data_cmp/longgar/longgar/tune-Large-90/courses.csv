@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+SI101,Manajemen Proyek TI,Sistem Informasi,D012,"Dr. Indah Pratama, Ph.D.",6,63,4
+IF101,Struktur Data,Teknik Informatika,D012,"Dr. Indah Pratama, Ph.D.",2,58,2
+FI101,Fisika Inti,Fisika,D014,"Dr. Budi Handoko, Ph.D.",7,63,4
+MKU101,Seminar,Mata Kuliah Umum,D011,"Prof. Dr. Ahmad Lestari, M.Si.",2,49,1
+MA101,Aljabar Abstrak,Matematika,D009,"Dr. Wahyu Ramadhan, M.Si.",4,71,4
+ST101,Data Science,Statistika,D002,"Prof. Dr. Joko Santoso, Ph.D.",7,47,5
+IF102,Pemrograman Mobile,Teknik Informatika,D006,"Dr. Nina Santoso, M.T.",2,23,1
+IF103,Keamanan Informasi,Teknik Informatika,D005,"Dr. Siti Hidayat, Ph.D.",7,48,5
+IF104,Pengolahan Citra Digital,Teknik Informatika,D005,"Dr. Siti Hidayat, Ph.D.",5,59,5
+BI101,Fisiologi Tumbuhan,Biologi,D008,"Hendra Firmansyah, M.Si.",7,67,5
+BI102,Ekologi,Biologi,D003,"Hadi Saputra, Ph.D.",3,37,3
+FI102,Optika,Fisika,D008,"Hendra Firmansyah, M.Si.",5,33,5
+KI101,Kimia Material,Kimia,D016,"Dimas Nugroho, M.Si.",7,53,4
+MA102,Analisis Real,Matematika,D001,"Dr. Siti Santoso, M.Si.",4,59,4
+MA103,Persamaan Diferensial,Matematika,D003,"Hadi Saputra, Ph.D.",4,23,4
+MKU102,Bahasa Indonesia,Mata Kuliah Umum,D013,"Prof. Dr. Indah Saputra, Ph.D.",2,51,2
+FI103,Elektromagnetika,Fisika,D011,"Prof. Dr. Ahmad Lestari, M.Si.",5,38,5
+SI102,Sistem Informasi Manajemen,Sistem Informasi,D013,"Prof. Dr. Indah Saputra, Ph.D.",7,72,5
+ST102,Komputasi Statistik,Statistika,D002,"Prof. Dr. Joko Santoso, Ph.D.",5,28,5
+SI103,Business Intelligence,Sistem Informasi,D006,"Dr. Nina Santoso, M.T.",4,73,4
+SI104,Basis Data Lanjut,Sistem Informasi,D007,"Yusuf Hidayat, M.Kom.",3,70,3
+BI103,Bioinformatika,Biologi,D015,"Nina Kusuma, M.Si.",6,62,5
+MKU103,Pendidikan Agama,Mata Kuliah Umum,D010,"Dr. Eko Kusuma, M.Si.",4,45,4
+KI102,Kimia Fisika,Kimia,D004,"Bambang Kurniawan, M.P.",3,34,3
+KI103,Kimia Organik,Kimia,D010,"Dr. Eko Kusuma, M.Si.",3,34,2
+BI104,Biologi Molekuler,Biologi,D004,"Bambang Kurniawan, M.P.",6,30,4
+FI104,Termodinamika,Fisika,D014,"Dr. Budi Handoko, Ph.D.",3,75,3
+MKU104,Kewarganegaraan,Mata Kuliah Umum,D007,"Yusuf Hidayat, M.Kom.",4,67,4
+MA104,Kalkulus I,Matematika,D001,"Dr. Siti Santoso, M.Si.",3,48,2
+KI104,Spektroskopi,Kimia,D009,"Dr. Wahyu Ramadhan, M.Si.",5,30,5

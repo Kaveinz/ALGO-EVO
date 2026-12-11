@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MKU101,Etika Profesi,Mata Kuliah Umum,D004,"Dr. Tony Permata, M.Hum.",5,72,5
+ST101,Data Science,Statistika,D003,"Dr. Ahmad Lestari, Ph.D.",4,64,3
+IF101,Jaringan Komputer,Teknik Informatika,D001,"Prof. Dr. Bambang Nugroho, M.Kom.",6,36,4
+FI101,Fisika Komputasi,Fisika,D005,"Hadi Saputra, M.Si.",7,40,5
+MKU102,Kewirausahaan,Mata Kuliah Umum,D002,"Citra Lestari, M.Si.",4,71,3
+ST102,Analisis Regresi,Statistika,D003,"Dr. Ahmad Lestari, Ph.D.",5,74,5
+ST103,Probabilitas,Statistika,D006,"Tony Nugroho, M.Si.",7,58,5
+FI102,Optika,Fisika,D005,"Hadi Saputra, M.Si.",5,27,5
+MKU103,Pendidikan Agama,Mata Kuliah Umum,D004,"Dr. Tony Permata, M.Hum.",4,70,3
+IF102,Sistem Operasi,Teknik Informatika,D001,"Prof. Dr. Bambang Nugroho, M.Kom.",7,26,4

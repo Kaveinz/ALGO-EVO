@@ -1,0 +1,61 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+FI101,Fisika Kuantum,"Prof. Dr. Eko Saputra, M.Si.",Selasa,11:10-12:50,Ruang A101
+FI101,Fisika Kuantum,"Prof. Dr. Eko Saputra, M.Si.",Kamis,13:00-14:40,Ruang A104
+IF101,Komputasi Awan,"Nur Purnama, Ph.D.",Rabu,07:30-09:10,Ruang A102
+IF101,Komputasi Awan,"Nur Purnama, Ph.D.",Rabu,11:10-12:50,Ruang A101
+SI101,Audit Sistem Informasi,"Dr. Citra Handoko, M.Kom.",Senin,14:50-16:30,Ruang A101
+SI101,Audit Sistem Informasi,"Dr. Citra Handoko, M.Kom.",Selasa,13:00-14:40,Ruang A104
+IF102,Kecerdasan Buatan,"Prof. Dr. Nur Utami, M.Kom.",Senin,11:10-12:50,Ruang A101
+IF102,Kecerdasan Buatan,"Prof. Dr. Nur Utami, M.Kom.",Selasa,09:20-11:00,Ruang A101
+IF102,Kecerdasan Buatan,"Prof. Dr. Nur Utami, M.Kom.",Jumat,09:20-11:00,Ruang A104
+MA101,Analisis Real,"Dr. Rizki Nugroho, Ph.D.",Rabu,13:00-14:40,Ruang A102
+MA101,Analisis Real,"Dr. Rizki Nugroho, Ph.D.",Jumat,13:00-14:40,Ruang A103
+BI101,Botani,"Prof. Dr. Rudi Saputra, M.Si.",Senin,07:30-09:10,Ruang A104
+BI101,Botani,"Prof. Dr. Rudi Saputra, M.Si.",Selasa,13:00-14:40,Ruang A103
+BI101,Botani,"Prof. Dr. Rudi Saputra, M.Si.",Senin,13:00-14:40,Ruang A104
+BI101,Botani,"Prof. Dr. Rudi Saputra, M.Si.",Jumat,09:20-11:00,Ruang A103
+BI101,Botani,"Prof. Dr. Rudi Saputra, M.Si.",Selasa,11:10-12:50,Ruang A104
+BI101,Botani,"Prof. Dr. Rudi Saputra, M.Si.",Jumat,07:30-09:10,Ruang A101
+SI102,Sistem Informasi Manajemen,"Dr. Rizki Nugroho, Ph.D.",Senin,13:00-14:40,Ruang A102
+SI102,Sistem Informasi Manajemen,"Dr. Rizki Nugroho, Ph.D.",Kamis,07:30-09:10,Ruang A103
+SI102,Sistem Informasi Manajemen,"Dr. Rizki Nugroho, Ph.D.",Jumat,09:20-11:00,Ruang A101
+SI102,Sistem Informasi Manajemen,"Dr. Rizki Nugroho, Ph.D.",Senin,11:10-12:50,Ruang A103
+IF103,Struktur Data,"Siti Wibowo, M.T.",Kamis,14:50-16:30,Ruang A102
+IF103,Struktur Data,"Siti Wibowo, M.T.",Selasa,07:30-09:10,Ruang A103
+IF103,Struktur Data,"Siti Wibowo, M.T.",Senin,13:00-14:40,Ruang A101
+IF103,Struktur Data,"Siti Wibowo, M.T.",Kamis,07:30-09:10,Ruang A102
+IF103,Struktur Data,"Siti Wibowo, M.T.",Jumat,13:00-14:40,Ruang A101
+BI102,Bioinformatika,"Prof. Dr. Ratna Kurniawan, Ph.D.",Senin,14:50-16:30,Ruang A102
+BI102,Bioinformatika,"Prof. Dr. Ratna Kurniawan, Ph.D.",Rabu,09:20-11:00,Ruang A102
+BI102,Bioinformatika,"Prof. Dr. Ratna Kurniawan, Ph.D.",Kamis,13:00-14:40,Ruang A103
+FI102,Fisika Komputasi,"Prof. Dr. Ratna Kurniawan, Ph.D.",Kamis,07:30-09:10,Ruang A101
+FI102,Fisika Komputasi,"Prof. Dr. Ratna Kurniawan, Ph.D.",Jumat,07:30-09:10,Ruang A102
+FI102,Fisika Komputasi,"Prof. Dr. Ratna Kurniawan, Ph.D.",Kamis,09:20-11:00,Ruang A101
+FI102,Fisika Komputasi,"Prof. Dr. Ratna Kurniawan, Ph.D.",Selasa,09:20-11:00,Ruang A103
+SI103,Visualisasi Data,"Dr. Citra Handoko, M.Kom.",Kamis,11:10-12:50,Ruang A102
+SI103,Visualisasi Data,"Dr. Citra Handoko, M.Kom.",Kamis,13:00-14:40,Ruang A101
+FI103,Gelombang,"Dr. Rizki Wibowo, Ph.D.",Rabu,14:50-16:30,Ruang A104
+FI103,Gelombang,"Dr. Rizki Wibowo, Ph.D.",Kamis,11:10-12:50,Ruang A104
+BI103,Genetika,"Prof. Dr. Rudi Saputra, M.Si.",Kamis,09:20-11:00,Ruang A102
+BI103,Genetika,"Prof. Dr. Rudi Saputra, M.Si.",Rabu,11:10-12:50,Ruang A103
+IF104,Rekayasa Perangkat Lunak,"Siti Wibowo, M.T.",Selasa,14:50-16:30,Ruang A104
+IF104,Rekayasa Perangkat Lunak,"Siti Wibowo, M.T.",Rabu,09:20-11:00,Ruang A103
+IF104,Rekayasa Perangkat Lunak,"Siti Wibowo, M.T.",Jumat,14:50-16:30,Ruang A104
+MA102,Riset Operasi,"Prof. Dr. Eko Saputra, M.Si.",Selasa,13:00-14:40,Ruang A102
+MA102,Riset Operasi,"Prof. Dr. Eko Saputra, M.Si.",Kamis,14:50-16:30,Ruang A104
+MA102,Riset Operasi,"Prof. Dr. Eko Saputra, M.Si.",Kamis,11:10-12:50,Ruang A101
+MA103,Aljabar Abstrak,"Prof. Dr. Nur Utami, M.Kom.",Jumat,11:10-12:50,Ruang A102
+MA103,Aljabar Abstrak,"Prof. Dr. Nur Utami, M.Kom.",Senin,13:00-14:40,Ruang A103
+MA103,Aljabar Abstrak,"Prof. Dr. Nur Utami, M.Kom.",Selasa,07:30-09:10,Ruang A104
+FI104,Termodinamika,"Dr. Rizki Wibowo, Ph.D.",Rabu,09:20-11:00,Ruang A101
+FI104,Termodinamika,"Dr. Rizki Wibowo, Ph.D.",Senin,07:30-09:10,Ruang A102
+MA104,Aljabar Linear,"Tony Wibowo, Ph.D.",Jumat,07:30-09:10,Ruang A104
+MA104,Aljabar Linear,"Tony Wibowo, Ph.D.",Kamis,07:30-09:10,Ruang A104
+MA104,Aljabar Linear,"Tony Wibowo, Ph.D.",Senin,07:30-09:10,Ruang A101
+MA104,Aljabar Linear,"Tony Wibowo, Ph.D.",Selasa,14:50-16:30,Ruang A101
+SI104,Analisis dan Perancangan Sistem,"Nur Purnama, Ph.D.",Kamis,14:50-16:30,Ruang A101
+SI104,Analisis dan Perancangan Sistem,"Nur Purnama, Ph.D.",Rabu,13:00-14:40,Ruang A101
+SI104,Analisis dan Perancangan Sistem,"Nur Purnama, Ph.D.",Senin,09:20-11:00,Ruang A101
+BI104,Ekologi,"Tony Wibowo, Ph.D.",Rabu,07:30-09:10,Ruang A101
+BI104,Ekologi,"Tony Wibowo, Ph.D.",Selasa,09:20-11:00,Ruang A102
+BI104,Ekologi,"Tony Wibowo, Ph.D.",Rabu,13:00-14:40,Ruang A104

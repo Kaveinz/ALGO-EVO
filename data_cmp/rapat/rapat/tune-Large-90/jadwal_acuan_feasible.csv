@@ -1,0 +1,136 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+BI101,Zoologi,"Prof. Dr. Ahmad Purnama, M.Si.",Jumat,09:20-11:00,Ruang B101
+BI101,Zoologi,"Prof. Dr. Ahmad Purnama, M.Si.",Kamis,16:40-18:20,Ruang B101
+BI101,Zoologi,"Prof. Dr. Ahmad Purnama, M.Si.",Senin,16:40-18:20,Ruang A103
+BI101,Zoologi,"Prof. Dr. Ahmad Purnama, M.Si.",Selasa,16:40-18:20,Ruang A101
+BI101,Zoologi,"Prof. Dr. Ahmad Purnama, M.Si.",Rabu,07:30-09:10,Ruang B101
+BI101,Zoologi,"Prof. Dr. Ahmad Purnama, M.Si.",Jumat,16:40-18:20,Ruang A103
+MD101,Matematika Dasar,"Hendra Setiawan, M.Si.",Kamis,13:00-14:40,Ruang A104
+MD101,Matematika Dasar,"Hendra Setiawan, M.Si.",Senin,14:50-16:30,Ruang B101
+SI101,Audit Sistem Informasi,"Ahmad Kurniawan, M.Kom.",Rabu,11:10-12:50,Ruang A101
+SI101,Audit Sistem Informasi,"Ahmad Kurniawan, M.Kom.",Jumat,11:10-12:50,Ruang A102
+SI101,Audit Sistem Informasi,"Ahmad Kurniawan, M.Kom.",Rabu,14:50-16:30,Ruang B101
+SI101,Audit Sistem Informasi,"Ahmad Kurniawan, M.Kom.",Senin,16:40-18:20,Ruang A104
+SI101,Audit Sistem Informasi,"Ahmad Kurniawan, M.Kom.",Kamis,16:40-18:20,Ruang A104
+SI101,Audit Sistem Informasi,"Ahmad Kurniawan, M.Kom.",Senin,14:50-16:30,Ruang A104
+SI101,Audit Sistem Informasi,"Ahmad Kurniawan, M.Kom.",Senin,09:20-11:00,Ruang A101
+FI101,Termodinamika,"Hendra Setiawan, M.Si.",Jumat,13:00-14:40,Ruang A104
+FI101,Termodinamika,"Hendra Setiawan, M.Si.",Selasa,13:00-14:40,Ruang A101
+IF101,Pemrograman Web,"Dewi Wibowo, M.T.",Kamis,07:30-09:10,Ruang B101
+IF101,Pemrograman Web,"Dewi Wibowo, M.T.",Selasa,13:00-14:40,Ruang A104
+IF101,Pemrograman Web,"Dewi Wibowo, M.T.",Jumat,07:30-09:10,Ruang B101
+IF101,Pemrograman Web,"Dewi Wibowo, M.T.",Selasa,16:40-18:20,Ruang B101
+MA101,Aljabar Abstrak,"Dr. Siti Utami, M.T.",Jumat,14:50-16:30,Ruang A103
+MA101,Aljabar Abstrak,"Dr. Siti Utami, M.T.",Senin,11:10-12:50,Ruang A103
+MA101,Aljabar Abstrak,"Dr. Siti Utami, M.T.",Rabu,07:30-09:10,Ruang A101
+MA101,Aljabar Abstrak,"Dr. Siti Utami, M.T.",Senin,09:20-11:00,Ruang A103
+MA101,Aljabar Abstrak,"Dr. Siti Utami, M.T.",Selasa,13:00-14:40,Ruang A102
+MA101,Aljabar Abstrak,"Dr. Siti Utami, M.T.",Kamis,11:10-12:50,Ruang A101
+MA101,Aljabar Abstrak,"Dr. Siti Utami, M.T.",Selasa,14:50-16:30,Ruang A104
+MD102,Fisika Dasar,"Dr. Siti Utami, M.T.",Jumat,16:40-18:20,Ruang A104
+MD102,Fisika Dasar,"Dr. Siti Utami, M.T.",Rabu,14:50-16:30,Ruang A104
+FI102,Elektromagnetika,"Hendra Setiawan, M.Si.",Jumat,07:30-09:10,Ruang A101
+FI102,Elektromagnetika,"Hendra Setiawan, M.Si.",Rabu,07:30-09:10,Ruang A103
+FI102,Elektromagnetika,"Hendra Setiawan, M.Si.",Senin,09:20-11:00,Ruang A104
+FI102,Elektromagnetika,"Hendra Setiawan, M.Si.",Selasa,07:30-09:10,Ruang B101
+FI102,Elektromagnetika,"Hendra Setiawan, M.Si.",Kamis,09:20-11:00,Ruang B101
+FI102,Elektromagnetika,"Hendra Setiawan, M.Si.",Selasa,14:50-16:30,Ruang A101
+FI102,Elektromagnetika,"Hendra Setiawan, M.Si.",Selasa,09:20-11:00,Ruang A102
+FI103,Optika,"Hendra Setiawan, M.Si.",Rabu,16:40-18:20,Ruang A102
+FI103,Optika,"Hendra Setiawan, M.Si.",Senin,16:40-18:20,Ruang A101
+FI103,Optika,"Hendra Setiawan, M.Si.",Rabu,11:10-12:50,Ruang B101
+FI103,Optika,"Hendra Setiawan, M.Si.",Senin,11:10-12:50,Ruang A104
+FI103,Optika,"Hendra Setiawan, M.Si.",Rabu,13:00-14:40,Ruang A101
+KI101,Spektroskopi,"Dewi Hidayat, Ph.D.",Selasa,14:50-16:30,Ruang B101
+KI101,Spektroskopi,"Dewi Hidayat, Ph.D.",Jumat,09:20-11:00,Ruang A101
+KI101,Spektroskopi,"Dewi Hidayat, Ph.D.",Selasa,09:20-11:00,Ruang A104
+KI101,Spektroskopi,"Dewi Hidayat, Ph.D.",Senin,14:50-16:30,Ruang A101
+KI101,Spektroskopi,"Dewi Hidayat, Ph.D.",Jumat,11:10-12:50,Ruang B101
+KI101,Spektroskopi,"Dewi Hidayat, Ph.D.",Senin,11:10-12:50,Ruang A102
+KI101,Spektroskopi,"Dewi Hidayat, Ph.D.",Kamis,14:50-16:30,Ruang A101
+MD103,Ilmu Pengetahuan Alam Dasar,"Dewi Wibowo, M.T.",Rabu,13:00-14:40,Ruang B101
+MD103,Ilmu Pengetahuan Alam Dasar,"Dewi Wibowo, M.T.",Kamis,16:40-18:20,Ruang A103
+MD103,Ilmu Pengetahuan Alam Dasar,"Dewi Wibowo, M.T.",Rabu,16:40-18:20,Ruang A104
+SI102,Enterprise Resource Planning,"Ahmad Kurniawan, M.Kom.",Jumat,14:50-16:30,Ruang A102
+SI102,Enterprise Resource Planning,"Ahmad Kurniawan, M.Kom.",Rabu,09:20-11:00,Ruang B101
+SI102,Enterprise Resource Planning,"Ahmad Kurniawan, M.Kom.",Jumat,13:00-14:40,Ruang A102
+SI102,Enterprise Resource Planning,"Ahmad Kurniawan, M.Kom.",Rabu,13:00-14:40,Ruang A102
+SI102,Enterprise Resource Planning,"Ahmad Kurniawan, M.Kom.",Jumat,07:30-09:10,Ruang A104
+ST101,Data Science,"Ratna Hidayat, M.T.",Jumat,07:30-09:10,Ruang A103
+ST101,Data Science,"Ratna Hidayat, M.T.",Kamis,13:00-14:40,Ruang A102
+ST101,Data Science,"Ratna Hidayat, M.T.",Selasa,13:00-14:40,Ruang B101
+ST101,Data Science,"Ratna Hidayat, M.T.",Jumat,11:10-12:50,Ruang A101
+ST101,Data Science,"Ratna Hidayat, M.T.",Rabu,09:20-11:00,Ruang A104
+ST101,Data Science,"Ratna Hidayat, M.T.",Selasa,11:10-12:50,Ruang A103
+ST101,Data Science,"Ratna Hidayat, M.T.",Jumat,16:40-18:20,Ruang A102
+IF102,Machine Learning,"Dewi Wibowo, M.T.",Senin,14:50-16:30,Ruang A103
+IF102,Machine Learning,"Dewi Wibowo, M.T.",Jumat,09:20-11:00,Ruang A104
+IF102,Machine Learning,"Dewi Wibowo, M.T.",Rabu,11:10-12:50,Ruang A102
+IF102,Machine Learning,"Dewi Wibowo, M.T.",Kamis,11:10-12:50,Ruang B101
+MKU101,Pendidikan Agama,"Prof. Dr. Ahmad Purnama, M.Si.",Senin,11:10-12:50,Ruang A101
+MKU101,Pendidikan Agama,"Prof. Dr. Ahmad Purnama, M.Si.",Rabu,14:50-16:30,Ruang A102
+MKU101,Pendidikan Agama,"Prof. Dr. Ahmad Purnama, M.Si.",Senin,13:00-14:40,Ruang A101
+MKU101,Pendidikan Agama,"Prof. Dr. Ahmad Purnama, M.Si.",Jumat,11:10-12:50,Ruang A104
+FI104,Fisika Inti,"Prof. Dr. Siti Purnama, Ph.D.",Kamis,16:40-18:20,Ruang A102
+FI104,Fisika Inti,"Prof. Dr. Siti Purnama, Ph.D.",Kamis,11:10-12:50,Ruang A103
+MD104,Biologi Dasar,"Ahmad Kurniawan, M.Kom.",Jumat,09:20-11:00,Ruang A103
+MD104,Biologi Dasar,"Ahmad Kurniawan, M.Kom.",Kamis,07:30-09:10,Ruang A104
+MD104,Biologi Dasar,"Ahmad Kurniawan, M.Kom.",Kamis,09:20-11:00,Ruang A102
+MD104,Biologi Dasar,"Ahmad Kurniawan, M.Kom.",Jumat,16:40-18:20,Ruang B101
+MD104,Biologi Dasar,"Ahmad Kurniawan, M.Kom.",Rabu,16:40-18:20,Ruang B101
+BI102,Biologi Sel,"Prof. Dr. Siti Purnama, Ph.D.",Senin,11:10-12:50,Ruang B101
+BI102,Biologi Sel,"Prof. Dr. Siti Purnama, Ph.D.",Senin,09:20-11:00,Ruang B101
+BI102,Biologi Sel,"Prof. Dr. Siti Purnama, Ph.D.",Selasa,07:30-09:10,Ruang A103
+BI102,Biologi Sel,"Prof. Dr. Siti Purnama, Ph.D.",Senin,14:50-16:30,Ruang A102
+BI102,Biologi Sel,"Prof. Dr. Siti Purnama, Ph.D.",Jumat,13:00-14:40,Ruang A101
+BI102,Biologi Sel,"Prof. Dr. Siti Purnama, Ph.D.",Kamis,14:50-16:30,Ruang B101
+BI102,Biologi Sel,"Prof. Dr. Siti Purnama, Ph.D.",Rabu,09:20-11:00,Ruang A101
+MA102,Matematika Diskrit,"Dr. Hendra Permata, Ph.D.",Kamis,14:50-16:30,Ruang A102
+MA102,Matematika Diskrit,"Dr. Hendra Permata, Ph.D.",Rabu,09:20-11:00,Ruang A102
+MA102,Matematika Diskrit,"Dr. Hendra Permata, Ph.D.",Senin,13:00-14:40,Ruang A102
+MA102,Matematika Diskrit,"Dr. Hendra Permata, Ph.D.",Selasa,09:20-11:00,Ruang A103
+MA102,Matematika Diskrit,"Dr. Hendra Permata, Ph.D.",Selasa,07:30-09:10,Ruang A102
+BI103,Mikrobiologi,"Prof. Dr. Ahmad Purnama, M.Si.",Selasa,14:50-16:30,Ruang A103
+BI103,Mikrobiologi,"Prof. Dr. Ahmad Purnama, M.Si.",Kamis,13:00-14:40,Ruang A101
+BI103,Mikrobiologi,"Prof. Dr. Ahmad Purnama, M.Si.",Rabu,16:40-18:20,Ruang A101
+BI103,Mikrobiologi,"Prof. Dr. Ahmad Purnama, M.Si.",Kamis,09:20-11:00,Ruang A103
+BI104,Biologi Molekuler,"Prof. Dr. Ahmad Purnama, M.Si.",Kamis,07:30-09:10,Ruang A101
+BI104,Biologi Molekuler,"Prof. Dr. Ahmad Purnama, M.Si.",Rabu,13:00-14:40,Ruang A103
+BI104,Biologi Molekuler,"Prof. Dr. Ahmad Purnama, M.Si.",Selasa,11:10-12:50,Ruang A104
+KI102,Kimia Lingkungan,"Dewi Hidayat, Ph.D.",Jumat,14:50-16:30,Ruang B101
+KI102,Kimia Lingkungan,"Dewi Hidayat, Ph.D.",Senin,09:20-11:00,Ruang A102
+KI102,Kimia Lingkungan,"Dewi Hidayat, Ph.D.",Kamis,13:00-14:40,Ruang B101
+KI102,Kimia Lingkungan,"Dewi Hidayat, Ph.D.",Selasa,13:00-14:40,Ruang A103
+KI102,Kimia Lingkungan,"Dewi Hidayat, Ph.D.",Jumat,13:00-14:40,Ruang B101
+KI102,Kimia Lingkungan,"Dewi Hidayat, Ph.D.",Senin,07:30-09:10,Ruang A102
+MKU102,Penulisan Ilmiah,"Prof. Dr. Siti Purnama, Ph.D.",Jumat,16:40-18:20,Ruang A101
+MKU102,Penulisan Ilmiah,"Prof. Dr. Siti Purnama, Ph.D.",Rabu,11:10-12:50,Ruang A104
+MKU102,Penulisan Ilmiah,"Prof. Dr. Siti Purnama, Ph.D.",Kamis,07:30-09:10,Ruang A103
+MKU102,Penulisan Ilmiah,"Prof. Dr. Siti Purnama, Ph.D.",Jumat,14:50-16:30,Ruang A101
+ST102,Komputasi Statistik,"Dr. Siti Utami, M.T.",Senin,07:30-09:10,Ruang B101
+ST102,Komputasi Statistik,"Dr. Siti Utami, M.T.",Kamis,14:50-16:30,Ruang A103
+ST102,Komputasi Statistik,"Dr. Siti Utami, M.T.",Rabu,16:40-18:20,Ruang A103
+ST103,Analisis Multivariat,"Dewi Wibowo, M.T.",Rabu,07:30-09:10,Ruang A104
+ST103,Analisis Multivariat,"Dewi Wibowo, M.T.",Senin,16:40-18:20,Ruang A102
+ST103,Analisis Multivariat,"Dewi Wibowo, M.T.",Rabu,14:50-16:30,Ruang A101
+KI103,Kimia Anorganik,"Dewi Hidayat, Ph.D.",Rabu,09:20-11:00,Ruang A103
+KI103,Kimia Anorganik,"Dewi Hidayat, Ph.D.",Rabu,14:50-16:30,Ruang A103
+KI103,Kimia Anorganik,"Dewi Hidayat, Ph.D.",Senin,13:00-14:40,Ruang A103
+KI103,Kimia Anorganik,"Dewi Hidayat, Ph.D.",Selasa,11:10-12:50,Ruang A102
+KI103,Kimia Anorganik,"Dewi Hidayat, Ph.D.",Selasa,07:30-09:10,Ruang A101
+KI103,Kimia Anorganik,"Dewi Hidayat, Ph.D.",Rabu,11:10-12:50,Ruang A103
+SI103,Analisis dan Perancangan Sistem,"Ahmad Kurniawan, M.Kom.",Senin,07:30-09:10,Ruang A101
+SI103,Analisis dan Perancangan Sistem,"Ahmad Kurniawan, M.Kom.",Kamis,11:10-12:50,Ruang A104
+SI103,Analisis dan Perancangan Sistem,"Ahmad Kurniawan, M.Kom.",Selasa,16:40-18:20,Ruang A103
+IF103,Sistem Operasi,"Dr. Siti Utami, M.T.",Selasa,07:30-09:10,Ruang A104
+IF103,Sistem Operasi,"Dr. Siti Utami, M.T.",Jumat,11:10-12:50,Ruang A103
+IF103,Sistem Operasi,"Dr. Siti Utami, M.T.",Senin,13:00-14:40,Ruang B101
+IF103,Sistem Operasi,"Dr. Siti Utami, M.T.",Kamis,09:20-11:00,Ruang A101
+IF104,Pemrograman Mobile,"Ratna Hidayat, M.T.",Senin,07:30-09:10,Ruang A103
+IF104,Pemrograman Mobile,"Ratna Hidayat, M.T.",Rabu,07:30-09:10,Ruang A102
+IF104,Pemrograman Mobile,"Ratna Hidayat, M.T.",Senin,16:40-18:20,Ruang B101
+ST104,Deret Waktu,"Ratna Hidayat, M.T.",Jumat,09:20-11:00,Ruang A102
+ST104,Deret Waktu,"Ratna Hidayat, M.T.",Jumat,14:50-16:30,Ruang A104
+ST104,Deret Waktu,"Ratna Hidayat, M.T.",Selasa,09:20-11:00,Ruang B101
+ST104,Deret Waktu,"Ratna Hidayat, M.T.",Kamis,09:20-11:00,Ruang A104
+ST104,Deret Waktu,"Ratna Hidayat, M.T.",Kamis,16:40-18:20,Ruang A101

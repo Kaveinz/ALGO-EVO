@@ -1,31 +1,31 @@
 course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
-SI101,Enterprise Resource Planning,Sistem Informasi,D001,"Dewi Setiawan, Ph.D.",4,46,4
-SI102,Visualisasi Data,Sistem Informasi,D009,"Rina Firmansyah, Ph.D.",4,28,2
-FI101,Optika,Fisika,D011,"Prof. Dr. Hadi Santoso, M.Sc.",5,60,5
-IF101,Basis Data,Teknik Informatika,D007,"Andi Wijaya, M.T.",6,21,3
-FI102,Fisika Zat Padat,Fisika,D008,"Ayu Handoko, M.Sc.",4,45,4
-ST101,Statistika Bayesian,Statistika,D010,"Dr. Dewi Santoso, M.Stat.",7,18,3
-MA101,Teori Graf,Matematika,D002,"Dr. Putri Susanto, Ph.D.",5,40,4
-IF102,Pemrograman Web,Teknik Informatika,D001,"Dewi Setiawan, Ph.D.",5,54,3
-KI101,Kimia Polimer,Kimia,D004,"Budi Nugroho, Ph.D.",3,26,1
-KI102,Kimia Anorganik,Kimia,D004,"Budi Nugroho, Ph.D.",5,29,3
-BI101,Genetika,Biologi,D006,"Dr. Joko Nugroho, M.Si.",5,29,4
-MA102,Kalkulus II,Matematika,D002,"Dr. Putri Susanto, Ph.D.",3,17,2
-MD101,Fisika Dasar,Mata Kuliah Dasar,D005,"Hadi Permata, M.Si.",4,25,2
-MA103,Persamaan Diferensial,Matematika,D005,"Hadi Permata, M.Si.",5,26,4
-MD102,Statistika Dasar,Mata Kuliah Dasar,D007,"Andi Wijaya, M.T.",2,29,2
-MKU101,Metodologi Penelitian,Mata Kuliah Umum,D005,"Hadi Permata, M.Si.",3,30,3
-FI103,Termodinamika,Fisika,D003,"Dr. Sri Lestari, Ph.D.",5,43,2
-BI102,Fisiologi Tumbuhan,Biologi,D003,"Dr. Sri Lestari, Ph.D.",5,24,3
-MA104,Pemodelan Matematika,Matematika,D001,"Dewi Setiawan, Ph.D.",5,23,5
-SI103,Analisis dan Perancangan Sistem,Sistem Informasi,D001,"Dewi Setiawan, Ph.D.",4,15,2
-SI104,Penambangan Data,Sistem Informasi,D005,"Hadi Permata, M.Si.",5,49,4
-MKU102,Bahasa Indonesia,Mata Kuliah Umum,D008,"Ayu Handoko, M.Sc.",4,24,3
-KI103,Biokimia Dasar,Kimia,D004,"Budi Nugroho, Ph.D.",5,32,3
-ST102,Analisis Regresi,Statistika,D002,"Dr. Putri Susanto, Ph.D.",3,20,2
-FI104,Mekanika,Fisika,D008,"Ayu Handoko, M.Sc.",4,48,4
-MKU103,Kewarganegaraan,Mata Kuliah Umum,D002,"Dr. Putri Susanto, Ph.D.",4,57,4
-KI104,Spektroskopi,Kimia,D004,"Budi Nugroho, Ph.D.",7,57,5
-BI103,Ekologi,Biologi,D003,"Dr. Sri Lestari, Ph.D.",5,51,4
-ST103,Statistika Matematika,Statistika,D007,"Andi Wijaya, M.T.",5,55,3
-ST104,Data Science,Statistika,D007,"Andi Wijaya, M.T.",4,36,4
+BI101,Botani,Biologi,D007,"Prof. Dr. Joko Utami, M.P.",4,39,3
+SI101,Enterprise Resource Planning,Sistem Informasi,D005,"Rizki Kusuma, Ph.D.",4,84,3
+BI102,Fisiologi Tumbuhan,Biologi,D007,"Prof. Dr. Joko Utami, M.P.",5,24,5
+IF101,Rekayasa Perangkat Lunak,Teknik Informatika,D001,"Eko Nugroho, M.Kom.",6,54,5
+MKU101,Kewirausahaan,Mata Kuliah Umum,D001,"Eko Nugroho, M.Kom.",4,69,4
+FI101,Gelombang,Fisika,D006,"Dr. Rudi Susanto, Ph.D.",7,70,5
+MA101,Kalkulus I,Matematika,D002,"Budi Saputra, M.Si.",5,74,5
+IF102,Jaringan Komputer,Teknik Informatika,D001,"Eko Nugroho, M.Kom.",5,58,5
+KI101,Spektroskopi,Kimia,D004,"Dr. Hadi Ramadhan, M.Si.",3,25,2
+KI102,Kimia Analitik,Kimia,D004,"Dr. Hadi Ramadhan, M.Si.",5,39,5
+MA102,Persamaan Diferensial,Matematika,D003,"Citra Rahayu, Ph.D.",5,37,5
+ST101,Probabilitas,Statistika,D002,"Budi Saputra, M.Si.",3,56,3
+IF103,Pemrograman Web,Teknik Informatika,D008,"Maya Ramadhan, Ph.D.",4,75,3
+ST102,Komputasi Statistik,Statistika,D009,"Dr. Nina Purnama, Ph.D.",5,35,5
+MD101,Biologi Dasar,Mata Kuliah Dasar,D006,"Dr. Rudi Susanto, Ph.D.",2,35,2
+MKU102,Pendidikan Pancasila,Mata Kuliah Umum,D002,"Budi Saputra, M.Si.",3,31,2
+BI103,Genetika,Biologi,D007,"Prof. Dr. Joko Utami, M.P.",5,35,5
+MA103,Matematika Diskrit,Matematika,D003,"Citra Rahayu, Ph.D.",5,30,5
+SI102,Visualisasi Data,Sistem Informasi,D008,"Maya Ramadhan, Ph.D.",5,67,5
+BI104,Ekologi,Biologi,D007,"Prof. Dr. Joko Utami, M.P.",4,61,4
+ST103,Metode Survei,Statistika,D005,"Rizki Kusuma, Ph.D.",5,77,5
+SI103,Analisis dan Perancangan Sistem,Sistem Informasi,D001,"Eko Nugroho, M.Kom.",4,35,4
+KI103,Kimia Anorganik,Kimia,D004,"Dr. Hadi Ramadhan, M.Si.",5,84,5
+FI102,Fisika Zat Padat,Fisika,D003,"Citra Rahayu, Ph.D.",3,35,3
+MD102,Bahasa Inggris,Mata Kuliah Dasar,D005,"Rizki Kusuma, Ph.D.",4,21,3
+MA104,Pemodelan Matematika,Matematika,D003,"Citra Rahayu, Ph.D.",4,71,4
+KI104,Kimia Fisika,Kimia,D004,"Dr. Hadi Ramadhan, M.Si.",7,54,4
+ST104,Statistika Nonparametrik,Statistika,D009,"Dr. Nina Purnama, Ph.D.",5,69,4
+FI103,Fisika Inti,Fisika,D006,"Dr. Rudi Susanto, Ph.D.",5,58,4
+FI104,Elektromagnetika,Fisika,D006,"Dr. Rudi Susanto, Ph.D.",4,27,4

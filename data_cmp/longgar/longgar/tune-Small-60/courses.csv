@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+FI101,Termodinamika,Fisika,D005,"Ayu Saputra, M.Si.",4,34,4
+ST101,Rancangan Percobaan,Statistika,D006,"Dr. Joko Susanto, M.Si.",3,28,3
+ST102,Statistika Bayesian,Statistika,D001,"Rudi Hidayat, Ph.D.",3,50,2
+FI102,Fisika Kuantum,Fisika,D005,"Ayu Saputra, M.Si.",5,27,5
+FI103,Fisika Inti,Fisika,D003,"Dr. Nina Susanto, M.Si.",3,62,3
+FI104,Fisika Modern,Fisika,D003,"Dr. Nina Susanto, M.Si.",3,40,3
+IF101,Pemrograman Mobile,Teknik Informatika,D004,"Dr. Eko Santoso, Ph.D.",4,54,4
+ST103,Statistika Nonparametrik,Statistika,D001,"Rudi Hidayat, Ph.D.",4,75,4
+IF102,Kecerdasan Buatan,Teknik Informatika,D002,"Fajar Firmansyah, Ph.D.",3,41,3
+ST104,Data Science,Statistika,D002,"Fajar Firmansyah, Ph.D.",4,25,4

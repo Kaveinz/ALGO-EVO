@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MA101,Teori Graf,Matematika,D006,"Sri Wibowo, M.Sc.",2,76,2
+MD101,Kimia Dasar,Mata Kuliah Dasar,D004,"Rizki Saputra, M.M.",4,73,4
+SI101,Basis Data Lanjut,Sistem Informasi,D010,"Dr. Budi Handoko, M.Kom.",5,68,5
+MD102,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D002,"Dr. Lestari Santoso, M.Sc.",6,49,4
+FI101,Elektromagnetika,Fisika,D009,"Dr. Wahyu Hidayat, M.Sc.",5,80,5
+BI101,Bioinformatika,Biologi,D003,"Bambang Permata, M.P.",2,37,1
+MD103,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D006,"Sri Wibowo, M.Sc.",3,23,3
+BI102,Genetika,Biologi,D005,"Dr. Eko Ramadhan, M.P.",5,58,5
+ST101,Statistika Nonparametrik,Statistika,D007,"Rudi Wibowo, M.Stat.",7,36,4
+MD104,Bahasa Inggris,Mata Kuliah Dasar,D001,"Agus Permata, M.Kom.",2,42,2
+MA102,Matematika Diskrit,Matematika,D006,"Sri Wibowo, M.Sc.",5,73,5
+BI103,Fisiologi Tumbuhan,Biologi,D005,"Dr. Eko Ramadhan, M.P.",4,21,4
+SI102,Business Intelligence,Sistem Informasi,D004,"Rizki Saputra, M.M.",4,57,4
+BI104,Biologi Molekuler,Biologi,D005,"Dr. Eko Ramadhan, M.P.",3,74,3
+KI101,Kimia Fisika,Kimia,D003,"Bambang Permata, M.P.",4,33,4
+FI102,Fisika Modern,Fisika,D002,"Dr. Lestari Santoso, M.Sc.",3,63,3
+SI103,Analisis dan Perancangan Sistem,Sistem Informasi,D001,"Agus Permata, M.Kom.",4,41,4
+KI102,Kimia Lingkungan,Kimia,D003,"Bambang Permata, M.P.",4,33,4
+SI104,Sistem Informasi Manajemen,Sistem Informasi,D004,"Rizki Saputra, M.M.",3,39,3
+MD105,Algoritma Dasar,Mata Kuliah Dasar,D003,"Bambang Permata, M.P.",2,45,1
+IF101,Pemrograman Mobile,Teknik Informatika,D008,"Dimas Permata, M.T.",3,39,2
+MD106,Fisika Dasar,Mata Kuliah Dasar,D002,"Dr. Lestari Santoso, M.Sc.",3,77,3
+ST102,Rancangan Percobaan,Statistika,D007,"Rudi Wibowo, M.Stat.",6,81,4
+MD107,Biologi Dasar,Mata Kuliah Dasar,D007,"Rudi Wibowo, M.Stat.",3,40,3
+MD108,Logika dan Himpunan,Mata Kuliah Dasar,D001,"Agus Permata, M.Kom.",6,78,5
+ST103,Metode Survei,Statistika,D001,"Agus Permata, M.Kom.",4,23,4
+MD109,Matematika Dasar,Mata Kuliah Dasar,D009,"Dr. Wahyu Hidayat, M.Sc.",2,62,1
+MD110,Statistika Dasar,Mata Kuliah Dasar,D004,"Rizki Saputra, M.M.",3,83,3
+FI103,Fisika Inti,Fisika,D002,"Dr. Lestari Santoso, M.Sc.",2,33,2
+KI103,Kimia Material,Kimia,D005,"Dr. Eko Ramadhan, M.P.",3,84,3

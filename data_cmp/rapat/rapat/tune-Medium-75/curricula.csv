@@ -1,0 +1,21 @@
+curriculum_id,curriculum_name,course_id,course_name
+IF-S3,Teknik Informatika - Semester 3,IF101,Pemrograman Web
+IF-S3,Teknik Informatika - Semester 3,MD101,Biologi Dasar
+IF-S3,Teknik Informatika - Semester 3,IF102,Algoritma dan Pemrograman
+SI-S1,Sistem Informasi - Semester 1,SI102,Enterprise Resource Planning
+SI-S1,Sistem Informasi - Semester 1,SI101,Penambangan Data
+SI-S1,Sistem Informasi - Semester 1,SI105,Basis Data Lanjut
+SI-S1,Sistem Informasi - Semester 1,SI103,Business Intelligence
+SI-S1,Sistem Informasi - Semester 1,SI104,Pemodelan Proses Bisnis
+BI-S5,Biologi - Semester 5,BI102,Fisiologi Tumbuhan
+BI-S5,Biologi - Semester 5,BI103,Ekologi
+BI-S5,Biologi - Semester 5,BI101,Biologi Molekuler
+BI-S5,Biologi - Semester 5,MD102,Algoritma Dasar
+MA-S7,Matematika - Semester 7,MA103,Metode Numerik
+MA-S7,Matematika - Semester 7,MA101,Kalkulus I
+MA-S7,Matematika - Semester 7,MA104,Kalkulus II
+MA-S7,Matematika - Semester 7,MA102,Riset Operasi
+FI-S7,Fisika - Semester 7,FI101,Termodinamika
+FI-S7,Fisika - Semester 7,FI102,Fisika Modern
+FI-S7,Fisika - Semester 7,MD101,Biologi Dasar
+FI-S7,Fisika - Semester 7,MD102,Algoritma Dasar

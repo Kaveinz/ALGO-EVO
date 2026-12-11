@@ -1,0 +1,46 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MA101,Riset Operasi,"Prof. Dr. Putri Nugroho, M.Si.",Kamis,09:20-11:00,Ruang A103
+MA101,Riset Operasi,"Prof. Dr. Putri Nugroho, M.Si.",Rabu,13:00-14:40,Ruang A103
+MA101,Riset Operasi,"Prof. Dr. Putri Nugroho, M.Si.",Jumat,07:30-09:10,Ruang A101
+MA101,Riset Operasi,"Prof. Dr. Putri Nugroho, M.Si.",Jumat,13:00-14:40,Ruang A103
+MA101,Riset Operasi,"Prof. Dr. Putri Nugroho, M.Si.",Selasa,07:30-09:10,Ruang A102
+MA101,Riset Operasi,"Prof. Dr. Putri Nugroho, M.Si.",Senin,09:20-11:00,Ruang A103
+FI101,Fisika Inti,"Dr. Nur Handoko, M.Si.",Kamis,07:30-09:10,Ruang A102
+FI101,Fisika Inti,"Dr. Nur Handoko, M.Si.",Jumat,07:30-09:10,Ruang A102
+FI101,Fisika Inti,"Dr. Nur Handoko, M.Si.",Jumat,09:20-11:00,Ruang A102
+FI101,Fisika Inti,"Dr. Nur Handoko, M.Si.",Rabu,11:10-12:50,Ruang A102
+FI101,Fisika Inti,"Dr. Nur Handoko, M.Si.",Kamis,13:00-14:40,Ruang A102
+FI102,Fisika Kuantum,"Dr. Nur Handoko, M.Si.",Senin,13:00-14:40,Ruang A103
+FI102,Fisika Kuantum,"Dr. Nur Handoko, M.Si.",Kamis,11:10-12:50,Ruang A101
+FI102,Fisika Kuantum,"Dr. Nur Handoko, M.Si.",Jumat,11:10-12:50,Ruang A101
+FI102,Fisika Kuantum,"Dr. Nur Handoko, M.Si.",Kamis,09:20-11:00,Ruang A102
+SI101,Analisis dan Perancangan Sistem,"Fitri Nugroho, Ph.D.",Selasa,07:30-09:10,Ruang A103
+SI101,Analisis dan Perancangan Sistem,"Fitri Nugroho, Ph.D.",Senin,07:30-09:10,Ruang A101
+SI101,Analisis dan Perancangan Sistem,"Fitri Nugroho, Ph.D.",Selasa,11:10-12:50,Ruang A103
+SI101,Analisis dan Perancangan Sistem,"Fitri Nugroho, Ph.D.",Rabu,09:20-11:00,Ruang A103
+MKU101,Etika Profesi,"Hadi Wibowo, M.Si.",Senin,09:20-11:00,Ruang A101
+MKU101,Etika Profesi,"Hadi Wibowo, M.Si.",Rabu,13:00-14:40,Ruang A102
+MKU101,Etika Profesi,"Hadi Wibowo, M.Si.",Jumat,11:10-12:50,Ruang A103
+MKU101,Etika Profesi,"Hadi Wibowo, M.Si.",Rabu,07:30-09:10,Ruang A103
+MKU101,Etika Profesi,"Hadi Wibowo, M.Si.",Rabu,11:10-12:50,Ruang A101
+MKU102,Pendidikan Pancasila,"Prof. Dr. Agus Utami, M.Hum.",Selasa,13:00-14:40,Ruang A101
+MKU102,Pendidikan Pancasila,"Prof. Dr. Agus Utami, M.Hum.",Selasa,11:10-12:50,Ruang A102
+MKU102,Pendidikan Pancasila,"Prof. Dr. Agus Utami, M.Hum.",Jumat,07:30-09:10,Ruang A103
+MKU102,Pendidikan Pancasila,"Prof. Dr. Agus Utami, M.Hum.",Senin,13:00-14:40,Ruang A101
+MKU102,Pendidikan Pancasila,"Prof. Dr. Agus Utami, M.Hum.",Jumat,09:20-11:00,Ruang A101
+SI102,Business Intelligence,"Dr. Putri Hidayat, Ph.D.",Kamis,07:30-09:10,Ruang A101
+SI102,Business Intelligence,"Dr. Putri Hidayat, Ph.D.",Senin,13:00-14:40,Ruang A102
+SI102,Business Intelligence,"Dr. Putri Hidayat, Ph.D.",Rabu,13:00-14:40,Ruang A101
+SI102,Business Intelligence,"Dr. Putri Hidayat, Ph.D.",Jumat,13:00-14:40,Ruang A102
+SI102,Business Intelligence,"Dr. Putri Hidayat, Ph.D.",Senin,11:10-12:50,Ruang A103
+SI102,Business Intelligence,"Dr. Putri Hidayat, Ph.D.",Kamis,09:20-11:00,Ruang A101
+FI103,Mekanika,"Hadi Wibowo, M.Si.",Selasa,07:30-09:10,Ruang A101
+FI103,Mekanika,"Hadi Wibowo, M.Si.",Selasa,09:20-11:00,Ruang A103
+FI103,Mekanika,"Hadi Wibowo, M.Si.",Senin,11:10-12:50,Ruang A102
+FI103,Mekanika,"Hadi Wibowo, M.Si.",Jumat,13:00-14:40,Ruang A101
+FI103,Mekanika,"Hadi Wibowo, M.Si.",Rabu,09:20-11:00,Ruang A101
+SI103,Enterprise Resource Planning,"Prof. Dr. Putri Nugroho, M.Si.",Kamis,11:10-12:50,Ruang A103
+SI103,Enterprise Resource Planning,"Prof. Dr. Putri Nugroho, M.Si.",Rabu,07:30-09:10,Ruang A102
+MA102,Kalkulus II,"Fitri Nugroho, Ph.D.",Jumat,09:20-11:00,Ruang A103
+MA102,Kalkulus II,"Fitri Nugroho, Ph.D.",Rabu,11:10-12:50,Ruang A103
+MA102,Kalkulus II,"Fitri Nugroho, Ph.D.",Senin,11:10-12:50,Ruang A101

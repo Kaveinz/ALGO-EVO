@@ -1,0 +1,40 @@
+curriculum_id,curriculum_name,course_id,course_name
+BI-S5,Biologi - Semester 5,BI101,Biokimia
+BI-S5,Biologi - Semester 5,MD106,Bahasa Inggris
+BI-S5,Biologi - Semester 5,BI103,Botani
+BI-S5,Biologi - Semester 5,BI104,Biologi Sel
+BI-S5,Biologi - Semester 5,BI102,Fisiologi Tumbuhan
+IF-S3,Teknik Informatika - Semester 3,MD104,Algoritma Dasar
+IF-S3,Teknik Informatika - Semester 3,IF103,Pemrograman Web
+IF-S3,Teknik Informatika - Semester 3,IF101,Pengantar Data Science
+IF-S3,Teknik Informatika - Semester 3,IF102,Pengolahan Citra Digital
+IF-S3,Teknik Informatika - Semester 3,MD102,Matematika Dasar
+SI-S1,Sistem Informasi - Semester 1,SI103,Pemodelan Proses Bisnis
+SI-S1,Sistem Informasi - Semester 1,SI106,Sistem Informasi Manajemen
+SI-S1,Sistem Informasi - Semester 1,SI105,Enterprise Resource Planning
+SI-S1,Sistem Informasi - Semester 1,SI102,Business Intelligence
+SI-S1,Sistem Informasi - Semester 1,SI104,Manajemen Proyek TI
+SI-S1,Sistem Informasi - Semester 1,SI101,Tata Kelola TI
+FI-S5,Fisika - Semester 5,MD108,Statistika Dasar
+FI-S5,Fisika - Semester 5,FI102,Fisika Modern
+FI-S5,Fisika - Semester 5,FI101,Gelombang
+FI-S5,Fisika - Semester 5,MD107,Pengantar Teknologi Informasi
+FI-S5,Fisika - Semester 5,MD103,Ilmu Pengetahuan Alam Dasar
+FI-S5,Fisika - Semester 5,MD109,Kimia Dasar
+MA-S3,Matematika - Semester 3,MA101,Kalkulus I
+MA-S3,Matematika - Semester 3,MD101,Fisika Dasar
+MA-S3,Matematika - Semester 3,MA102,Analisis Real
+MA-S3,Matematika - Semester 3,MA103,Metode Numerik
+MA-S3,Matematika - Semester 3,MA104,Pemodelan Matematika
+MA-S3,Matematika - Semester 3,MD107,Pengantar Teknologi Informasi
+KI-S7,Kimia - Semester 7,KI101,Kimia Polimer
+KI-S7,Kimia - Semester 7,MD105,Biologi Dasar
+KI-S7,Kimia - Semester 7,KI102,Spektroskopi
+KI-S7,Kimia - Semester 7,MD108,Statistika Dasar
+KI-S7,Kimia - Semester 7,MD101,Fisika Dasar
+KI-S7,Kimia - Semester 7,MD103,Ilmu Pengetahuan Alam Dasar
+ST-S1,Statistika - Semester 1,MD104,Algoritma Dasar
+ST-S1,Statistika - Semester 1,MD106,Bahasa Inggris
+ST-S1,Statistika - Semester 1,MD105,Biologi Dasar
+ST-S1,Statistika - Semester 1,MD109,Kimia Dasar
+ST-S1,Statistika - Semester 1,MD102,Matematika Dasar

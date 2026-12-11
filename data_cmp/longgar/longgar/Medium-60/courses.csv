@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+FI101,Fisika Kuantum,Fisika,D006,"Prof. Dr. Eko Saputra, M.Si.",2,52,2
+IF101,Komputasi Awan,Teknik Informatika,D009,"Nur Purnama, Ph.D.",2,71,2
+SI101,Audit Sistem Informasi,Sistem Informasi,D007,"Dr. Citra Handoko, M.Kom.",2,61,1
+IF102,Kecerdasan Buatan,Teknik Informatika,D010,"Prof. Dr. Nur Utami, M.Kom.",3,39,2
+MA101,Analisis Real,Matematika,D004,"Dr. Rizki Nugroho, Ph.D.",2,61,1
+BI101,Botani,Biologi,D003,"Prof. Dr. Rudi Saputra, M.Si.",6,58,5
+SI102,Sistem Informasi Manajemen,Sistem Informasi,D004,"Dr. Rizki Nugroho, Ph.D.",4,69,4
+IF103,Struktur Data,Teknik Informatika,D002,"Siti Wibowo, M.T.",5,35,5
+BI102,Bioinformatika,Biologi,D001,"Prof. Dr. Ratna Kurniawan, Ph.D.",3,71,3
+FI102,Fisika Komputasi,Fisika,D001,"Prof. Dr. Ratna Kurniawan, Ph.D.",4,23,4
+SI103,Visualisasi Data,Sistem Informasi,D007,"Dr. Citra Handoko, M.Kom.",2,71,1
+FI103,Gelombang,Fisika,D005,"Dr. Rizki Wibowo, Ph.D.",2,44,2
+BI103,Genetika,Biologi,D003,"Prof. Dr. Rudi Saputra, M.Si.",2,35,1
+IF104,Rekayasa Perangkat Lunak,Teknik Informatika,D002,"Siti Wibowo, M.T.",3,73,2
+MA102,Riset Operasi,Matematika,D006,"Prof. Dr. Eko Saputra, M.Si.",3,21,2
+MA103,Aljabar Abstrak,Matematika,D010,"Prof. Dr. Nur Utami, M.Kom.",3,28,2
+FI104,Termodinamika,Fisika,D005,"Dr. Rizki Wibowo, Ph.D.",2,20,2
+MA104,Aljabar Linear,Matematika,D008,"Tony Wibowo, Ph.D.",4,69,4
+SI104,Analisis dan Perancangan Sistem,Sistem Informasi,D009,"Nur Purnama, Ph.D.",3,72,2
+BI104,Ekologi,Biologi,D008,"Tony Wibowo, Ph.D.",3,43,3

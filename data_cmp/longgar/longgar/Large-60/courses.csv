@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+BI101,Zoologi,Biologi,D010,"Tony Pratama, M.P.",3,61,3
+KI101,Kimia Anorganik,Kimia,D008,"Dr. Nina Maharani, Ph.D.",3,56,3
+FI101,Fisika Inti,Fisika,D010,"Tony Pratama, M.P.",2,48,2
+IF101,Basis Data,Teknik Informatika,D011,"Yusuf Handoko, Ph.D.",3,34,3
+MA101,Metode Numerik,Matematika,D007,"Dr. Rudi Santoso, Ph.D.",2,33,2
+FI102,Fisika Komputasi,Fisika,D005,"Dr. Sri Setiawan, M.Sc.",2,57,1
+FI103,Mekanika,Fisika,D002,"Dr. Wahyu Rahayu, M.Si.",3,21,3
+SI101,Audit Sistem Informasi,Sistem Informasi,D006,"Rizki Kurniawan, M.Si.",3,58,3
+ST101,Analisis Data Kategorik,Statistika,D012,"Ayu Kusuma, M.T.",3,21,3
+ST102,Statistika Matematika,Statistika,D004,"Dewi Utami, M.Stat.",2,27,2
+SI102,Visualisasi Data,Sistem Informasi,D011,"Yusuf Handoko, Ph.D.",3,48,2
+MA102,Pemodelan Matematika,Matematika,D005,"Dr. Sri Setiawan, M.Sc.",2,73,2
+IF102,Algoritma dan Pemrograman,Teknik Informatika,D013,"Dr. Sri Permata, Ph.D.",3,58,3
+BI102,Mikrobiologi,Biologi,D016,"Prof. Dr. Tony Lestari, M.Si.",3,27,2
+MKU101,Pendidikan Agama,Mata Kuliah Umum,D002,"Dr. Wahyu Rahayu, M.Si.",2,46,2
+KI102,Kimia Material,Kimia,D009,"Dr. Sri Wibowo, M.Sc.",5,46,5
+SI103,Pemodelan Proses Bisnis,Sistem Informasi,D015,"Dr. Bambang Ramadhan, Ph.D.",5,36,4
+MKU102,Pendidikan Pancasila,Mata Kuliah Umum,D001,"Lestari Handoko, Ph.D.",2,31,2
+BI103,Biologi Sel,Biologi,D007,"Dr. Rudi Santoso, Ph.D.",4,75,4
+FI104,Gelombang,Fisika,D003,"Ahmad Wibowo, Ph.D.",3,75,3
+MA103,Riset Operasi,Matematika,D006,"Rizki Kurniawan, M.Si.",2,30,2
+IF103,Keamanan Informasi,Teknik Informatika,D012,"Ayu Kusuma, M.T.",3,39,3
+KI103,Kimia Organik,Kimia,D008,"Dr. Nina Maharani, Ph.D.",5,73,5
+BI104,Ekologi,Biologi,D016,"Prof. Dr. Tony Lestari, M.Si.",6,23,5
+SI104,Tata Kelola TI,Sistem Informasi,D001,"Lestari Handoko, Ph.D.",2,41,2
+KI104,Biokimia Dasar,Kimia,D009,"Dr. Sri Wibowo, M.Sc.",3,74,2
+ST103,Komputasi Statistik,Statistika,D014,"Prof. Dr. Bambang Pratama, M.Si.",2,54,1
+IF104,Interaksi Manusia dan Komputer,Teknik Informatika,D013,"Dr. Sri Permata, Ph.D.",5,35,5
+MA104,Aljabar Abstrak,Matematika,D003,"Ahmad Wibowo, Ph.D.",2,74,1
+ST104,Analisis Regresi,Statistika,D004,"Dewi Utami, M.Stat.",2,69,1

@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+ST101,Deret Waktu,Statistika,D002,"Rizki Kusuma, Ph.D.",6,51,5
+SI101,Visualisasi Data,Sistem Informasi,D005,"Rizki Utami, M.M.",3,68,3
+MA101,Kalkulus II,Matematika,D007,"Lestari Ramadhan, Ph.D.",3,26,2
+ST102,Statistika Nonparametrik,Statistika,D004,"Yusuf Saputra, M.Stat.",2,61,2
+ST103,Rancangan Percobaan,Statistika,D004,"Yusuf Saputra, M.Stat.",4,32,4
+MA102,Pemodelan Matematika,Matematika,D006,"Dr. Wahyu Utami, Ph.D.",4,51,4
+KI101,Kimia Lingkungan,Kimia,D001,"Prof. Dr. Indah Permata, M.Sc.",2,58,2
+BI101,Biologi Sel,Biologi,D003,"Yusuf Maharani, M.Si.",6,25,5
+KI102,Kimia Anorganik,Kimia,D001,"Prof. Dr. Indah Permata, M.Sc.",5,54,5
+MKU101,Kewarganegaraan,Mata Kuliah Umum,D006,"Dr. Wahyu Utami, Ph.D.",4,74,4
+MKU102,Bahasa Indonesia,Mata Kuliah Umum,D010,"Dr. Fitri Utami, Ph.D.",3,59,3
+KI103,Spektroskopi,Kimia,D009,"Agus Santoso, Ph.D.",6,64,5
+MA103,Aljabar Linear,Matematika,D011,"Dr. Rudi Wibowo, Ph.D.",7,73,5
+MKU103,Kuliah Kerja Nyata,Mata Kuliah Umum,D007,"Lestari Ramadhan, Ph.D.",5,56,5
+BI102,Mikrobiologi,Biologi,D009,"Agus Santoso, Ph.D.",6,56,4
+KI104,Kimia Polimer,Kimia,D010,"Dr. Fitri Utami, Ph.D.",7,50,4
+SI102,Penambangan Data,Sistem Informasi,D002,"Rizki Kusuma, Ph.D.",5,58,5
+SI103,Sistem Informasi Manajemen,Sistem Informasi,D008,"Dewi Kurniawan, Ph.D.",6,52,5
+SI104,Tata Kelola TI,Sistem Informasi,D005,"Rizki Utami, M.M.",3,37,3
+MKU104,Pendidikan Pancasila,Mata Kuliah Umum,D003,"Yusuf Maharani, M.Si.",3,32,3

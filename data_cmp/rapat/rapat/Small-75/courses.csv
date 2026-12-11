@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+KI101,Kimia Organik,Kimia,D004,"Andi Santoso, M.Si.",6,83,5
+MKU101,Pendidikan Agama,Mata Kuliah Umum,D001,"Dr. Sri Kusuma, Ph.D.",5,43,5
+MKU102,Penulisan Ilmiah,Mata Kuliah Umum,D001,"Dr. Sri Kusuma, Ph.D.",4,62,4
+FI101,Fisika Zat Padat,Fisika,D003,"Dr. Eko Nugroho, M.Si.",4,55,4
+IF101,Pemrograman Web,Teknik Informatika,D002,"Dr. Rudi Setiawan, Ph.D.",5,77,5
+IF102,Struktur Data,Teknik Informatika,D002,"Dr. Rudi Setiawan, Ph.D.",5,68,5
+FI102,Mekanika,Fisika,D003,"Dr. Eko Nugroho, M.Si.",6,20,5
+IF103,Sistem Operasi,Teknik Informatika,D001,"Dr. Sri Kusuma, Ph.D.",5,71,5
+MD101,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D004,"Andi Santoso, M.Si.",2,68,1
+KI102,Kimia Polimer,Kimia,D004,"Andi Santoso, M.Si.",3,36,3

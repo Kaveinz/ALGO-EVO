@@ -1,0 +1,136 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+BI101,Botani,"Prof. Dr. Joko Utami, M.P.",Senin,07:30-09:10,Ruang A101
+BI101,Botani,"Prof. Dr. Joko Utami, M.P.",Kamis,07:30-09:10,Ruang A103
+BI101,Botani,"Prof. Dr. Joko Utami, M.P.",Selasa,16:40-18:20,Ruang A101
+BI101,Botani,"Prof. Dr. Joko Utami, M.P.",Jumat,09:20-11:00,Ruang B101
+SI101,Enterprise Resource Planning,"Rizki Kusuma, Ph.D.",Kamis,09:20-11:00,Ruang A102
+SI101,Enterprise Resource Planning,"Rizki Kusuma, Ph.D.",Rabu,09:20-11:00,Ruang A104
+SI101,Enterprise Resource Planning,"Rizki Kusuma, Ph.D.",Selasa,11:10-12:50,Ruang B101
+SI101,Enterprise Resource Planning,"Rizki Kusuma, Ph.D.",Selasa,09:20-11:00,Ruang B101
+BI102,Fisiologi Tumbuhan,"Prof. Dr. Joko Utami, M.P.",Rabu,13:00-14:40,Ruang A104
+BI102,Fisiologi Tumbuhan,"Prof. Dr. Joko Utami, M.P.",Selasa,11:10-12:50,Ruang A101
+BI102,Fisiologi Tumbuhan,"Prof. Dr. Joko Utami, M.P.",Jumat,16:40-18:20,Ruang B101
+BI102,Fisiologi Tumbuhan,"Prof. Dr. Joko Utami, M.P.",Senin,11:10-12:50,Ruang A101
+BI102,Fisiologi Tumbuhan,"Prof. Dr. Joko Utami, M.P.",Kamis,09:20-11:00,Ruang A101
+IF101,Rekayasa Perangkat Lunak,"Eko Nugroho, M.Kom.",Selasa,16:40-18:20,Ruang B101
+IF101,Rekayasa Perangkat Lunak,"Eko Nugroho, M.Kom.",Jumat,09:20-11:00,Ruang A104
+IF101,Rekayasa Perangkat Lunak,"Eko Nugroho, M.Kom.",Selasa,07:30-09:10,Ruang A101
+IF101,Rekayasa Perangkat Lunak,"Eko Nugroho, M.Kom.",Kamis,09:20-11:00,Ruang A104
+IF101,Rekayasa Perangkat Lunak,"Eko Nugroho, M.Kom.",Jumat,11:10-12:50,Ruang A102
+IF101,Rekayasa Perangkat Lunak,"Eko Nugroho, M.Kom.",Jumat,07:30-09:10,Ruang B101
+MKU101,Kewirausahaan,"Eko Nugroho, M.Kom.",Jumat,13:00-14:40,Ruang A102
+MKU101,Kewirausahaan,"Eko Nugroho, M.Kom.",Selasa,13:00-14:40,Ruang A102
+MKU101,Kewirausahaan,"Eko Nugroho, M.Kom.",Kamis,14:50-16:30,Ruang A101
+MKU101,Kewirausahaan,"Eko Nugroho, M.Kom.",Selasa,14:50-16:30,Ruang A101
+FI101,Gelombang,"Dr. Rudi Susanto, Ph.D.",Selasa,16:40-18:20,Ruang A102
+FI101,Gelombang,"Dr. Rudi Susanto, Ph.D.",Kamis,11:10-12:50,Ruang A101
+FI101,Gelombang,"Dr. Rudi Susanto, Ph.D.",Senin,11:10-12:50,Ruang A104
+FI101,Gelombang,"Dr. Rudi Susanto, Ph.D.",Rabu,11:10-12:50,Ruang A103
+FI101,Gelombang,"Dr. Rudi Susanto, Ph.D.",Jumat,14:50-16:30,Ruang B101
+FI101,Gelombang,"Dr. Rudi Susanto, Ph.D.",Senin,13:00-14:40,Ruang B101
+FI101,Gelombang,"Dr. Rudi Susanto, Ph.D.",Selasa,09:20-11:00,Ruang A101
+MA101,Kalkulus I,"Budi Saputra, M.Si.",Senin,13:00-14:40,Ruang A104
+MA101,Kalkulus I,"Budi Saputra, M.Si.",Rabu,13:00-14:40,Ruang A102
+MA101,Kalkulus I,"Budi Saputra, M.Si.",Selasa,07:30-09:10,Ruang B101
+MA101,Kalkulus I,"Budi Saputra, M.Si.",Jumat,13:00-14:40,Ruang A103
+MA101,Kalkulus I,"Budi Saputra, M.Si.",Kamis,07:30-09:10,Ruang A102
+IF102,Jaringan Komputer,"Eko Nugroho, M.Kom.",Senin,16:40-18:20,Ruang A104
+IF102,Jaringan Komputer,"Eko Nugroho, M.Kom.",Kamis,11:10-12:50,Ruang A102
+IF102,Jaringan Komputer,"Eko Nugroho, M.Kom.",Jumat,16:40-18:20,Ruang A103
+IF102,Jaringan Komputer,"Eko Nugroho, M.Kom.",Rabu,14:50-16:30,Ruang A101
+IF102,Jaringan Komputer,"Eko Nugroho, M.Kom.",Rabu,09:20-11:00,Ruang A102
+KI101,Spektroskopi,"Dr. Hadi Ramadhan, M.Si.",Jumat,09:20-11:00,Ruang A103
+KI101,Spektroskopi,"Dr. Hadi Ramadhan, M.Si.",Selasa,07:30-09:10,Ruang A104
+KI101,Spektroskopi,"Dr. Hadi Ramadhan, M.Si.",Senin,14:50-16:30,Ruang A104
+KI102,Kimia Analitik,"Dr. Hadi Ramadhan, M.Si.",Senin,07:30-09:10,Ruang A103
+KI102,Kimia Analitik,"Dr. Hadi Ramadhan, M.Si.",Senin,09:20-11:00,Ruang A102
+KI102,Kimia Analitik,"Dr. Hadi Ramadhan, M.Si.",Kamis,16:40-18:20,Ruang A103
+KI102,Kimia Analitik,"Dr. Hadi Ramadhan, M.Si.",Selasa,11:10-12:50,Ruang A103
+KI102,Kimia Analitik,"Dr. Hadi Ramadhan, M.Si.",Selasa,14:50-16:30,Ruang B101
+MA102,Persamaan Diferensial,"Citra Rahayu, Ph.D.",Jumat,14:50-16:30,Ruang A102
+MA102,Persamaan Diferensial,"Citra Rahayu, Ph.D.",Selasa,14:50-16:30,Ruang A104
+MA102,Persamaan Diferensial,"Citra Rahayu, Ph.D.",Selasa,16:40-18:20,Ruang A103
+MA102,Persamaan Diferensial,"Citra Rahayu, Ph.D.",Kamis,11:10-12:50,Ruang A103
+MA102,Persamaan Diferensial,"Citra Rahayu, Ph.D.",Senin,11:10-12:50,Ruang B101
+ST101,Probabilitas,"Budi Saputra, M.Si.",Kamis,11:10-12:50,Ruang B101
+ST101,Probabilitas,"Budi Saputra, M.Si.",Kamis,09:20-11:00,Ruang B101
+ST101,Probabilitas,"Budi Saputra, M.Si.",Rabu,09:20-11:00,Ruang A101
+IF103,Pemrograman Web,"Maya Ramadhan, Ph.D.",Rabu,11:10-12:50,Ruang A104
+IF103,Pemrograman Web,"Maya Ramadhan, Ph.D.",Senin,07:30-09:10,Ruang B101
+IF103,Pemrograman Web,"Maya Ramadhan, Ph.D.",Kamis,13:00-14:40,Ruang A101
+IF103,Pemrograman Web,"Maya Ramadhan, Ph.D.",Selasa,13:00-14:40,Ruang A101
+ST102,Komputasi Statistik,"Dr. Nina Purnama, Ph.D.",Kamis,16:40-18:20,Ruang B101
+ST102,Komputasi Statistik,"Dr. Nina Purnama, Ph.D.",Selasa,11:10-12:50,Ruang A102
+ST102,Komputasi Statistik,"Dr. Nina Purnama, Ph.D.",Jumat,16:40-18:20,Ruang A104
+ST102,Komputasi Statistik,"Dr. Nina Purnama, Ph.D.",Selasa,16:40-18:20,Ruang A104
+ST102,Komputasi Statistik,"Dr. Nina Purnama, Ph.D.",Jumat,09:20-11:00,Ruang A102
+MD101,Biologi Dasar,"Dr. Rudi Susanto, Ph.D.",Rabu,13:00-14:40,Ruang A103
+MD101,Biologi Dasar,"Dr. Rudi Susanto, Ph.D.",Selasa,14:50-16:30,Ruang A103
+MKU102,Pendidikan Pancasila,"Budi Saputra, M.Si.",Kamis,14:50-16:30,Ruang A104
+MKU102,Pendidikan Pancasila,"Budi Saputra, M.Si.",Jumat,07:30-09:10,Ruang A104
+MKU102,Pendidikan Pancasila,"Budi Saputra, M.Si.",Jumat,14:50-16:30,Ruang A103
+BI103,Genetika,"Prof. Dr. Joko Utami, M.P.",Jumat,14:50-16:30,Ruang A101
+BI103,Genetika,"Prof. Dr. Joko Utami, M.P.",Kamis,13:00-14:40,Ruang A102
+BI103,Genetika,"Prof. Dr. Joko Utami, M.P.",Selasa,07:30-09:10,Ruang A103
+BI103,Genetika,"Prof. Dr. Joko Utami, M.P.",Kamis,16:40-18:20,Ruang A102
+BI103,Genetika,"Prof. Dr. Joko Utami, M.P.",Rabu,16:40-18:20,Ruang A101
+MA103,Matematika Diskrit,"Citra Rahayu, Ph.D.",Jumat,16:40-18:20,Ruang A102
+MA103,Matematika Diskrit,"Citra Rahayu, Ph.D.",Selasa,11:10-12:50,Ruang A104
+MA103,Matematika Diskrit,"Citra Rahayu, Ph.D.",Kamis,09:20-11:00,Ruang A103
+MA103,Matematika Diskrit,"Citra Rahayu, Ph.D.",Selasa,09:20-11:00,Ruang A103
+MA103,Matematika Diskrit,"Citra Rahayu, Ph.D.",Senin,14:50-16:30,Ruang B101
+SI102,Visualisasi Data,"Maya Ramadhan, Ph.D.",Senin,14:50-16:30,Ruang A102
+SI102,Visualisasi Data,"Maya Ramadhan, Ph.D.",Rabu,16:40-18:20,Ruang A102
+SI102,Visualisasi Data,"Maya Ramadhan, Ph.D.",Jumat,11:10-12:50,Ruang A104
+SI102,Visualisasi Data,"Maya Ramadhan, Ph.D.",Selasa,14:50-16:30,Ruang A102
+SI102,Visualisasi Data,"Maya Ramadhan, Ph.D.",Kamis,14:50-16:30,Ruang B101
+BI104,Ekologi,"Prof. Dr. Joko Utami, M.P.",Selasa,13:00-14:40,Ruang B101
+BI104,Ekologi,"Prof. Dr. Joko Utami, M.P.",Senin,09:20-11:00,Ruang A101
+BI104,Ekologi,"Prof. Dr. Joko Utami, M.P.",Senin,13:00-14:40,Ruang A103
+BI104,Ekologi,"Prof. Dr. Joko Utami, M.P.",Jumat,07:30-09:10,Ruang A101
+ST103,Metode Survei,"Rizki Kusuma, Ph.D.",Senin,11:10-12:50,Ruang A103
+ST103,Metode Survei,"Rizki Kusuma, Ph.D.",Selasa,07:30-09:10,Ruang A102
+ST103,Metode Survei,"Rizki Kusuma, Ph.D.",Rabu,14:50-16:30,Ruang A103
+ST103,Metode Survei,"Rizki Kusuma, Ph.D.",Senin,14:50-16:30,Ruang A101
+ST103,Metode Survei,"Rizki Kusuma, Ph.D.",Jumat,13:00-14:40,Ruang B101
+SI103,Analisis dan Perancangan Sistem,"Eko Nugroho, M.Kom.",Kamis,13:00-14:40,Ruang A104
+SI103,Analisis dan Perancangan Sistem,"Eko Nugroho, M.Kom.",Senin,09:20-11:00,Ruang A104
+SI103,Analisis dan Perancangan Sistem,"Eko Nugroho, M.Kom.",Senin,11:10-12:50,Ruang A102
+SI103,Analisis dan Perancangan Sistem,"Eko Nugroho, M.Kom.",Kamis,07:30-09:10,Ruang B101
+KI103,Kimia Anorganik,"Dr. Hadi Ramadhan, M.Si.",Jumat,11:10-12:50,Ruang A101
+KI103,Kimia Anorganik,"Dr. Hadi Ramadhan, M.Si.",Rabu,07:30-09:10,Ruang A104
+KI103,Kimia Anorganik,"Dr. Hadi Ramadhan, M.Si.",Senin,16:40-18:20,Ruang A101
+KI103,Kimia Anorganik,"Dr. Hadi Ramadhan, M.Si.",Rabu,09:20-11:00,Ruang B101
+KI103,Kimia Anorganik,"Dr. Hadi Ramadhan, M.Si.",Jumat,14:50-16:30,Ruang A104
+FI102,Fisika Zat Padat,"Citra Rahayu, Ph.D.",Kamis,16:40-18:20,Ruang A101
+FI102,Fisika Zat Padat,"Citra Rahayu, Ph.D.",Senin,16:40-18:20,Ruang A103
+FI102,Fisika Zat Padat,"Citra Rahayu, Ph.D.",Jumat,09:20-11:00,Ruang A101
+MD102,Bahasa Inggris,"Rizki Kusuma, Ph.D.",Senin,07:30-09:10,Ruang A104
+MD102,Bahasa Inggris,"Rizki Kusuma, Ph.D.",Senin,16:40-18:20,Ruang A102
+MD102,Bahasa Inggris,"Rizki Kusuma, Ph.D.",Jumat,07:30-09:10,Ruang A103
+MD102,Bahasa Inggris,"Rizki Kusuma, Ph.D.",Rabu,07:30-09:10,Ruang A102
+MA104,Pemodelan Matematika,"Citra Rahayu, Ph.D.",Jumat,11:10-12:50,Ruang B101
+MA104,Pemodelan Matematika,"Citra Rahayu, Ph.D.",Rabu,14:50-16:30,Ruang A102
+MA104,Pemodelan Matematika,"Citra Rahayu, Ph.D.",Selasa,13:00-14:40,Ruang A104
+MA104,Pemodelan Matematika,"Citra Rahayu, Ph.D.",Rabu,16:40-18:20,Ruang B101
+KI104,Kimia Fisika,"Dr. Hadi Ramadhan, M.Si.",Kamis,13:00-14:40,Ruang A103
+KI104,Kimia Fisika,"Dr. Hadi Ramadhan, M.Si.",Rabu,16:40-18:20,Ruang A104
+KI104,Kimia Fisika,"Dr. Hadi Ramadhan, M.Si.",Rabu,14:50-16:30,Ruang A104
+KI104,Kimia Fisika,"Dr. Hadi Ramadhan, M.Si.",Rabu,11:10-12:50,Ruang B101
+KI104,Kimia Fisika,"Dr. Hadi Ramadhan, M.Si.",Jumat,07:30-09:10,Ruang A102
+KI104,Kimia Fisika,"Dr. Hadi Ramadhan, M.Si.",Kamis,07:30-09:10,Ruang A104
+KI104,Kimia Fisika,"Dr. Hadi Ramadhan, M.Si.",Senin,13:00-14:40,Ruang A102
+ST104,Statistika Nonparametrik,"Dr. Nina Purnama, Ph.D.",Senin,16:40-18:20,Ruang B101
+ST104,Statistika Nonparametrik,"Dr. Nina Purnama, Ph.D.",Rabu,13:00-14:40,Ruang B101
+ST104,Statistika Nonparametrik,"Dr. Nina Purnama, Ph.D.",Selasa,13:00-14:40,Ruang A103
+ST104,Statistika Nonparametrik,"Dr. Nina Purnama, Ph.D.",Rabu,11:10-12:50,Ruang A101
+ST104,Statistika Nonparametrik,"Dr. Nina Purnama, Ph.D.",Kamis,14:50-16:30,Ruang A102
+FI103,Fisika Inti,"Dr. Rudi Susanto, Ph.D.",Rabu,09:20-11:00,Ruang A103
+FI103,Fisika Inti,"Dr. Rudi Susanto, Ph.D.",Senin,09:20-11:00,Ruang A103
+FI103,Fisika Inti,"Dr. Rudi Susanto, Ph.D.",Rabu,07:30-09:10,Ruang B101
+FI103,Fisika Inti,"Dr. Rudi Susanto, Ph.D.",Rabu,16:40-18:20,Ruang A103
+FI103,Fisika Inti,"Dr. Rudi Susanto, Ph.D.",Jumat,16:40-18:20,Ruang A101
+FI104,Elektromagnetika,"Dr. Rudi Susanto, Ph.D.",Senin,07:30-09:10,Ruang A102
+FI104,Elektromagnetika,"Dr. Rudi Susanto, Ph.D.",Jumat,13:00-14:40,Ruang A104
+FI104,Elektromagnetika,"Dr. Rudi Susanto, Ph.D.",Rabu,14:50-16:30,Ruang B101
+FI104,Elektromagnetika,"Dr. Rudi Susanto, Ph.D.",Kamis,14:50-16:30,Ruang A103

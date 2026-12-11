@@ -1,0 +1,23 @@
+course_id,course_name,day,day_name,period,time
+MKU101,Kuliah Kerja Nyata,2,Rabu,0,07:30-09:10
+MKU101,Kuliah Kerja Nyata,3,Kamis,2,11:10-12:50
+MKU101,Kuliah Kerja Nyata,3,Kamis,3,13:00-14:40
+KI101,Kimia Material,0,Senin,3,13:00-14:40
+KI101,Kimia Material,4,Jumat,0,07:30-09:10
+MA101,Aljabar Linear,0,Senin,0,07:30-09:10
+MA101,Aljabar Linear,1,Selasa,3,13:00-14:40
+BI101,Botani,2,Rabu,1,09:20-11:00
+BI101,Botani,4,Jumat,0,07:30-09:10
+MA102,Kalkulus I,0,Senin,1,09:20-11:00
+MA102,Kalkulus I,2,Rabu,0,07:30-09:10
+MA102,Kalkulus I,4,Jumat,1,09:20-11:00
+KI102,Kimia Anorganik,2,Rabu,2,11:10-12:50
+KI102,Kimia Anorganik,2,Rabu,3,13:00-14:40
+MA103,Persamaan Diferensial,0,Senin,2,11:10-12:50
+MA103,Persamaan Diferensial,1,Selasa,3,13:00-14:40
+MKU102,Kewarganegaraan,0,Senin,0,07:30-09:10
+MKU102,Kewarganegaraan,4,Jumat,2,11:10-12:50
+BI102,Fisiologi Tumbuhan,3,Kamis,2,11:10-12:50
+BI102,Fisiologi Tumbuhan,4,Jumat,2,11:10-12:50
+KI103,Kimia Lingkungan,0,Senin,2,11:10-12:50
+KI103,Kimia Lingkungan,2,Rabu,1,09:20-11:00

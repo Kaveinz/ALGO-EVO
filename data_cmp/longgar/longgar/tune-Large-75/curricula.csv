@@ -1,0 +1,29 @@
+curriculum_id,curriculum_name,course_id,course_name
+ST-S5,Statistika - Semester 5,ST102,Rancangan Percobaan
+ST-S5,Statistika - Semester 5,ST103,Metode Survei
+ST-S5,Statistika - Semester 5,ST104,Statistika Nonparametrik
+ST-S5,Statistika - Semester 5,ST101,Data Science
+MA-S3,Matematika - Semester 3,MA104,Riset Operasi
+MA-S3,Matematika - Semester 3,MA102,Matematika Diskrit
+MA-S3,Matematika - Semester 3,MA103,Metode Numerik
+MA-S3,Matematika - Semester 3,MA101,Teori Graf
+FI-S5,Fisika - Semester 5,FI101,Fisika Inti
+FI-S5,Fisika - Semester 5,FI102,Elektromagnetika
+FI-S5,Fisika - Semester 5,FI103,Fisika Modern
+FI-S5,Fisika - Semester 5,FI104,Gelombang
+BI-S5,Biologi - Semester 5,BI102,Genetika
+BI-S5,Biologi - Semester 5,BI103,Bioinformatika
+BI-S5,Biologi - Semester 5,BI101,Biokimia
+BI-S5,Biologi - Semester 5,BI104,Biologi Molekuler
+SI-S1,Sistem Informasi - Semester 1,SI101,Basis Data Lanjut
+SI-S1,Sistem Informasi - Semester 1,SI103,Analisis dan Perancangan Sistem
+SI-S1,Sistem Informasi - Semester 1,SI102,Business Intelligence
+SI-S1,Sistem Informasi - Semester 1,SI104,Sistem Informasi Manajemen
+KI-S7,Kimia - Semester 7,KI101,Kimia Fisika
+KI-S7,Kimia - Semester 7,KI102,Kimia Lingkungan
+KI-S7,Kimia - Semester 7,KI104,Spektroskopi
+KI-S7,Kimia - Semester 7,KI103,Kimia Material
+IF-S3,Teknik Informatika - Semester 3,IF104,Rekayasa Perangkat Lunak
+IF-S3,Teknik Informatika - Semester 3,IF103,Pemrograman Web
+IF-S3,Teknik Informatika - Semester 3,IF101,Pemrograman Mobile
+IF-S3,Teknik Informatika - Semester 3,IF102,Keamanan Informasi

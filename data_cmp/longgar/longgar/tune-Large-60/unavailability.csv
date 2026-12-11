@@ -1,0 +1,121 @@
+course_id,course_name,day,day_name,period,time
+MA101,Kalkulus II,0,Senin,5,16:40-18:20
+MA101,Kalkulus II,1,Selasa,0,07:30-09:10
+MA101,Kalkulus II,1,Selasa,1,09:20-11:00
+MA101,Kalkulus II,3,Kamis,0,07:30-09:10
+KI101,Biokimia Dasar,0,Senin,3,13:00-14:40
+KI101,Biokimia Dasar,1,Selasa,3,13:00-14:40
+KI101,Biokimia Dasar,1,Selasa,5,16:40-18:20
+KI101,Biokimia Dasar,4,Jumat,1,09:20-11:00
+MKU101,Pendidikan Agama,0,Senin,5,16:40-18:20
+MKU101,Pendidikan Agama,2,Rabu,1,09:20-11:00
+MKU101,Pendidikan Agama,3,Kamis,3,13:00-14:40
+MKU101,Pendidikan Agama,3,Kamis,4,14:50-16:30
+FI101,Mekanika,0,Senin,3,13:00-14:40
+FI101,Mekanika,2,Rabu,5,16:40-18:20
+FI101,Mekanika,3,Kamis,3,13:00-14:40
+FI101,Mekanika,4,Jumat,1,09:20-11:00
+BI101,Bioinformatika,0,Senin,1,09:20-11:00
+BI101,Bioinformatika,2,Rabu,0,07:30-09:10
+BI101,Bioinformatika,2,Rabu,2,11:10-12:50
+BI101,Bioinformatika,4,Jumat,5,16:40-18:20
+FI102,Fisika Inti,1,Selasa,3,13:00-14:40
+FI102,Fisika Inti,2,Rabu,1,09:20-11:00
+FI102,Fisika Inti,2,Rabu,2,11:10-12:50
+FI102,Fisika Inti,3,Kamis,1,09:20-11:00
+ST101,Analisis Regresi,0,Senin,2,11:10-12:50
+ST101,Analisis Regresi,0,Senin,3,13:00-14:40
+ST101,Analisis Regresi,2,Rabu,5,16:40-18:20
+ST101,Analisis Regresi,3,Kamis,4,14:50-16:30
+KI102,Elektrokimia,0,Senin,5,16:40-18:20
+KI102,Elektrokimia,3,Kamis,0,07:30-09:10
+KI102,Elektrokimia,3,Kamis,2,11:10-12:50
+KI102,Elektrokimia,4,Jumat,5,16:40-18:20
+ST102,Analisis Data Kategorik,0,Senin,5,16:40-18:20
+ST102,Analisis Data Kategorik,1,Selasa,4,14:50-16:30
+ST102,Analisis Data Kategorik,3,Kamis,0,07:30-09:10
+ST102,Analisis Data Kategorik,3,Kamis,5,16:40-18:20
+IF101,Komputasi Awan,1,Selasa,2,11:10-12:50
+IF101,Komputasi Awan,2,Rabu,1,09:20-11:00
+IF101,Komputasi Awan,3,Kamis,0,07:30-09:10
+IF101,Komputasi Awan,3,Kamis,3,13:00-14:40
+SI101,Sistem Informasi Manajemen,0,Senin,1,09:20-11:00
+SI101,Sistem Informasi Manajemen,0,Senin,4,14:50-16:30
+SI101,Sistem Informasi Manajemen,2,Rabu,1,09:20-11:00
+SI101,Sistem Informasi Manajemen,4,Jumat,1,09:20-11:00
+FI103,Optika,1,Selasa,3,13:00-14:40
+FI103,Optika,3,Kamis,1,09:20-11:00
+FI103,Optika,3,Kamis,2,11:10-12:50
+FI103,Optika,3,Kamis,4,14:50-16:30
+KI103,Spektroskopi,0,Senin,2,11:10-12:50
+KI103,Spektroskopi,1,Selasa,0,07:30-09:10
+KI103,Spektroskopi,1,Selasa,5,16:40-18:20
+KI103,Spektroskopi,4,Jumat,3,13:00-14:40
+MA102,Analisis Real,1,Selasa,4,14:50-16:30
+MA102,Analisis Real,3,Kamis,1,09:20-11:00
+MA102,Analisis Real,4,Jumat,3,13:00-14:40
+MA102,Analisis Real,4,Jumat,4,14:50-16:30
+MA103,Riset Operasi,0,Senin,0,07:30-09:10
+MA103,Riset Operasi,3,Kamis,0,07:30-09:10
+MA103,Riset Operasi,3,Kamis,2,11:10-12:50
+MA103,Riset Operasi,4,Jumat,5,16:40-18:20
+MA104,Aljabar Linear,0,Senin,3,13:00-14:40
+MA104,Aljabar Linear,2,Rabu,4,14:50-16:30
+MA104,Aljabar Linear,3,Kamis,2,11:10-12:50
+MA104,Aljabar Linear,4,Jumat,5,16:40-18:20
+SI102,Visualisasi Data,0,Senin,5,16:40-18:20
+SI102,Visualisasi Data,1,Selasa,1,09:20-11:00
+SI102,Visualisasi Data,1,Selasa,3,13:00-14:40
+SI102,Visualisasi Data,3,Kamis,4,14:50-16:30
+SI103,E-Commerce,0,Senin,0,07:30-09:10
+SI103,E-Commerce,2,Rabu,0,07:30-09:10
+SI103,E-Commerce,3,Kamis,1,09:20-11:00
+SI103,E-Commerce,3,Kamis,4,14:50-16:30
+FI104,Termodinamika,0,Senin,2,11:10-12:50
+FI104,Termodinamika,1,Selasa,1,09:20-11:00
+FI104,Termodinamika,2,Rabu,4,14:50-16:30
+FI104,Termodinamika,3,Kamis,4,14:50-16:30
+KI104,Kimia Material,0,Senin,0,07:30-09:10
+KI104,Kimia Material,1,Selasa,0,07:30-09:10
+KI104,Kimia Material,4,Jumat,2,11:10-12:50
+KI104,Kimia Material,4,Jumat,3,13:00-14:40
+IF102,Pemrograman Mobile,1,Selasa,0,07:30-09:10
+IF102,Pemrograman Mobile,1,Selasa,3,13:00-14:40
+IF102,Pemrograman Mobile,2,Rabu,2,11:10-12:50
+IF102,Pemrograman Mobile,4,Jumat,4,14:50-16:30
+BI102,Zoologi,0,Senin,1,09:20-11:00
+BI102,Zoologi,1,Selasa,2,11:10-12:50
+BI102,Zoologi,1,Selasa,3,13:00-14:40
+BI102,Zoologi,3,Kamis,3,13:00-14:40
+BI103,Genetika,0,Senin,5,16:40-18:20
+BI103,Genetika,2,Rabu,0,07:30-09:10
+BI103,Genetika,2,Rabu,4,14:50-16:30
+BI103,Genetika,4,Jumat,4,14:50-16:30
+IF103,Interaksi Manusia dan Komputer,0,Senin,5,16:40-18:20
+IF103,Interaksi Manusia dan Komputer,1,Selasa,0,07:30-09:10
+IF103,Interaksi Manusia dan Komputer,1,Selasa,5,16:40-18:20
+IF103,Interaksi Manusia dan Komputer,2,Rabu,0,07:30-09:10
+SI104,Audit Sistem Informasi,0,Senin,5,16:40-18:20
+SI104,Audit Sistem Informasi,3,Kamis,4,14:50-16:30
+SI104,Audit Sistem Informasi,4,Jumat,2,11:10-12:50
+SI104,Audit Sistem Informasi,4,Jumat,5,16:40-18:20
+BI104,Mikrobiologi,0,Senin,2,11:10-12:50
+BI104,Mikrobiologi,1,Selasa,4,14:50-16:30
+BI104,Mikrobiologi,3,Kamis,2,11:10-12:50
+BI104,Mikrobiologi,4,Jumat,0,07:30-09:10
+ST103,Probabilitas,0,Senin,2,11:10-12:50
+ST103,Probabilitas,0,Senin,3,13:00-14:40
+ST103,Probabilitas,0,Senin,5,16:40-18:20
+ST103,Probabilitas,2,Rabu,4,14:50-16:30
+MKU102,Kewarganegaraan,0,Senin,5,16:40-18:20
+MKU102,Kewarganegaraan,1,Selasa,4,14:50-16:30
+MKU102,Kewarganegaraan,4,Jumat,1,09:20-11:00
+MKU102,Kewarganegaraan,4,Jumat,2,11:10-12:50
+IF104,Pengantar Data Science,0,Senin,2,11:10-12:50
+IF104,Pengantar Data Science,1,Selasa,4,14:50-16:30
+IF104,Pengantar Data Science,2,Rabu,4,14:50-16:30
+IF104,Pengantar Data Science,3,Kamis,4,14:50-16:30
+ST104,Deret Waktu,0,Senin,1,09:20-11:00
+ST104,Deret Waktu,1,Selasa,5,16:40-18:20
+ST104,Deret Waktu,3,Kamis,3,13:00-14:40
+ST104,Deret Waktu,4,Jumat,2,11:10-12:50

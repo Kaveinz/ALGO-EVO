@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+ST101,Deret Waktu,Statistika,D005,"Yusuf Lestari, Ph.D.",2,24,1
+IF101,Interaksi Manusia dan Komputer,Teknik Informatika,D001,"Dr. Eko Santoso, M.T.",5,47,4
+BI101,Zoologi,Biologi,D006,"Dewi Rahayu, Ph.D.",3,59,3
+FI101,Optika,Fisika,D006,"Dewi Rahayu, Ph.D.",4,21,4
+ST102,Statistika Matematika,Statistika,D008,"Dr. Joko Kusuma, Ph.D.",5,40,5
+ST103,Probabilitas,Statistika,D005,"Yusuf Lestari, Ph.D.",7,32,5
+SI101,Audit Sistem Informasi,Sistem Informasi,D009,"Rina Kusuma, M.M.",7,63,4
+IF102,Kecerdasan Buatan,Teknik Informatika,D007,"Maya Lestari, M.Kom.",7,26,5
+FI102,Fisika Kuantum,Fisika,D002,"Hadi Utami, M.Sc.",6,55,4
+MKU101,Bahasa Indonesia,Mata Kuliah Umum,D008,"Dr. Joko Kusuma, Ph.D.",2,37,2
+SI102,Visualisasi Data,Sistem Informasi,D011,"Dr. Putri Kusuma, M.Kom.",4,73,3
+FI103,Elektromagnetika,Fisika,D003,"Prof. Dr. Dimas Saputra, M.Sc.",2,59,1
+BI102,Fisiologi Tumbuhan,Biologi,D004,"Tony Handoko, Ph.D.",5,39,5
+MKU102,Penulisan Ilmiah,Mata Kuliah Umum,D001,"Dr. Eko Santoso, M.T.",3,60,3
+IF103,Pemrograman Mobile,Teknik Informatika,D007,"Maya Lestari, M.Kom.",6,41,4
+MKU103,Pendidikan Pancasila,Mata Kuliah Umum,D010,"Ratna Handoko, M.Hum.",5,56,4
+MKU104,Kewarganegaraan,Mata Kuliah Umum,D002,"Hadi Utami, M.Sc.",3,71,3
+SI103,Manajemen Proyek TI,Sistem Informasi,D009,"Rina Kusuma, M.M.",3,30,3
+FI104,Fisika Modern,Fisika,D003,"Prof. Dr. Dimas Saputra, M.Sc.",5,44,5
+BI103,Biologi Sel,Biologi,D004,"Tony Handoko, Ph.D.",6,61,5

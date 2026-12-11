@@ -1,0 +1,61 @@
+course_id,course_name,day,day_name,period,time
+KI101,Kimia Material,1,Selasa,4,14:50-16:30
+KI101,Kimia Material,2,Rabu,4,14:50-16:30
+KI101,Kimia Material,4,Jumat,1,09:20-11:00
+KI102,Kimia Polimer,1,Selasa,3,13:00-14:40
+KI102,Kimia Polimer,3,Kamis,1,09:20-11:00
+KI102,Kimia Polimer,4,Jumat,2,11:10-12:50
+ST101,Probabilitas,0,Senin,0,07:30-09:10
+ST101,Probabilitas,2,Rabu,2,11:10-12:50
+ST101,Probabilitas,2,Rabu,4,14:50-16:30
+IF101,Machine Learning,0,Senin,2,11:10-12:50
+IF101,Machine Learning,2,Rabu,4,14:50-16:30
+IF101,Machine Learning,3,Kamis,4,14:50-16:30
+ST102,Komputasi Statistik,0,Senin,3,13:00-14:40
+ST102,Komputasi Statistik,0,Senin,4,14:50-16:30
+ST102,Komputasi Statistik,2,Rabu,3,13:00-14:40
+IF102,Pemrograman Web,0,Senin,4,14:50-16:30
+IF102,Pemrograman Web,2,Rabu,2,11:10-12:50
+IF102,Pemrograman Web,2,Rabu,4,14:50-16:30
+KI103,Kimia Anorganik,0,Senin,3,13:00-14:40
+KI103,Kimia Anorganik,1,Selasa,1,09:20-11:00
+KI103,Kimia Anorganik,1,Selasa,4,14:50-16:30
+MKU101,Metodologi Penelitian,0,Senin,1,09:20-11:00
+MKU101,Metodologi Penelitian,3,Kamis,1,09:20-11:00
+MKU101,Metodologi Penelitian,3,Kamis,4,14:50-16:30
+KI104,Kimia Fisika,0,Senin,0,07:30-09:10
+KI104,Kimia Fisika,0,Senin,3,13:00-14:40
+KI104,Kimia Fisika,4,Jumat,4,14:50-16:30
+MA101,Kalkulus II,0,Senin,3,13:00-14:40
+MA101,Kalkulus II,1,Selasa,2,11:10-12:50
+MA101,Kalkulus II,2,Rabu,4,14:50-16:30
+MA102,Aljabar Abstrak,2,Rabu,3,13:00-14:40
+MA102,Aljabar Abstrak,3,Kamis,1,09:20-11:00
+MA102,Aljabar Abstrak,3,Kamis,3,13:00-14:40
+MKU102,Pendidikan Agama,2,Rabu,1,09:20-11:00
+MKU102,Pendidikan Agama,2,Rabu,3,13:00-14:40
+MKU102,Pendidikan Agama,4,Jumat,4,14:50-16:30
+SI101,Manajemen Proyek TI,0,Senin,0,07:30-09:10
+SI101,Manajemen Proyek TI,2,Rabu,4,14:50-16:30
+SI101,Manajemen Proyek TI,4,Jumat,2,11:10-12:50
+ST103,Statistika Bayesian,2,Rabu,0,07:30-09:10
+ST103,Statistika Bayesian,3,Kamis,2,11:10-12:50
+ST103,Statistika Bayesian,4,Jumat,1,09:20-11:00
+SI102,Basis Data Lanjut,0,Senin,3,13:00-14:40
+SI102,Basis Data Lanjut,2,Rabu,1,09:20-11:00
+SI102,Basis Data Lanjut,3,Kamis,3,13:00-14:40
+SI103,Pemodelan Proses Bisnis,1,Selasa,3,13:00-14:40
+SI103,Pemodelan Proses Bisnis,4,Jumat,0,07:30-09:10
+SI103,Pemodelan Proses Bisnis,4,Jumat,1,09:20-11:00
+ST104,Analisis Multivariat,0,Senin,2,11:10-12:50
+ST104,Analisis Multivariat,1,Selasa,3,13:00-14:40
+ST104,Analisis Multivariat,3,Kamis,0,07:30-09:10
+MA103,Kalkulus I,0,Senin,3,13:00-14:40
+MA103,Kalkulus I,2,Rabu,1,09:20-11:00
+MA103,Kalkulus I,3,Kamis,2,11:10-12:50
+SI104,Sistem Informasi Manajemen,1,Selasa,0,07:30-09:10
+SI104,Sistem Informasi Manajemen,1,Selasa,4,14:50-16:30
+SI104,Sistem Informasi Manajemen,3,Kamis,0,07:30-09:10
+IF103,Rekayasa Perangkat Lunak,2,Rabu,0,07:30-09:10
+IF103,Rekayasa Perangkat Lunak,2,Rabu,4,14:50-16:30
+IF103,Rekayasa Perangkat Lunak,3,Kamis,0,07:30-09:10

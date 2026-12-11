@@ -1,27 +1,28 @@
 curriculum_id,curriculum_name,course_id,course_name
-MA-S7,Matematika - Semester 7,MD104,Biologi Dasar
-MA-S7,Matematika - Semester 7,MA101,Pemodelan Matematika
-MA-S7,Matematika - Semester 7,MA102,Aljabar Abstrak
-MA-S7,Matematika - Semester 7,MD105,Matematika Dasar
-MA-S7,Matematika - Semester 7,MD103,Pengantar Teknologi Informasi
-KI-S7,Kimia - Semester 7,KI102,Kimia Lingkungan
-KI-S7,Kimia - Semester 7,KI103,Kimia Material
-KI-S7,Kimia - Semester 7,MD102,Bahasa Inggris
-KI-S7,Kimia - Semester 7,MD106,Statistika Dasar
-KI-S7,Kimia - Semester 7,KI101,Kimia Polimer
-FI-S1,Fisika - Semester 1,MD101,Ilmu Pengetahuan Alam Dasar
-FI-S1,Fisika - Semester 1,FI103,Fisika Komputasi
-FI-S1,Fisika - Semester 1,FI101,Elektromagnetika
-FI-S1,Fisika - Semester 1,FI104,Termodinamika
-FI-S1,Fisika - Semester 1,FI102,Optika
-FI-S1,Fisika - Semester 1,MD105,Matematika Dasar
-SI-S3,Sistem Informasi - Semester 3,SI103,Visualisasi Data
-SI-S3,Sistem Informasi - Semester 3,SI104,Tata Kelola TI
-SI-S3,Sistem Informasi - Semester 3,SI101,Analisis dan Perancangan Sistem
-SI-S3,Sistem Informasi - Semester 3,SI102,Sistem Informasi Manajemen
-SI-S3,Sistem Informasi - Semester 3,MD101,Ilmu Pengetahuan Alam Dasar
-ST-S5,Statistika - Semester 5,ST101,Komputasi Statistik
-ST-S5,Statistika - Semester 5,MD104,Biologi Dasar
-ST-S5,Statistika - Semester 5,MD102,Bahasa Inggris
-ST-S5,Statistika - Semester 5,MD106,Statistika Dasar
-ST-S5,Statistika - Semester 5,MD103,Pengantar Teknologi Informasi
+SI-S5,Sistem Informasi - Semester 5,MD105,Biologi Dasar
+SI-S5,Sistem Informasi - Semester 5,SI101,Visualisasi Data
+SI-S5,Sistem Informasi - Semester 5,SI102,Sistem Informasi Manajemen
+SI-S5,Sistem Informasi - Semester 5,MD106,Bahasa Inggris
+SI-S5,Sistem Informasi - Semester 5,MD103,Matematika Dasar
+KI-S5,Kimia - Semester 5,KI101,Kimia Polimer
+KI-S5,Kimia - Semester 5,MD107,Pengantar Teknologi Informasi
+KI-S5,Kimia - Semester 5,KI103,Kimia Fisika
+KI-S5,Kimia - Semester 5,KI104,Spektroskopi
+KI-S5,Kimia - Semester 5,KI102,Kimia Lingkungan
+BI-S5,Biologi - Semester 5,MD104,Statistika Dasar
+BI-S5,Biologi - Semester 5,BI102,Genetika
+BI-S5,Biologi - Semester 5,MD102,Ilmu Pengetahuan Alam Dasar
+BI-S5,Biologi - Semester 5,BI103,Botani
+BI-S5,Biologi - Semester 5,BI101,Ekologi
+BI-S5,Biologi - Semester 5,MD101,Logika dan Himpunan
+IF-S3,Teknik Informatika - Semester 3,IF103,Struktur Data
+IF-S3,Teknik Informatika - Semester 3,IF101,Basis Data
+IF-S3,Teknik Informatika - Semester 3,IF102,Kecerdasan Buatan
+IF-S3,Teknik Informatika - Semester 3,MD104,Statistika Dasar
+IF-S3,Teknik Informatika - Semester 3,MD106,Bahasa Inggris
+IF-S3,Teknik Informatika - Semester 3,MD101,Logika dan Himpunan
+MA-S7,Matematika - Semester 7,MA101,Kalkulus I
+MA-S7,Matematika - Semester 7,MD105,Biologi Dasar
+MA-S7,Matematika - Semester 7,MD102,Ilmu Pengetahuan Alam Dasar
+MA-S7,Matematika - Semester 7,MD107,Pengantar Teknologi Informasi
+MA-S7,Matematika - Semester 7,MD103,Matematika Dasar

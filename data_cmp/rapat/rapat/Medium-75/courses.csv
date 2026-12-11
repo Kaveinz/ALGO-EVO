@@ -1,0 +1,21 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+ST101,Komputasi Statistik,Statistika,D003,"Dr. Putri Santoso, M.Kom.",2,22,2
+ST102,Data Science,Statistika,D003,"Dr. Putri Santoso, M.Kom.",2,27,2
+ST103,Analisis Data Kategorik,Statistika,D005,"Rudi Purnama, M.T.",3,51,3
+BI101,Mikrobiologi,Biologi,D002,"Nur Santoso, M.P.",4,34,3
+FI101,Optika,Fisika,D001,"Andi Kurniawan, M.Si.",3,68,3
+BI102,Ekologi,Biologi,D002,"Nur Santoso, M.P.",2,28,1
+IF101,Keamanan Informasi,Teknik Informatika,D003,"Dr. Putri Santoso, M.Kom.",3,29,3
+IF102,Pemrograman Mobile,Teknik Informatika,D006,"Wahyu Handoko, M.Kom.",3,26,3
+ST104,Statistika Nonparametrik,Statistika,D003,"Dr. Putri Santoso, M.Kom.",4,36,4
+KI101,Kimia Fisika,Kimia,D004,"Dr. Ayu Lestari, M.Si.",7,29,5
+KI102,Kimia Organik,Kimia,D004,"Dr. Ayu Lestari, M.Si.",6,31,4
+MKU101,Pendidikan Agama,Mata Kuliah Umum,D002,"Nur Santoso, M.P.",3,73,3
+FI102,Fisika Modern,Fisika,D001,"Andi Kurniawan, M.Si.",4,82,4
+IF103,Basis Data,Teknik Informatika,D006,"Wahyu Handoko, M.Kom.",7,33,5
+FI103,Fisika Inti,Fisika,D001,"Andi Kurniawan, M.Si.",5,25,5
+MD101,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D002,"Nur Santoso, M.P.",4,75,3
+IF104,Kecerdasan Buatan,Teknik Informatika,D005,"Rudi Purnama, M.T.",4,39,4
+MD102,Matematika Dasar,Mata Kuliah Dasar,D005,"Rudi Purnama, M.T.",4,32,3
+FI104,Termodinamika,Fisika,D001,"Andi Kurniawan, M.Si.",2,22,2
+BI103,Biologi Sel,Biologi,D007,"Ratna Firmansyah, M.P.",3,55,3

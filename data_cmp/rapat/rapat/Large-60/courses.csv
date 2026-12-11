@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MD101,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D005,"Prof. Dr. Ratna Handoko, M.P.",3,68,3
+MD102,Statistika Dasar,Mata Kuliah Dasar,D003,"Dr. Maya Santoso, Ph.D.",3,62,3
+SI101,E-Commerce,Sistem Informasi,D006,"Nur Permata, M.Kom.",2,53,2
+MD103,Fisika Dasar,Mata Kuliah Dasar,D008,"Dr. Eko Wijaya, Ph.D.",3,36,3
+IF101,Pemrograman Web,Teknik Informatika,D001,"Dr. Tony Kusuma, M.T.",2,35,2
+MD104,Algoritma Dasar,Mata Kuliah Dasar,D003,"Dr. Maya Santoso, Ph.D.",2,63,1
+FI101,Mekanika,Fisika,D002,"Dr. Nur Maharani, M.Sc.",3,21,3
+KI101,Elektrokimia,Kimia,D004,"Dr. Yusuf Wibowo, Ph.D.",3,64,3
+MD105,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D007,"Dr. Wahyu Susanto, M.T.",3,21,3
+ST101,Statistika Matematika,Statistika,D001,"Dr. Tony Kusuma, M.T.",2,29,2
+SI102,Visualisasi Data,Sistem Informasi,D006,"Nur Permata, M.Kom.",3,52,2
+MA101,Pemodelan Matematika,Matematika,D003,"Dr. Maya Santoso, Ph.D.",2,81,2
+IF102,Algoritma dan Pemrograman,Teknik Informatika,D007,"Dr. Wahyu Susanto, M.T.",3,64,3
+BI101,Mikrobiologi,Biologi,D005,"Prof. Dr. Ratna Handoko, M.P.",3,28,2
+IF103,Rekayasa Perangkat Lunak,Teknik Informatika,D001,"Dr. Tony Kusuma, M.T.",2,50,2
+KI102,Kimia Material,Kimia,D002,"Dr. Nur Maharani, M.Sc.",5,50,5
+SI103,Pemodelan Proses Bisnis,Sistem Informasi,D007,"Dr. Wahyu Susanto, M.T.",5,39,4
+MD106,Matematika Dasar,Mata Kuliah Dasar,D004,"Dr. Yusuf Wibowo, Ph.D.",2,33,2
+MD107,Logika dan Himpunan,Mata Kuliah Dasar,D002,"Dr. Nur Maharani, M.Sc.",4,84,4
+FI102,Fisika Inti,Fisika,D003,"Dr. Maya Santoso, Ph.D.",3,84,3
+FI103,Optika,Fisika,D004,"Dr. Yusuf Wibowo, Ph.D.",2,31,2
+MD108,Biologi Dasar,Mata Kuliah Dasar,D007,"Dr. Wahyu Susanto, M.T.",3,42,3
+KI103,Kimia Organik,Kimia,D005,"Prof. Dr. Ratna Handoko, M.P.",5,82,5
+MD109,Kimia Dasar,Mata Kuliah Dasar,D009,"Andi Permata, M.Sc.",6,23,5
+SI104,Tata Kelola TI,Sistem Informasi,D006,"Nur Permata, M.Kom.",2,44,2
+KI104,Kimia Analitik,Kimia,D008,"Dr. Eko Wijaya, Ph.D.",3,83,2
+MD110,Bahasa Inggris,Mata Kuliah Dasar,D004,"Dr. Yusuf Wibowo, Ph.D.",2,60,1
+MD111,Biologi Dasar Lanjut,Mata Kuliah Dasar,D001,"Dr. Tony Kusuma, M.T.",5,38,5
+FI104,Fisika Zat Padat,Fisika,D002,"Dr. Nur Maharani, M.Sc.",2,82,1
+SI105,Enterprise Resource Planning,Sistem Informasi,D006,"Nur Permata, M.Kom.",2,77,1

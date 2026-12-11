@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MKU101,Metodologi Penelitian,Mata Kuliah Umum,D001,"Dr. Siti Permata, M.Si.",5,80,5
+IF101,Komputasi Awan,Teknik Informatika,D004,"Dr. Putri Rahayu, M.Kom.",4,71,3
+FI101,Gelombang,Fisika,D001,"Dr. Siti Permata, M.Si.",6,39,4
+ST101,Analisis Multivariat,Statistika,D005,"Rina Nugroho, M.Stat.",7,43,5
+MKU102,Pendidikan Pancasila,Mata Kuliah Umum,D002,"Dr. Fitri Utami, Ph.D.",4,79,3
+IF102,Pengolahan Citra Digital,Teknik Informatika,D004,"Dr. Putri Rahayu, M.Kom.",5,82,5
+IF103,Rekayasa Perangkat Lunak,Teknik Informatika,D004,"Dr. Putri Rahayu, M.Kom.",7,65,5
+ST102,Metode Survei,Statistika,D002,"Dr. Fitri Utami, Ph.D.",5,28,5
+MKU103,Kewirausahaan,Mata Kuliah Umum,D001,"Dr. Siti Permata, M.Si.",4,79,3
+FI102,Fisika Kuantum,Fisika,D003,"Dr. Andi Ramadhan, M.Sc.",7,27,4

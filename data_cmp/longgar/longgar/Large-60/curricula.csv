@@ -1,0 +1,29 @@
+curriculum_id,curriculum_name,course_id,course_name
+BI-S1,Biologi - Semester 1,BI104,Ekologi
+BI-S1,Biologi - Semester 1,BI103,Biologi Sel
+BI-S1,Biologi - Semester 1,BI101,Zoologi
+BI-S1,Biologi - Semester 1,BI102,Mikrobiologi
+KI-S5,Kimia - Semester 5,KI103,Kimia Organik
+KI-S5,Kimia - Semester 5,KI102,Kimia Material
+KI-S5,Kimia - Semester 5,KI104,Biokimia Dasar
+KI-S5,Kimia - Semester 5,KI101,Kimia Anorganik
+IF-S7,Teknik Informatika - Semester 7,IF104,Interaksi Manusia dan Komputer
+IF-S7,Teknik Informatika - Semester 7,IF102,Algoritma dan Pemrograman
+IF-S7,Teknik Informatika - Semester 7,IF103,Keamanan Informasi
+IF-S7,Teknik Informatika - Semester 7,IF101,Basis Data
+SI-S7,Sistem Informasi - Semester 7,SI103,Pemodelan Proses Bisnis
+SI-S7,Sistem Informasi - Semester 7,SI101,Audit Sistem Informasi
+SI-S7,Sistem Informasi - Semester 7,SI102,Visualisasi Data
+SI-S7,Sistem Informasi - Semester 7,SI104,Tata Kelola TI
+FI-S7,Fisika - Semester 7,FI103,Mekanika
+FI-S7,Fisika - Semester 7,FI104,Gelombang
+FI-S7,Fisika - Semester 7,FI102,Fisika Komputasi
+FI-S7,Fisika - Semester 7,FI101,Fisika Inti
+ST-S1,Statistika - Semester 1,ST101,Analisis Data Kategorik
+ST-S1,Statistika - Semester 1,ST103,Komputasi Statistik
+ST-S1,Statistika - Semester 1,ST104,Analisis Regresi
+ST-S1,Statistika - Semester 1,ST102,Statistika Matematika
+MA-S5,Matematika - Semester 5,MA103,Riset Operasi
+MA-S5,Matematika - Semester 5,MA102,Pemodelan Matematika
+MA-S5,Matematika - Semester 5,MA101,Metode Numerik
+MA-S5,Matematika - Semester 5,MA104,Aljabar Abstrak

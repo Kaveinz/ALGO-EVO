@@ -1,0 +1,23 @@
+course_id,course_name,day,day_name,period,time
+MA101,Riset Operasi,1,Selasa,1,09:20-11:00
+MA101,Riset Operasi,3,Kamis,2,11:10-12:50
+FI101,Fisika Inti,0,Senin,3,13:00-14:40
+FI101,Fisika Inti,2,Rabu,0,07:30-09:10
+FI102,Fisika Kuantum,2,Rabu,0,07:30-09:10
+FI102,Fisika Kuantum,2,Rabu,2,11:10-12:50
+SI101,Analisis dan Perancangan Sistem,3,Kamis,1,09:20-11:00
+SI101,Analisis dan Perancangan Sistem,4,Jumat,0,07:30-09:10
+MKU101,Etika Profesi,0,Senin,0,07:30-09:10
+MKU101,Etika Profesi,0,Senin,2,11:10-12:50
+MKU102,Pendidikan Pancasila,0,Senin,1,09:20-11:00
+MKU102,Pendidikan Pancasila,3,Kamis,2,11:10-12:50
+SI102,Business Intelligence,1,Selasa,0,07:30-09:10
+SI102,Business Intelligence,2,Rabu,2,11:10-12:50
+FI103,Mekanika,2,Rabu,0,07:30-09:10
+FI103,Mekanika,3,Kamis,3,13:00-14:40
+SI103,Enterprise Resource Planning,3,Kamis,1,09:20-11:00
+SI103,Enterprise Resource Planning,3,Kamis,3,13:00-14:40
+SI103,Enterprise Resource Planning,4,Jumat,0,07:30-09:10
+MA102,Kalkulus II,0,Senin,0,07:30-09:10
+MA102,Kalkulus II,1,Selasa,3,13:00-14:40
+MA102,Kalkulus II,4,Jumat,0,07:30-09:10

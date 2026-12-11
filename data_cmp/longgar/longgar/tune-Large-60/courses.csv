@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MA101,Kalkulus II,Matematika,D012,"Dr. Nina Saputra, M.Kom.",2,23,2
+KI101,Biokimia Dasar,Kimia,D002,"Bambang Kurniawan, Ph.D.",3,29,3
+MKU101,Pendidikan Agama,Mata Kuliah Umum,D011,"Nina Lestari, M.Si.",2,32,1
+FI101,Mekanika,Fisika,D006,"Dr. Joko Wijaya, Ph.D.",3,56,3
+BI101,Bioinformatika,Biologi,D007,"Joko Kusuma, Ph.D.",4,30,3
+FI102,Fisika Inti,Fisika,D006,"Dr. Joko Wijaya, Ph.D.",2,52,1
+ST101,Analisis Regresi,Statistika,D013,"Prof. Dr. Rudi Saputra, M.M.",3,72,3
+KI102,Elektrokimia,Kimia,D011,"Nina Lestari, M.Si.",3,58,3
+ST102,Analisis Data Kategorik,Statistika,D001,"Prof. Dr. Hadi Nugroho, M.Si.",3,37,2
+IF101,Komputasi Awan,Teknik Informatika,D015,"Dr. Ratna Maharani, M.Kom.",2,28,2
+SI101,Sistem Informasi Manajemen,Sistem Informasi,D005,"Sri Rahayu, M.Kom.",3,38,3
+FI103,Optika,Fisika,D002,"Bambang Kurniawan, Ph.D.",2,28,2
+KI103,Spektroskopi,Kimia,D004,"Indah Permata, M.Si.",3,42,3
+MA102,Analisis Real,Matematika,D001,"Prof. Dr. Hadi Nugroho, M.Si.",2,44,2
+MA103,Riset Operasi,Matematika,D010,"Dr. Hendra Permata, M.Sc.",2,42,2
+MA104,Aljabar Linear,Matematika,D004,"Indah Permata, M.Si.",2,21,2
+SI102,Visualisasi Data,Sistem Informasi,D015,"Dr. Ratna Maharani, M.Kom.",5,32,5
+SI103,E-Commerce,Sistem Informasi,D005,"Sri Rahayu, M.Kom.",3,69,3
+FI104,Termodinamika,Fisika,D008,"Dr. Tony Firmansyah, Ph.D.",2,65,2
+KI104,Kimia Material,Kimia,D007,"Joko Kusuma, Ph.D.",5,42,5
+IF102,Pemrograman Mobile,Teknik Informatika,D009,"Tony Utami, Ph.D.",2,39,2
+BI102,Zoologi,Biologi,D003,"Dr. Nina Hidayat, Ph.D.",4,57,4
+BI103,Genetika,Biologi,D003,"Dr. Nina Hidayat, Ph.D.",4,43,3
+IF103,Interaksi Manusia dan Komputer,Teknik Informatika,D012,"Dr. Nina Saputra, M.Kom.",3,58,2
+SI104,Audit Sistem Informasi,Sistem Informasi,D013,"Prof. Dr. Rudi Saputra, M.M.",3,31,2
+BI104,Mikrobiologi,Biologi,D008,"Dr. Tony Firmansyah, Ph.D.",6,68,5
+ST103,Probabilitas,Statistika,D010,"Dr. Hendra Permata, M.Sc.",4,60,3
+MKU102,Kewarganegaraan,Mata Kuliah Umum,D014,"Dr. Nina Setiawan, M.Si.",2,75,2
+IF104,Pengantar Data Science,Teknik Informatika,D009,"Tony Utami, Ph.D.",2,30,2
+ST104,Deret Waktu,Statistika,D014,"Dr. Nina Setiawan, M.Si.",4,71,4

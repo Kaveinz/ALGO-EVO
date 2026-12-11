@@ -1,0 +1,91 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+BI101,Zoologi,"Tony Pratama, M.P.",Kamis,13:00-14:40,Ruang B101
+BI101,Zoologi,"Tony Pratama, M.P.",Selasa,14:50-16:30,Ruang A104
+BI101,Zoologi,"Tony Pratama, M.P.",Senin,09:20-11:00,Ruang A103
+KI101,Kimia Anorganik,"Dr. Nina Maharani, Ph.D.",Rabu,14:50-16:30,Ruang A103
+KI101,Kimia Anorganik,"Dr. Nina Maharani, Ph.D.",Rabu,11:10-12:50,Ruang A102
+KI101,Kimia Anorganik,"Dr. Nina Maharani, Ph.D.",Kamis,07:30-09:10,Ruang B101
+FI101,Fisika Inti,"Tony Pratama, M.P.",Kamis,16:40-18:20,Ruang A101
+FI101,Fisika Inti,"Tony Pratama, M.P.",Kamis,14:50-16:30,Ruang B101
+IF101,Basis Data,"Yusuf Handoko, Ph.D.",Jumat,09:20-11:00,Ruang A102
+IF101,Basis Data,"Yusuf Handoko, Ph.D.",Jumat,13:00-14:40,Ruang B101
+IF101,Basis Data,"Yusuf Handoko, Ph.D.",Kamis,14:50-16:30,Ruang A101
+MA101,Metode Numerik,"Dr. Rudi Santoso, Ph.D.",Senin,16:40-18:20,Ruang A104
+MA101,Metode Numerik,"Dr. Rudi Santoso, Ph.D.",Kamis,16:40-18:20,Ruang A102
+FI102,Fisika Komputasi,"Dr. Sri Setiawan, M.Sc.",Selasa,16:40-18:20,Ruang B101
+FI102,Fisika Komputasi,"Dr. Sri Setiawan, M.Sc.",Rabu,16:40-18:20,Ruang B101
+FI103,Mekanika,"Dr. Wahyu Rahayu, M.Si.",Senin,07:30-09:10,Ruang A101
+FI103,Mekanika,"Dr. Wahyu Rahayu, M.Si.",Jumat,13:00-14:40,Ruang A102
+FI103,Mekanika,"Dr. Wahyu Rahayu, M.Si.",Kamis,07:30-09:10,Ruang A101
+SI101,Audit Sistem Informasi,"Rizki Kurniawan, M.Si.",Selasa,11:10-12:50,Ruang A104
+SI101,Audit Sistem Informasi,"Rizki Kurniawan, M.Si.",Jumat,07:30-09:10,Ruang A103
+SI101,Audit Sistem Informasi,"Rizki Kurniawan, M.Si.",Jumat,09:20-11:00,Ruang A103
+ST101,Analisis Data Kategorik,"Ayu Kusuma, M.T.",Kamis,07:30-09:10,Ruang A103
+ST101,Analisis Data Kategorik,"Ayu Kusuma, M.T.",Rabu,07:30-09:10,Ruang A104
+ST101,Analisis Data Kategorik,"Ayu Kusuma, M.T.",Selasa,07:30-09:10,Ruang A102
+ST102,Statistika Matematika,"Dewi Utami, M.Stat.",Senin,07:30-09:10,Ruang A102
+ST102,Statistika Matematika,"Dewi Utami, M.Stat.",Selasa,11:10-12:50,Ruang B101
+SI102,Visualisasi Data,"Yusuf Handoko, Ph.D.",Senin,09:20-11:00,Ruang B101
+SI102,Visualisasi Data,"Yusuf Handoko, Ph.D.",Selasa,16:40-18:20,Ruang A102
+SI102,Visualisasi Data,"Yusuf Handoko, Ph.D.",Selasa,07:30-09:10,Ruang A103
+MA102,Pemodelan Matematika,"Dr. Sri Setiawan, M.Sc.",Senin,07:30-09:10,Ruang B101
+MA102,Pemodelan Matematika,"Dr. Sri Setiawan, M.Sc.",Jumat,07:30-09:10,Ruang B101
+IF102,Algoritma dan Pemrograman,"Dr. Sri Permata, Ph.D.",Jumat,07:30-09:10,Ruang A102
+IF102,Algoritma dan Pemrograman,"Dr. Sri Permata, Ph.D.",Kamis,13:00-14:40,Ruang A104
+IF102,Algoritma dan Pemrograman,"Dr. Sri Permata, Ph.D.",Kamis,11:10-12:50,Ruang A103
+BI102,Mikrobiologi,"Prof. Dr. Tony Lestari, M.Si.",Senin,11:10-12:50,Ruang A102
+BI102,Mikrobiologi,"Prof. Dr. Tony Lestari, M.Si.",Senin,07:30-09:10,Ruang A104
+BI102,Mikrobiologi,"Prof. Dr. Tony Lestari, M.Si.",Rabu,14:50-16:30,Ruang B101
+MKU101,Pendidikan Agama,"Dr. Wahyu Rahayu, M.Si.",Rabu,14:50-16:30,Ruang A104
+MKU101,Pendidikan Agama,"Dr. Wahyu Rahayu, M.Si.",Selasa,07:30-09:10,Ruang A104
+KI102,Kimia Material,"Dr. Sri Wibowo, M.Sc.",Kamis,13:00-14:40,Ruang A102
+KI102,Kimia Material,"Dr. Sri Wibowo, M.Sc.",Kamis,14:50-16:30,Ruang A102
+KI102,Kimia Material,"Dr. Sri Wibowo, M.Sc.",Senin,14:50-16:30,Ruang A103
+KI102,Kimia Material,"Dr. Sri Wibowo, M.Sc.",Kamis,16:40-18:20,Ruang A103
+KI102,Kimia Material,"Dr. Sri Wibowo, M.Sc.",Selasa,14:50-16:30,Ruang A103
+SI103,Pemodelan Proses Bisnis,"Dr. Bambang Ramadhan, Ph.D.",Selasa,14:50-16:30,Ruang B101
+SI103,Pemodelan Proses Bisnis,"Dr. Bambang Ramadhan, Ph.D.",Rabu,16:40-18:20,Ruang A103
+SI103,Pemodelan Proses Bisnis,"Dr. Bambang Ramadhan, Ph.D.",Selasa,13:00-14:40,Ruang A103
+SI103,Pemodelan Proses Bisnis,"Dr. Bambang Ramadhan, Ph.D.",Senin,07:30-09:10,Ruang A103
+SI103,Pemodelan Proses Bisnis,"Dr. Bambang Ramadhan, Ph.D.",Rabu,13:00-14:40,Ruang B101
+MKU102,Pendidikan Pancasila,"Lestari Handoko, Ph.D.",Senin,14:50-16:30,Ruang A101
+MKU102,Pendidikan Pancasila,"Lestari Handoko, Ph.D.",Senin,13:00-14:40,Ruang A101
+BI103,Biologi Sel,"Dr. Rudi Santoso, Ph.D.",Rabu,11:10-12:50,Ruang A104
+BI103,Biologi Sel,"Dr. Rudi Santoso, Ph.D.",Selasa,13:00-14:40,Ruang A102
+BI103,Biologi Sel,"Dr. Rudi Santoso, Ph.D.",Selasa,11:10-12:50,Ruang A103
+BI103,Biologi Sel,"Dr. Rudi Santoso, Ph.D.",Rabu,09:20-11:00,Ruang A103
+FI104,Gelombang,"Ahmad Wibowo, Ph.D.",Selasa,14:50-16:30,Ruang A102
+FI104,Gelombang,"Ahmad Wibowo, Ph.D.",Jumat,16:40-18:20,Ruang A103
+FI104,Gelombang,"Ahmad Wibowo, Ph.D.",Senin,14:50-16:30,Ruang A104
+MA103,Riset Operasi,"Rizki Kurniawan, M.Si.",Selasa,13:00-14:40,Ruang A101
+MA103,Riset Operasi,"Rizki Kurniawan, M.Si.",Rabu,07:30-09:10,Ruang A103
+IF103,Keamanan Informasi,"Ayu Kusuma, M.T.",Jumat,16:40-18:20,Ruang A104
+IF103,Keamanan Informasi,"Ayu Kusuma, M.T.",Jumat,14:50-16:30,Ruang B101
+IF103,Keamanan Informasi,"Ayu Kusuma, M.T.",Senin,09:20-11:00,Ruang A102
+KI103,Kimia Organik,"Dr. Nina Maharani, Ph.D.",Jumat,13:00-14:40,Ruang A104
+KI103,Kimia Organik,"Dr. Nina Maharani, Ph.D.",Jumat,11:10-12:50,Ruang A102
+KI103,Kimia Organik,"Dr. Nina Maharani, Ph.D.",Rabu,16:40-18:20,Ruang A104
+KI103,Kimia Organik,"Dr. Nina Maharani, Ph.D.",Rabu,07:30-09:10,Ruang A102
+KI103,Kimia Organik,"Dr. Nina Maharani, Ph.D.",Jumat,16:40-18:20,Ruang A101
+BI104,Ekologi,"Prof. Dr. Tony Lestari, M.Si.",Jumat,13:00-14:40,Ruang A101
+BI104,Ekologi,"Prof. Dr. Tony Lestari, M.Si.",Rabu,16:40-18:20,Ruang A102
+BI104,Ekologi,"Prof. Dr. Tony Lestari, M.Si.",Selasa,16:40-18:20,Ruang A101
+BI104,Ekologi,"Prof. Dr. Tony Lestari, M.Si.",Selasa,09:20-11:00,Ruang A104
+BI104,Ekologi,"Prof. Dr. Tony Lestari, M.Si.",Kamis,16:40-18:20,Ruang A104
+BI104,Ekologi,"Prof. Dr. Tony Lestari, M.Si.",Jumat,16:40-18:20,Ruang A102
+SI104,Tata Kelola TI,"Lestari Handoko, Ph.D.",Kamis,11:10-12:50,Ruang A101
+SI104,Tata Kelola TI,"Lestari Handoko, Ph.D.",Selasa,09:20-11:00,Ruang A103
+KI104,Biokimia Dasar,"Dr. Sri Wibowo, M.Sc.",Rabu,13:00-14:40,Ruang A104
+KI104,Biokimia Dasar,"Dr. Sri Wibowo, M.Sc.",Senin,09:20-11:00,Ruang A101
+KI104,Biokimia Dasar,"Dr. Sri Wibowo, M.Sc.",Selasa,09:20-11:00,Ruang B101
+ST103,Komputasi Statistik,"Prof. Dr. Bambang Pratama, M.Si.",Jumat,14:50-16:30,Ruang A102
+ST103,Komputasi Statistik,"Prof. Dr. Bambang Pratama, M.Si.",Rabu,13:00-14:40,Ruang A102
+IF104,Interaksi Manusia dan Komputer,"Dr. Sri Permata, Ph.D.",Jumat,11:10-12:50,Ruang B101
+IF104,Interaksi Manusia dan Komputer,"Dr. Sri Permata, Ph.D.",Rabu,07:30-09:10,Ruang B101
+IF104,Interaksi Manusia dan Komputer,"Dr. Sri Permata, Ph.D.",Rabu,13:00-14:40,Ruang A103
+IF104,Interaksi Manusia dan Komputer,"Dr. Sri Permata, Ph.D.",Selasa,09:20-11:00,Ruang A101
+IF104,Interaksi Manusia dan Komputer,"Dr. Sri Permata, Ph.D.",Senin,14:50-16:30,Ruang A102
+MA104,Aljabar Abstrak,"Ahmad Wibowo, Ph.D.",Kamis,09:20-11:00,Ruang A102
+MA104,Aljabar Abstrak,"Ahmad Wibowo, Ph.D.",Senin,09:20-11:00,Ruang A104
+ST104,Analisis Regresi,"Dewi Utami, M.Stat.",Kamis,13:00-14:40,Ruang A103
+ST104,Analisis Regresi,"Dewi Utami, M.Stat.",Jumat,07:30-09:10,Ruang A101

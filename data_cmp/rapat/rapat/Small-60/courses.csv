@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+SI101,Basis Data Lanjut,Sistem Informasi,D003,"Citra Firmansyah, M.M.",4,60,3
+ST101,Deret Waktu,Statistika,D001,"Bambang Firmansyah, M.Si.",4,39,3
+SI102,Sistem Informasi Manajemen,Sistem Informasi,D003,"Citra Firmansyah, M.M.",2,30,2
+SI103,Tata Kelola TI,Sistem Informasi,D003,"Citra Firmansyah, M.M.",5,26,5
+MKU101,Pendidikan Pancasila,Mata Kuliah Umum,D002,"Maya Saputra, M.Hum.",3,81,2
+FI101,Fisika Inti,Fisika,D004,"Fajar Santoso, M.Si.",2,37,2
+FI102,Fisika Kuantum,Fisika,D004,"Fajar Santoso, M.Si.",4,21,4
+ST102,Komputasi Statistik,Statistika,D001,"Bambang Firmansyah, M.Si.",5,22,5
+FI103,Termodinamika,Fisika,D004,"Fajar Santoso, M.Si.",4,39,3
+MD101,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D001,"Bambang Firmansyah, M.Si.",3,83,2

@@ -1,0 +1,19 @@
+curriculum_id,curriculum_name,course_id,course_name
+MA-S3,Matematika - Semester 3,MA101,Kalkulus II
+MA-S3,Matematika - Semester 3,MA102,Aljabar Abstrak
+MA-S3,Matematika - Semester 3,MA103,Kalkulus I
+ST-S5,Statistika - Semester 5,ST103,Statistika Bayesian
+ST-S5,Statistika - Semester 5,ST104,Analisis Multivariat
+ST-S5,Statistika - Semester 5,ST101,Probabilitas
+ST-S5,Statistika - Semester 5,ST102,Komputasi Statistik
+SI-S7,Sistem Informasi - Semester 7,SI102,Basis Data Lanjut
+SI-S7,Sistem Informasi - Semester 7,SI101,Manajemen Proyek TI
+SI-S7,Sistem Informasi - Semester 7,SI103,Pemodelan Proses Bisnis
+SI-S7,Sistem Informasi - Semester 7,SI104,Sistem Informasi Manajemen
+KI-S5,Kimia - Semester 5,KI104,Kimia Fisika
+KI-S5,Kimia - Semester 5,KI103,Kimia Anorganik
+KI-S5,Kimia - Semester 5,KI101,Kimia Material
+KI-S5,Kimia - Semester 5,KI102,Kimia Polimer
+IF-S1,Teknik Informatika - Semester 1,IF101,Machine Learning
+IF-S1,Teknik Informatika - Semester 1,IF103,Rekayasa Perangkat Lunak
+IF-S1,Teknik Informatika - Semester 1,IF102,Pemrograman Web

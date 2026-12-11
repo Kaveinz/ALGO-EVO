@@ -1,21 +1,21 @@
 curriculum_id,curriculum_name,course_id,course_name
-BI-S7,Biologi - Semester 7,BI102,Botani
-BI-S7,Biologi - Semester 7,BI101,Fisiologi Tumbuhan
-BI-S7,Biologi - Semester 7,BI105,Ekologi
-BI-S7,Biologi - Semester 7,BI103,Biokimia
-BI-S7,Biologi - Semester 7,BI104,Zoologi
-KI-S1,Kimia - Semester 1,MD102,Biologi Dasar
-KI-S1,Kimia - Semester 1,KI101,Kimia Polimer
-KI-S1,Kimia - Semester 1,KI102,Kimia Lingkungan
-ST-S5,Statistika - Semester 5,ST102,Komputasi Statistik
-ST-S5,Statistika - Semester 5,ST103,Deret Waktu
-ST-S5,Statistika - Semester 5,ST101,Statistika Nonparametrik
-ST-S5,Statistika - Semester 5,ST104,Analisis Regresi
-FI-S7,Fisika - Semester 7,FI102,Fisika Zat Padat
-FI-S7,Fisika - Semester 7,FI101,Mekanika
-FI-S7,Fisika - Semester 7,FI103,Fisika Modern
-FI-S7,Fisika - Semester 7,MD101,Bahasa Inggris
-IF-S5,Teknik Informatika - Semester 5,IF101,Pengolahan Citra Digital
-IF-S5,Teknik Informatika - Semester 5,IF102,Pengantar Data Science
-IF-S5,Teknik Informatika - Semester 5,MD102,Biologi Dasar
-IF-S5,Teknik Informatika - Semester 5,MD101,Bahasa Inggris
+IF-S3,Teknik Informatika - Semester 3,IF101,Pemrograman Web
+IF-S3,Teknik Informatika - Semester 3,MD101,Biologi Dasar
+IF-S3,Teknik Informatika - Semester 3,IF102,Algoritma dan Pemrograman
+SI-S1,Sistem Informasi - Semester 1,SI102,Enterprise Resource Planning
+SI-S1,Sistem Informasi - Semester 1,SI101,Penambangan Data
+SI-S1,Sistem Informasi - Semester 1,SI105,Basis Data Lanjut
+SI-S1,Sistem Informasi - Semester 1,SI103,Business Intelligence
+SI-S1,Sistem Informasi - Semester 1,SI104,Pemodelan Proses Bisnis
+BI-S5,Biologi - Semester 5,BI102,Fisiologi Tumbuhan
+BI-S5,Biologi - Semester 5,BI103,Ekologi
+BI-S5,Biologi - Semester 5,BI101,Biologi Molekuler
+BI-S5,Biologi - Semester 5,MD102,Algoritma Dasar
+MA-S7,Matematika - Semester 7,MA103,Metode Numerik
+MA-S7,Matematika - Semester 7,MA101,Kalkulus I
+MA-S7,Matematika - Semester 7,MA104,Kalkulus II
+MA-S7,Matematika - Semester 7,MA102,Riset Operasi
+FI-S7,Fisika - Semester 7,FI101,Termodinamika
+FI-S7,Fisika - Semester 7,FI102,Fisika Modern
+FI-S7,Fisika - Semester 7,MD101,Biologi Dasar
+FI-S7,Fisika - Semester 7,MD102,Algoritma Dasar

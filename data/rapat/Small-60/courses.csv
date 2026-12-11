@@ -1,11 +1,11 @@
 course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
-FI101,Gelombang,Fisika,D002,"Dr. Putri Maharani, Ph.D.",4,48,2
-MD101,Kimia Dasar,Mata Kuliah Dasar,D001,"Dr. Lestari Hidayat, Ph.D.",4,29,4
-MKU101,Metodologi Penelitian,Mata Kuliah Umum,D002,"Dr. Putri Maharani, Ph.D.",2,32,1
-FI102,Fisika Inti,Fisika,D002,"Dr. Putri Maharani, Ph.D.",5,41,5
-MKU102,Bahasa Indonesia,Mata Kuliah Umum,D003,"Dr. Sri Saputra, M.Si.",3,42,2
-FI103,Mekanika,Fisika,D003,"Dr. Sri Saputra, M.Si.",2,34,1
-SI101,Manajemen Proyek TI,Sistem Informasi,D004,"Ahmad Nugroho, M.M.",4,23,2
-BI101,Biologi Molekuler,Biologi,D001,"Dr. Lestari Hidayat, Ph.D.",5,50,3
-SI102,Basis Data Lanjut,Sistem Informasi,D004,"Ahmad Nugroho, M.M.",4,38,4
-MD102,Logika dan Himpunan,Mata Kuliah Dasar,D003,"Dr. Sri Saputra, M.Si.",3,59,3
+SI101,Basis Data Lanjut,Sistem Informasi,D003,"Citra Firmansyah, M.M.",4,60,3
+ST101,Deret Waktu,Statistika,D001,"Bambang Firmansyah, M.Si.",4,39,3
+SI102,Sistem Informasi Manajemen,Sistem Informasi,D003,"Citra Firmansyah, M.M.",2,30,2
+SI103,Tata Kelola TI,Sistem Informasi,D003,"Citra Firmansyah, M.M.",5,26,5
+MKU101,Pendidikan Pancasila,Mata Kuliah Umum,D002,"Maya Saputra, M.Hum.",3,81,2
+FI101,Fisika Inti,Fisika,D004,"Fajar Santoso, M.Si.",2,37,2
+FI102,Fisika Kuantum,Fisika,D004,"Fajar Santoso, M.Si.",4,21,4
+ST102,Komputasi Statistik,Statistika,D001,"Bambang Firmansyah, M.Si.",5,22,5
+FI103,Termodinamika,Fisika,D004,"Fajar Santoso, M.Si.",4,39,3
+MD101,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D001,"Bambang Firmansyah, M.Si.",3,83,2

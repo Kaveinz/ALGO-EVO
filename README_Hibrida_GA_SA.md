@@ -80,12 +80,23 @@ Keluaran ITC: `results/itc_ringkasan.csv` (kolom `best_known` dan `gap_S_best`),
 4. **N2 tidak lagi menukar dua kuliah dari course yang sama.**
 5. **Tanpa `display()`** (jalan di luar Colab); grafik disimpan sebagai PNG.
 6. Generator dirapikan (ukuran kurikulum & beban dosen dibatasi) agar tingkat
-   kesulitan lebih terkendali terhadap utilisasi.
+   kesulitan lebih terkendali; batasan soft (kapasitas ruang S1, minimum hari S2,
+   dsb.) dibuat bertekanan agar soft cost non-trivial dan menyebar, bukan ~0-2.
+   Kerapatan diatur per `TIGHTNESS` (longgar/sedang/rapat).
 
 ## Catatan ciri data
-Pada konstruksi ini, kesulitan utama instance bertambah seiring utilisasi karena
-**slot (periode x ruang) makin sempit** (lihat kolom `free_cells` di
-`data/rapat/ringkasan_instance.csv`). Sebaliknya `konflik_per_course` sedikit
-menurun pada utilisasi tinggi — ini sifat struktural (kurikulum hanya dapat memuat
-course yang periodenya saling lepas), bukan bug. Bandingkan instance lewat
-`free_cells` + `utilization`, bukan hanya jumlah konflik.
+Kesulitan instance naik seiring utilisasi karena **slot (periode x ruang) makin sempit**
+(lihat `free_cells` di `data/<tightness>/ringkasan_instance.csv`). Soft cost kini
+non-trivial dan menyebar (bukan ~0-2): pada mode demo `S_mean` berkisar puluhan
+(Small-60) sampai ratusan (Small-75/90). Kolom `S1cap`/`S2days`/`S3comp`/`S4stab`
+menunjukkan batas atas tiap komponen soft; pada data ini **S1 (kapasitas ruang)**
+umumnya dominan — ini wajar karena ruang memang sempit (bandingkan ITC `comp05`).
+
+Kerapatan/realisme diatur lewat `TIGHTNESS` (lihat komentar di skrip):
+`--tightness longgar|sedang|rapat`. Semakin "rapat", kapasitas ruang makin ketat
+(`cap_lo`/`cap_hi`), kelas makin besar (`students_hi`), dan konflik makin padat.
+Turunkan `students_hi` / naikkan `cap_lo` bila ingin data lebih longgar.
+
+`konflik_per_course` bisa menurun pada utilisasi tinggi — sifat struktural
+(kurikulum hanya memuat course yang periodenya saling lepas), bukan bug. Nilai
+instance lewat `free_cells` + `utilization`, bukan hanya jumlah konflik.

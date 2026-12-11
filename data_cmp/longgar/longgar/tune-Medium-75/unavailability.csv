@@ -1,0 +1,61 @@
+course_id,course_name,day,day_name,period,time
+BI101,Zoologi,2,Rabu,0,07:30-09:10
+BI101,Zoologi,2,Rabu,4,14:50-16:30
+BI101,Zoologi,4,Jumat,1,09:20-11:00
+FI101,Mekanika,0,Senin,2,11:10-12:50
+FI101,Mekanika,4,Jumat,0,07:30-09:10
+FI101,Mekanika,4,Jumat,1,09:20-11:00
+FI102,Fisika Zat Padat,0,Senin,4,14:50-16:30
+FI102,Fisika Zat Padat,3,Kamis,1,09:20-11:00
+FI102,Fisika Zat Padat,4,Jumat,3,13:00-14:40
+ST101,Deret Waktu,0,Senin,0,07:30-09:10
+ST101,Deret Waktu,2,Rabu,0,07:30-09:10
+ST101,Deret Waktu,3,Kamis,4,14:50-16:30
+BI102,Fisiologi Tumbuhan,0,Senin,1,09:20-11:00
+BI102,Fisiologi Tumbuhan,3,Kamis,2,11:10-12:50
+BI102,Fisiologi Tumbuhan,3,Kamis,4,14:50-16:30
+KI101,Spektroskopi,2,Rabu,2,11:10-12:50
+KI101,Spektroskopi,3,Kamis,1,09:20-11:00
+KI101,Spektroskopi,4,Jumat,4,14:50-16:30
+FI103,Optika,2,Rabu,0,07:30-09:10
+FI103,Optika,2,Rabu,4,14:50-16:30
+FI103,Optika,4,Jumat,4,14:50-16:30
+BI103,Bioinformatika,0,Senin,0,07:30-09:10
+BI103,Bioinformatika,1,Selasa,4,14:50-16:30
+BI103,Bioinformatika,4,Jumat,1,09:20-11:00
+IF101,Pengolahan Citra Digital,1,Selasa,2,11:10-12:50
+IF101,Pengolahan Citra Digital,1,Selasa,3,13:00-14:40
+IF101,Pengolahan Citra Digital,4,Jumat,3,13:00-14:40
+FI104,Fisika Modern,1,Selasa,2,11:10-12:50
+FI104,Fisika Modern,1,Selasa,3,13:00-14:40
+FI104,Fisika Modern,4,Jumat,4,14:50-16:30
+ST102,Analisis Data Kategorik,0,Senin,0,07:30-09:10
+ST102,Analisis Data Kategorik,2,Rabu,0,07:30-09:10
+ST102,Analisis Data Kategorik,2,Rabu,1,09:20-11:00
+ST103,Komputasi Statistik,1,Selasa,1,09:20-11:00
+ST103,Komputasi Statistik,2,Rabu,1,09:20-11:00
+ST103,Komputasi Statistik,3,Kamis,0,07:30-09:10
+KI102,Biokimia Dasar,1,Selasa,4,14:50-16:30
+KI102,Biokimia Dasar,2,Rabu,1,09:20-11:00
+KI102,Biokimia Dasar,4,Jumat,0,07:30-09:10
+IF102,Interaksi Manusia dan Komputer,0,Senin,2,11:10-12:50
+IF102,Interaksi Manusia dan Komputer,1,Selasa,0,07:30-09:10
+IF102,Interaksi Manusia dan Komputer,4,Jumat,4,14:50-16:30
+KI103,Kimia Analitik,0,Senin,0,07:30-09:10
+KI103,Kimia Analitik,0,Senin,3,13:00-14:40
+KI103,Kimia Analitik,1,Selasa,4,14:50-16:30
+MKU101,Seminar,0,Senin,3,13:00-14:40
+MKU101,Seminar,3,Kamis,3,13:00-14:40
+MKU101,Seminar,4,Jumat,4,14:50-16:30
+ST104,Analisis Regresi,1,Selasa,2,11:10-12:50
+ST104,Analisis Regresi,3,Kamis,0,07:30-09:10
+ST104,Analisis Regresi,3,Kamis,4,14:50-16:30
+MKU102,Kewarganegaraan,1,Selasa,4,14:50-16:30
+MKU102,Kewarganegaraan,3,Kamis,1,09:20-11:00
+MKU102,Kewarganegaraan,3,Kamis,3,13:00-14:40
+KI104,Kimia Anorganik,1,Selasa,3,13:00-14:40
+KI104,Kimia Anorganik,1,Selasa,4,14:50-16:30
+KI104,Kimia Anorganik,3,Kamis,4,14:50-16:30
+IF103,Pengantar Data Science,1,Selasa,1,09:20-11:00
+IF103,Pengantar Data Science,2,Rabu,4,14:50-16:30
+IF103,Pengantar Data Science,4,Jumat,0,07:30-09:10

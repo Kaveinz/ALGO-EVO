@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+BI101,Botani,Biologi,D007,"Prof. Dr. Joko Utami, M.P.",4,39,3
+SI101,Enterprise Resource Planning,Sistem Informasi,D005,"Rizki Kusuma, Ph.D.",4,84,3
+BI102,Fisiologi Tumbuhan,Biologi,D007,"Prof. Dr. Joko Utami, M.P.",5,24,5
+IF101,Rekayasa Perangkat Lunak,Teknik Informatika,D001,"Eko Nugroho, M.Kom.",6,54,5
+MKU101,Kewirausahaan,Mata Kuliah Umum,D001,"Eko Nugroho, M.Kom.",4,69,4
+FI101,Gelombang,Fisika,D006,"Dr. Rudi Susanto, Ph.D.",7,70,5
+MA101,Kalkulus I,Matematika,D002,"Budi Saputra, M.Si.",5,74,5
+IF102,Jaringan Komputer,Teknik Informatika,D001,"Eko Nugroho, M.Kom.",5,58,5
+KI101,Spektroskopi,Kimia,D004,"Dr. Hadi Ramadhan, M.Si.",3,25,2
+KI102,Kimia Analitik,Kimia,D004,"Dr. Hadi Ramadhan, M.Si.",5,39,5
+MA102,Persamaan Diferensial,Matematika,D003,"Citra Rahayu, Ph.D.",5,37,5
+ST101,Probabilitas,Statistika,D002,"Budi Saputra, M.Si.",3,56,3
+IF103,Pemrograman Web,Teknik Informatika,D008,"Maya Ramadhan, Ph.D.",4,75,3
+ST102,Komputasi Statistik,Statistika,D009,"Dr. Nina Purnama, Ph.D.",5,35,5
+MD101,Biologi Dasar,Mata Kuliah Dasar,D006,"Dr. Rudi Susanto, Ph.D.",2,35,2
+MKU102,Pendidikan Pancasila,Mata Kuliah Umum,D002,"Budi Saputra, M.Si.",3,31,2
+BI103,Genetika,Biologi,D007,"Prof. Dr. Joko Utami, M.P.",5,35,5
+MA103,Matematika Diskrit,Matematika,D003,"Citra Rahayu, Ph.D.",5,30,5
+SI102,Visualisasi Data,Sistem Informasi,D008,"Maya Ramadhan, Ph.D.",5,67,5
+BI104,Ekologi,Biologi,D007,"Prof. Dr. Joko Utami, M.P.",4,61,4
+ST103,Metode Survei,Statistika,D005,"Rizki Kusuma, Ph.D.",5,77,5
+SI103,Analisis dan Perancangan Sistem,Sistem Informasi,D001,"Eko Nugroho, M.Kom.",4,35,4
+KI103,Kimia Anorganik,Kimia,D004,"Dr. Hadi Ramadhan, M.Si.",5,84,5
+FI102,Fisika Zat Padat,Fisika,D003,"Citra Rahayu, Ph.D.",3,35,3
+MD102,Bahasa Inggris,Mata Kuliah Dasar,D005,"Rizki Kusuma, Ph.D.",4,21,3
+MA104,Pemodelan Matematika,Matematika,D003,"Citra Rahayu, Ph.D.",4,71,4
+KI104,Kimia Fisika,Kimia,D004,"Dr. Hadi Ramadhan, M.Si.",7,54,4
+ST104,Statistika Nonparametrik,Statistika,D009,"Dr. Nina Purnama, Ph.D.",5,69,4
+FI103,Fisika Inti,Fisika,D006,"Dr. Rudi Susanto, Ph.D.",5,58,4
+FI104,Elektromagnetika,Fisika,D006,"Dr. Rudi Susanto, Ph.D.",4,27,4

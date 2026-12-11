@@ -1,0 +1,61 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+MD101,Biologi Dasar,"Dr. Dimas Hidayat, M.Sc.",Selasa,11:10-12:50,Ruang A101
+MD101,Biologi Dasar,"Dr. Dimas Hidayat, M.Sc.",Kamis,13:00-14:40,Ruang A104
+IF101,Komputasi Awan,"Rudi Rahayu, Ph.D.",Rabu,07:30-09:10,Ruang A102
+IF101,Komputasi Awan,"Rudi Rahayu, Ph.D.",Rabu,11:10-12:50,Ruang A101
+MD102,Algoritma Dasar,"Dr. Fajar Handoko, M.Kom.",Senin,14:50-16:30,Ruang A101
+MD102,Algoritma Dasar,"Dr. Fajar Handoko, M.Kom.",Selasa,13:00-14:40,Ruang A104
+MD103,Kimia Dasar,"Rudi Rahayu, Ph.D.",Senin,11:10-12:50,Ruang A101
+MD103,Kimia Dasar,"Rudi Rahayu, Ph.D.",Selasa,09:20-11:00,Ruang A101
+MD103,Kimia Dasar,"Rudi Rahayu, Ph.D.",Jumat,09:20-11:00,Ruang A104
+MA101,Analisis Real,"Maya Firmansyah, M.Si.",Rabu,13:00-14:40,Ruang A102
+MA101,Analisis Real,"Maya Firmansyah, M.Si.",Jumat,13:00-14:40,Ruang A103
+BI101,Botani,"Dr. Hendra Hidayat, M.Si.",Senin,07:30-09:10,Ruang A104
+BI101,Botani,"Dr. Hendra Hidayat, M.Si.",Selasa,13:00-14:40,Ruang A103
+BI101,Botani,"Dr. Hendra Hidayat, M.Si.",Senin,13:00-14:40,Ruang A104
+BI101,Botani,"Dr. Hendra Hidayat, M.Si.",Jumat,09:20-11:00,Ruang A103
+BI101,Botani,"Dr. Hendra Hidayat, M.Si.",Selasa,11:10-12:50,Ruang A104
+BI101,Botani,"Dr. Hendra Hidayat, M.Si.",Jumat,07:30-09:10,Ruang A101
+SI101,Sistem Informasi Manajemen,"Dr. Dimas Hidayat, M.Sc.",Senin,13:00-14:40,Ruang A102
+SI101,Sistem Informasi Manajemen,"Dr. Dimas Hidayat, M.Sc.",Kamis,07:30-09:10,Ruang A103
+SI101,Sistem Informasi Manajemen,"Dr. Dimas Hidayat, M.Sc.",Jumat,09:20-11:00,Ruang A101
+SI101,Sistem Informasi Manajemen,"Dr. Dimas Hidayat, M.Sc.",Senin,11:10-12:50,Ruang A103
+IF102,Struktur Data,"Dr. Citra Santoso, M.Kom.",Kamis,14:50-16:30,Ruang A102
+IF102,Struktur Data,"Dr. Citra Santoso, M.Kom.",Selasa,07:30-09:10,Ruang A103
+IF102,Struktur Data,"Dr. Citra Santoso, M.Kom.",Senin,13:00-14:40,Ruang A101
+IF102,Struktur Data,"Dr. Citra Santoso, M.Kom.",Kamis,07:30-09:10,Ruang A102
+IF102,Struktur Data,"Dr. Citra Santoso, M.Kom.",Jumat,13:00-14:40,Ruang A101
+MD104,Logika dan Himpunan,"Dr. Citra Santoso, M.Kom.",Senin,14:50-16:30,Ruang A102
+MD104,Logika dan Himpunan,"Dr. Citra Santoso, M.Kom.",Rabu,09:20-11:00,Ruang A102
+MD104,Logika dan Himpunan,"Dr. Citra Santoso, M.Kom.",Kamis,13:00-14:40,Ruang A103
+FI101,Fisika Komputasi,"Maya Firmansyah, M.Si.",Kamis,07:30-09:10,Ruang A101
+FI101,Fisika Komputasi,"Maya Firmansyah, M.Si.",Jumat,07:30-09:10,Ruang A102
+FI101,Fisika Komputasi,"Maya Firmansyah, M.Si.",Kamis,09:20-11:00,Ruang A101
+FI101,Fisika Komputasi,"Maya Firmansyah, M.Si.",Selasa,09:20-11:00,Ruang A103
+IF103,Pemrograman Web,"Dr. Fajar Handoko, M.Kom.",Kamis,11:10-12:50,Ruang A102
+IF103,Pemrograman Web,"Dr. Fajar Handoko, M.Kom.",Kamis,13:00-14:40,Ruang A101
+MD105,Ilmu Pengetahuan Alam Dasar,"Maya Firmansyah, M.Si.",Rabu,14:50-16:30,Ruang A104
+MD105,Ilmu Pengetahuan Alam Dasar,"Maya Firmansyah, M.Si.",Kamis,11:10-12:50,Ruang A104
+MD106,Matematika Dasar,"Dr. Citra Santoso, M.Kom.",Kamis,09:20-11:00,Ruang A102
+MD106,Matematika Dasar,"Dr. Citra Santoso, M.Kom.",Rabu,11:10-12:50,Ruang A103
+MD107,Fisika Dasar,"Maya Firmansyah, M.Si.",Selasa,14:50-16:30,Ruang A104
+MD107,Fisika Dasar,"Maya Firmansyah, M.Si.",Rabu,09:20-11:00,Ruang A103
+MD107,Fisika Dasar,"Maya Firmansyah, M.Si.",Jumat,14:50-16:30,Ruang A104
+MA102,Riset Operasi,"Dr. Dimas Hidayat, M.Sc.",Selasa,13:00-14:40,Ruang A102
+MA102,Riset Operasi,"Dr. Dimas Hidayat, M.Sc.",Kamis,14:50-16:30,Ruang A104
+MA102,Riset Operasi,"Dr. Dimas Hidayat, M.Sc.",Kamis,11:10-12:50,Ruang A101
+MD108,Pengantar Teknologi Informasi,"Rudi Rahayu, Ph.D.",Jumat,11:10-12:50,Ruang A102
+MD108,Pengantar Teknologi Informasi,"Rudi Rahayu, Ph.D.",Senin,13:00-14:40,Ruang A103
+MD108,Pengantar Teknologi Informasi,"Rudi Rahayu, Ph.D.",Selasa,07:30-09:10,Ruang A104
+SI102,Pemodelan Proses Bisnis,"Dr. Dimas Hidayat, M.Sc.",Rabu,09:20-11:00,Ruang A101
+SI102,Pemodelan Proses Bisnis,"Dr. Dimas Hidayat, M.Sc.",Senin,07:30-09:10,Ruang A102
+MA103,Aljabar Linear,"Dr. Fajar Handoko, M.Kom.",Jumat,07:30-09:10,Ruang A104
+MA103,Aljabar Linear,"Dr. Fajar Handoko, M.Kom.",Kamis,07:30-09:10,Ruang A104
+MA103,Aljabar Linear,"Dr. Fajar Handoko, M.Kom.",Senin,07:30-09:10,Ruang A101
+MA103,Aljabar Linear,"Dr. Fajar Handoko, M.Kom.",Selasa,14:50-16:30,Ruang A101
+MD109,Statistika Dasar,"Dr. Fajar Handoko, M.Kom.",Kamis,14:50-16:30,Ruang A101
+MD109,Statistika Dasar,"Dr. Fajar Handoko, M.Kom.",Rabu,13:00-14:40,Ruang A101
+MD109,Statistika Dasar,"Dr. Fajar Handoko, M.Kom.",Senin,09:20-11:00,Ruang A101
+BI102,Genetika,"Dr. Hendra Hidayat, M.Si.",Rabu,07:30-09:10,Ruang A101
+BI102,Genetika,"Dr. Hendra Hidayat, M.Si.",Selasa,09:20-11:00,Ruang A102
+BI102,Genetika,"Dr. Hendra Hidayat, M.Si.",Rabu,13:00-14:40,Ruang A104

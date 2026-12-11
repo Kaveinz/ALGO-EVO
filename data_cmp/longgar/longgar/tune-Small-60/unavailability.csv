@@ -1,0 +1,26 @@
+course_id,course_name,day,day_name,period,time
+FI101,Termodinamika,2,Rabu,0,07:30-09:10
+FI101,Termodinamika,4,Jumat,3,13:00-14:40
+ST101,Rancangan Percobaan,0,Senin,1,09:20-11:00
+ST101,Rancangan Percobaan,1,Selasa,0,07:30-09:10
+ST101,Rancangan Percobaan,1,Selasa,2,11:10-12:50
+ST102,Statistika Bayesian,1,Selasa,1,09:20-11:00
+ST102,Statistika Bayesian,2,Rabu,1,09:20-11:00
+ST102,Statistika Bayesian,3,Kamis,0,07:30-09:10
+FI102,Fisika Kuantum,1,Selasa,0,07:30-09:10
+FI102,Fisika Kuantum,3,Kamis,0,07:30-09:10
+FI103,Fisika Inti,0,Senin,1,09:20-11:00
+FI103,Fisika Inti,1,Selasa,3,13:00-14:40
+FI103,Fisika Inti,2,Rabu,1,09:20-11:00
+FI104,Fisika Modern,1,Selasa,3,13:00-14:40
+FI104,Fisika Modern,2,Rabu,1,09:20-11:00
+FI104,Fisika Modern,4,Jumat,0,07:30-09:10
+IF101,Pemrograman Mobile,1,Selasa,3,13:00-14:40
+IF101,Pemrograman Mobile,3,Kamis,1,09:20-11:00
+ST103,Statistika Nonparametrik,1,Selasa,2,11:10-12:50
+ST103,Statistika Nonparametrik,4,Jumat,1,09:20-11:00
+IF102,Kecerdasan Buatan,0,Senin,1,09:20-11:00
+IF102,Kecerdasan Buatan,1,Selasa,0,07:30-09:10
+IF102,Kecerdasan Buatan,3,Kamis,3,13:00-14:40
+ST104,Data Science,0,Senin,3,13:00-14:40
+ST104,Data Science,2,Rabu,2,11:10-12:50

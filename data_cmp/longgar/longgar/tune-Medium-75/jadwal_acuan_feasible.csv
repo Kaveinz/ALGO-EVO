@@ -1,0 +1,76 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+BI101,Zoologi,"Dr. Dewi Ramadhan, M.Si.",Jumat,13:00-14:40,Ruang A102
+BI101,Zoologi,"Dr. Dewi Ramadhan, M.Si.",Rabu,13:00-14:40,Ruang A104
+BI101,Zoologi,"Dr. Dewi Ramadhan, M.Si.",Selasa,07:30-09:10,Ruang A101
+BI101,Zoologi,"Dr. Dewi Ramadhan, M.Si.",Selasa,11:10-12:50,Ruang A102
+FI101,Mekanika,"Fitri Hidayat, Ph.D.",Kamis,09:20-11:00,Ruang A104
+FI101,Mekanika,"Fitri Hidayat, Ph.D.",Jumat,13:00-14:40,Ruang A103
+FI101,Mekanika,"Fitri Hidayat, Ph.D.",Rabu,09:20-11:00,Ruang A104
+FI102,Fisika Zat Padat,"Maya Kurniawan, M.Sc.",Selasa,11:10-12:50,Ruang A101
+FI102,Fisika Zat Padat,"Maya Kurniawan, M.Sc.",Selasa,07:30-09:10,Ruang A103
+ST101,Deret Waktu,"Nina Lestari, Ph.D.",Jumat,07:30-09:10,Ruang A101
+ST101,Deret Waktu,"Nina Lestari, Ph.D.",Selasa,07:30-09:10,Ruang A104
+ST101,Deret Waktu,"Nina Lestari, Ph.D.",Rabu,14:50-16:30,Ruang A101
+ST101,Deret Waktu,"Nina Lestari, Ph.D.",Rabu,13:00-14:40,Ruang A101
+ST101,Deret Waktu,"Nina Lestari, Ph.D.",Rabu,11:10-12:50,Ruang A101
+ST101,Deret Waktu,"Nina Lestari, Ph.D.",Selasa,13:00-14:40,Ruang A102
+BI102,Fisiologi Tumbuhan,"Eko Nugroho, M.Si.",Rabu,11:10-12:50,Ruang A102
+BI102,Fisiologi Tumbuhan,"Eko Nugroho, M.Si.",Senin,07:30-09:10,Ruang A103
+BI102,Fisiologi Tumbuhan,"Eko Nugroho, M.Si.",Rabu,09:20-11:00,Ruang A103
+BI102,Fisiologi Tumbuhan,"Eko Nugroho, M.Si.",Jumat,11:10-12:50,Ruang A101
+BI102,Fisiologi Tumbuhan,"Eko Nugroho, M.Si.",Senin,14:50-16:30,Ruang A103
+BI102,Fisiologi Tumbuhan,"Eko Nugroho, M.Si.",Rabu,07:30-09:10,Ruang A101
+KI101,Spektroskopi,"Dr. Ahmad Hidayat, M.Si.",Kamis,11:10-12:50,Ruang A102
+KI101,Spektroskopi,"Dr. Ahmad Hidayat, M.Si.",Senin,13:00-14:40,Ruang A103
+KI101,Spektroskopi,"Dr. Ahmad Hidayat, M.Si.",Rabu,14:50-16:30,Ruang A104
+KI101,Spektroskopi,"Dr. Ahmad Hidayat, M.Si.",Selasa,11:10-12:50,Ruang A103
+FI103,Optika,"Maya Kurniawan, M.Sc.",Jumat,11:10-12:50,Ruang A104
+FI103,Optika,"Maya Kurniawan, M.Sc.",Senin,09:20-11:00,Ruang A101
+FI103,Optika,"Maya Kurniawan, M.Sc.",Senin,14:50-16:30,Ruang A101
+FI103,Optika,"Maya Kurniawan, M.Sc.",Kamis,07:30-09:10,Ruang A104
+FI103,Optika,"Maya Kurniawan, M.Sc.",Jumat,09:20-11:00,Ruang A103
+BI103,Bioinformatika,"Eko Nugroho, M.Si.",Kamis,14:50-16:30,Ruang A101
+BI103,Bioinformatika,"Eko Nugroho, M.Si.",Jumat,14:50-16:30,Ruang A104
+BI103,Bioinformatika,"Eko Nugroho, M.Si.",Jumat,07:30-09:10,Ruang A102
+BI103,Bioinformatika,"Eko Nugroho, M.Si.",Senin,09:20-11:00,Ruang A104
+IF101,Pengolahan Citra Digital,"Dr. Ratna Saputra, Ph.D.",Selasa,09:20-11:00,Ruang A102
+IF101,Pengolahan Citra Digital,"Dr. Ratna Saputra, Ph.D.",Kamis,11:10-12:50,Ruang A104
+IF101,Pengolahan Citra Digital,"Dr. Ratna Saputra, Ph.D.",Rabu,13:00-14:40,Ruang A103
+FI104,Fisika Modern,"Hadi Permata, Ph.D.",Selasa,09:20-11:00,Ruang A104
+FI104,Fisika Modern,"Hadi Permata, Ph.D.",Senin,11:10-12:50,Ruang A104
+FI104,Fisika Modern,"Hadi Permata, Ph.D.",Rabu,07:30-09:10,Ruang A102
+ST102,Analisis Data Kategorik,"Budi Santoso, M.Stat.",Selasa,11:10-12:50,Ruang A104
+ST102,Analisis Data Kategorik,"Budi Santoso, M.Stat.",Selasa,14:50-16:30,Ruang A104
+ST102,Analisis Data Kategorik,"Budi Santoso, M.Stat.",Senin,11:10-12:50,Ruang A103
+ST102,Analisis Data Kategorik,"Budi Santoso, M.Stat.",Kamis,14:50-16:30,Ruang A102
+ST102,Analisis Data Kategorik,"Budi Santoso, M.Stat.",Jumat,14:50-16:30,Ruang A103
+ST102,Analisis Data Kategorik,"Budi Santoso, M.Stat.",Jumat,11:10-12:50,Ruang A103
+ST103,Komputasi Statistik,"Dr. Ratna Saputra, Ph.D.",Kamis,09:20-11:00,Ruang A101
+ST103,Komputasi Statistik,"Dr. Ratna Saputra, Ph.D.",Senin,14:50-16:30,Ruang A104
+KI102,Biokimia Dasar,"Dr. Ahmad Hidayat, M.Si.",Senin,09:20-11:00,Ruang A102
+KI102,Biokimia Dasar,"Dr. Ahmad Hidayat, M.Si.",Senin,11:10-12:50,Ruang A102
+KI102,Biokimia Dasar,"Dr. Ahmad Hidayat, M.Si.",Rabu,13:00-14:40,Ruang A102
+KI102,Biokimia Dasar,"Dr. Ahmad Hidayat, M.Si.",Kamis,07:30-09:10,Ruang A102
+KI102,Biokimia Dasar,"Dr. Ahmad Hidayat, M.Si.",Jumat,11:10-12:50,Ruang A102
+KI102,Biokimia Dasar,"Dr. Ahmad Hidayat, M.Si.",Jumat,14:50-16:30,Ruang A101
+IF102,Interaksi Manusia dan Komputer,"Prof. Dr. Yusuf Saputra, M.Kom.",Senin,07:30-09:10,Ruang A104
+IF102,Interaksi Manusia dan Komputer,"Prof. Dr. Yusuf Saputra, M.Kom.",Jumat,09:20-11:00,Ruang A104
+KI103,Kimia Analitik,"Dr. Budi Maharani, M.Sc.",Rabu,09:20-11:00,Ruang A101
+KI103,Kimia Analitik,"Dr. Budi Maharani, M.Sc.",Selasa,13:00-14:40,Ruang A103
+KI103,Kimia Analitik,"Dr. Budi Maharani, M.Sc.",Rabu,07:30-09:10,Ruang A104
+KI103,Kimia Analitik,"Dr. Budi Maharani, M.Sc.",Jumat,13:00-14:40,Ruang A104
+MKU101,Seminar,"Dr. Dewi Ramadhan, M.Si.",Senin,11:10-12:50,Ruang A101
+MKU101,Seminar,"Dr. Dewi Ramadhan, M.Si.",Senin,14:50-16:30,Ruang A102
+MKU101,Seminar,"Dr. Dewi Ramadhan, M.Si.",Selasa,13:00-14:40,Ruang A101
+ST104,Analisis Regresi,"Budi Santoso, M.Stat.",Rabu,09:20-11:00,Ruang A102
+ST104,Analisis Regresi,"Budi Santoso, M.Stat.",Kamis,13:00-14:40,Ruang A103
+ST104,Analisis Regresi,"Budi Santoso, M.Stat.",Jumat,13:00-14:40,Ruang A101
+MKU102,Kewarganegaraan,"Prof. Dr. Yusuf Saputra, M.Kom.",Jumat,14:50-16:30,Ruang A102
+MKU102,Kewarganegaraan,"Prof. Dr. Yusuf Saputra, M.Kom.",Kamis,07:30-09:10,Ruang A103
+MKU102,Kewarganegaraan,"Prof. Dr. Yusuf Saputra, M.Kom.",Kamis,11:10-12:50,Ruang A103
+KI104,Kimia Anorganik,"Hadi Permata, Ph.D.",Kamis,13:00-14:40,Ruang A101
+KI104,Kimia Anorganik,"Hadi Permata, Ph.D.",Kamis,09:20-11:00,Ruang A102
+KI104,Kimia Anorganik,"Hadi Permata, Ph.D.",Senin,07:30-09:10,Ruang A102
+IF103,Pengantar Data Science,"Dr. Citra Wibowo, M.Kom.",Selasa,13:00-14:40,Ruang A104
+IF103,Pengantar Data Science,"Dr. Citra Wibowo, M.Kom.",Kamis,13:00-14:40,Ruang A104
+IF103,Pengantar Data Science,"Dr. Citra Wibowo, M.Kom.",Senin,09:20-11:00,Ruang A103

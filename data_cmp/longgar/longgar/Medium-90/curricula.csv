@@ -1,0 +1,17 @@
+curriculum_id,curriculum_name,course_id,course_name
+MA-S3,Matematika - Semester 3,MA103,Aljabar Linear
+MA-S3,Matematika - Semester 3,MA102,Pemodelan Matematika
+MA-S3,Matematika - Semester 3,MA101,Kalkulus II
+KI-S3,Kimia - Semester 3,KI104,Kimia Polimer
+KI-S3,Kimia - Semester 3,KI103,Spektroskopi
+KI-S3,Kimia - Semester 3,KI102,Kimia Anorganik
+KI-S3,Kimia - Semester 3,KI101,Kimia Lingkungan
+SI-S1,Sistem Informasi - Semester 1,SI103,Sistem Informasi Manajemen
+SI-S1,Sistem Informasi - Semester 1,SI102,Penambangan Data
+SI-S1,Sistem Informasi - Semester 1,SI104,Tata Kelola TI
+SI-S1,Sistem Informasi - Semester 1,SI101,Visualisasi Data
+BI-S5,Biologi - Semester 5,BI101,Biologi Sel
+BI-S5,Biologi - Semester 5,BI102,Mikrobiologi
+ST-S3,Statistika - Semester 3,ST101,Deret Waktu
+ST-S3,Statistika - Semester 3,ST103,Rancangan Percobaan
+ST-S3,Statistika - Semester 3,ST102,Statistika Nonparametrik

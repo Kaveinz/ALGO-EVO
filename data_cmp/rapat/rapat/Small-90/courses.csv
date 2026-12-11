@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+FI101,Fisika Komputasi,Fisika,D005,"Dr. Dewi Maharani, M.Sc.",6,54,5
+MKU101,Kuliah Kerja Nyata,Mata Kuliah Umum,D004,"Dr. Dimas Nugroho, M.Si.",3,25,2
+MKU102,Pendidikan Pancasila,Mata Kuliah Umum,D003,"Dr. Wahyu Hidayat, Ph.D.",6,65,5
+IF101,Machine Learning,Teknik Informatika,D002,"Dr. Agus Utami, M.Kom.",7,33,5
+ST101,Statistika Nonparametrik,Statistika,D003,"Dr. Wahyu Hidayat, Ph.D.",4,74,4
+MKU103,Kewarganegaraan,Mata Kuliah Umum,D001,"Dr. Indah Lestari, M.Pd.",5,64,5
+FI102,Fisika Kuantum,Fisika,D005,"Dr. Dewi Maharani, M.Sc.",6,46,5
+IF102,Jaringan Komputer,Teknik Informatika,D002,"Dr. Agus Utami, M.Kom.",4,64,4
+ST102,Data Science,Statistika,D004,"Dr. Dimas Nugroho, M.Si.",7,50,5
+MKU104,Pendidikan Agama,Mata Kuliah Umum,D001,"Dr. Indah Lestari, M.Pd.",6,27,5

@@ -1,10 +1,10 @@
 curriculum_id,curriculum_name,course_id,course_name
-MA-S7,Matematika - Semester 7,MA102,Metode Numerik
-MA-S7,Matematika - Semester 7,MA101,Kalkulus I
-MA-S7,Matematika - Semester 7,MD101,Logika dan Himpunan
-SI-S1,Sistem Informasi - Semester 1,SI101,Analisis dan Perancangan Sistem
-SI-S1,Sistem Informasi - Semester 1,SI102,Audit Sistem Informasi
-SI-S1,Sistem Informasi - Semester 1,MD101,Logika dan Himpunan
-ST-S5,Statistika - Semester 5,ST101,Analisis Multivariat
-ST-S5,Statistika - Semester 5,ST103,Analisis Data Kategorik
-ST-S5,Statistika - Semester 5,ST102,Statistika Bayesian
+FI-S5,Fisika - Semester 5,FI102,Mekanika
+FI-S5,Fisika - Semester 5,FI101,Fisika Zat Padat
+FI-S5,Fisika - Semester 5,MD101,Ilmu Pengetahuan Alam Dasar
+KI-S7,Kimia - Semester 7,KI101,Kimia Organik
+KI-S7,Kimia - Semester 7,KI102,Kimia Polimer
+KI-S7,Kimia - Semester 7,MD101,Ilmu Pengetahuan Alam Dasar
+IF-S3,Teknik Informatika - Semester 3,IF102,Struktur Data
+IF-S3,Teknik Informatika - Semester 3,IF103,Sistem Operasi
+IF-S3,Teknik Informatika - Semester 3,IF101,Pemrograman Web

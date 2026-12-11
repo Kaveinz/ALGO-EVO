@@ -1,0 +1,55 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+FI101,Fisika Komputasi,"Dr. Dewi Maharani, M.Sc.",Rabu,11:10-12:50,Ruang A103
+FI101,Fisika Komputasi,"Dr. Dewi Maharani, M.Sc.",Kamis,11:10-12:50,Ruang A102
+FI101,Fisika Komputasi,"Dr. Dewi Maharani, M.Sc.",Rabu,13:00-14:40,Ruang A102
+FI101,Fisika Komputasi,"Dr. Dewi Maharani, M.Sc.",Senin,11:10-12:50,Ruang A101
+FI101,Fisika Komputasi,"Dr. Dewi Maharani, M.Sc.",Kamis,13:00-14:40,Ruang A102
+FI101,Fisika Komputasi,"Dr. Dewi Maharani, M.Sc.",Jumat,13:00-14:40,Ruang A102
+MKU101,Kuliah Kerja Nyata,"Dr. Dimas Nugroho, M.Si.",Rabu,09:20-11:00,Ruang A103
+MKU101,Kuliah Kerja Nyata,"Dr. Dimas Nugroho, M.Si.",Jumat,07:30-09:10,Ruang A102
+MKU101,Kuliah Kerja Nyata,"Dr. Dimas Nugroho, M.Si.",Rabu,11:10-12:50,Ruang A102
+MKU102,Pendidikan Pancasila,"Dr. Wahyu Hidayat, Ph.D.",Kamis,11:10-12:50,Ruang A101
+MKU102,Pendidikan Pancasila,"Dr. Wahyu Hidayat, Ph.D.",Senin,11:10-12:50,Ruang A102
+MKU102,Pendidikan Pancasila,"Dr. Wahyu Hidayat, Ph.D.",Rabu,13:00-14:40,Ruang A103
+MKU102,Pendidikan Pancasila,"Dr. Wahyu Hidayat, Ph.D.",Rabu,09:20-11:00,Ruang A102
+MKU102,Pendidikan Pancasila,"Dr. Wahyu Hidayat, Ph.D.",Selasa,07:30-09:10,Ruang A101
+MKU102,Pendidikan Pancasila,"Dr. Wahyu Hidayat, Ph.D.",Senin,09:20-11:00,Ruang A101
+IF101,Machine Learning,"Dr. Agus Utami, M.Kom.",Jumat,07:30-09:10,Ruang A103
+IF101,Machine Learning,"Dr. Agus Utami, M.Kom.",Kamis,13:00-14:40,Ruang A103
+IF101,Machine Learning,"Dr. Agus Utami, M.Kom.",Jumat,11:10-12:50,Ruang A102
+IF101,Machine Learning,"Dr. Agus Utami, M.Kom.",Rabu,13:00-14:40,Ruang A101
+IF101,Machine Learning,"Dr. Agus Utami, M.Kom.",Selasa,13:00-14:40,Ruang A102
+IF101,Machine Learning,"Dr. Agus Utami, M.Kom.",Jumat,09:20-11:00,Ruang A101
+IF101,Machine Learning,"Dr. Agus Utami, M.Kom.",Senin,13:00-14:40,Ruang A103
+ST101,Statistika Nonparametrik,"Dr. Wahyu Hidayat, Ph.D.",Jumat,11:10-12:50,Ruang A103
+ST101,Statistika Nonparametrik,"Dr. Wahyu Hidayat, Ph.D.",Kamis,09:20-11:00,Ruang A102
+ST101,Statistika Nonparametrik,"Dr. Wahyu Hidayat, Ph.D.",Selasa,13:00-14:40,Ruang A103
+ST101,Statistika Nonparametrik,"Dr. Wahyu Hidayat, Ph.D.",Jumat,07:30-09:10,Ruang A101
+MKU103,Kewarganegaraan,"Dr. Indah Lestari, M.Pd.",Jumat,13:00-14:40,Ruang A101
+MKU103,Kewarganegaraan,"Dr. Indah Lestari, M.Pd.",Senin,13:00-14:40,Ruang A102
+MKU103,Kewarganegaraan,"Dr. Indah Lestari, M.Pd.",Jumat,11:10-12:50,Ruang A101
+MKU103,Kewarganegaraan,"Dr. Indah Lestari, M.Pd.",Jumat,09:20-11:00,Ruang A102
+MKU103,Kewarganegaraan,"Dr. Indah Lestari, M.Pd.",Kamis,09:20-11:00,Ruang A103
+FI102,Fisika Kuantum,"Dr. Dewi Maharani, M.Sc.",Jumat,09:20-11:00,Ruang A103
+FI102,Fisika Kuantum,"Dr. Dewi Maharani, M.Sc.",Kamis,09:20-11:00,Ruang A101
+FI102,Fisika Kuantum,"Dr. Dewi Maharani, M.Sc.",Rabu,07:30-09:10,Ruang A103
+FI102,Fisika Kuantum,"Dr. Dewi Maharani, M.Sc.",Kamis,07:30-09:10,Ruang A102
+FI102,Fisika Kuantum,"Dr. Dewi Maharani, M.Sc.",Selasa,07:30-09:10,Ruang A102
+FI102,Fisika Kuantum,"Dr. Dewi Maharani, M.Sc.",Selasa,09:20-11:00,Ruang A101
+IF102,Jaringan Komputer,"Dr. Agus Utami, M.Kom.",Senin,07:30-09:10,Ruang A102
+IF102,Jaringan Komputer,"Dr. Agus Utami, M.Kom.",Kamis,07:30-09:10,Ruang A103
+IF102,Jaringan Komputer,"Dr. Agus Utami, M.Kom.",Rabu,07:30-09:10,Ruang A101
+IF102,Jaringan Komputer,"Dr. Agus Utami, M.Kom.",Jumat,13:00-14:40,Ruang A103
+ST102,Data Science,"Dr. Dimas Nugroho, M.Si.",Selasa,07:30-09:10,Ruang A103
+ST102,Data Science,"Dr. Dimas Nugroho, M.Si.",Kamis,11:10-12:50,Ruang A103
+ST102,Data Science,"Dr. Dimas Nugroho, M.Si.",Senin,07:30-09:10,Ruang A103
+ST102,Data Science,"Dr. Dimas Nugroho, M.Si.",Senin,09:20-11:00,Ruang A103
+ST102,Data Science,"Dr. Dimas Nugroho, M.Si.",Rabu,07:30-09:10,Ruang A102
+ST102,Data Science,"Dr. Dimas Nugroho, M.Si.",Selasa,09:20-11:00,Ruang A103
+ST102,Data Science,"Dr. Dimas Nugroho, M.Si.",Senin,13:00-14:40,Ruang A101
+MKU104,Pendidikan Agama,"Dr. Indah Lestari, M.Pd.",Rabu,09:20-11:00,Ruang A101
+MKU104,Pendidikan Agama,"Dr. Indah Lestari, M.Pd.",Kamis,13:00-14:40,Ruang A101
+MKU104,Pendidikan Agama,"Dr. Indah Lestari, M.Pd.",Selasa,09:20-11:00,Ruang A102
+MKU104,Pendidikan Agama,"Dr. Indah Lestari, M.Pd.",Selasa,13:00-14:40,Ruang A101
+MKU104,Pendidikan Agama,"Dr. Indah Lestari, M.Pd.",Senin,09:20-11:00,Ruang A102
+MKU104,Pendidikan Agama,"Dr. Indah Lestari, M.Pd.",Senin,11:10-12:50,Ruang A103

@@ -1,21 +1,21 @@
 course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
-MD101,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D001,"Dr. Ayu Wijaya, Ph.D.",2,21,2
-BI101,Mikrobiologi,Biologi,D001,"Dr. Ayu Wijaya, Ph.D.",2,28,1
-SI101,Analisis dan Perancangan Sistem,Sistem Informasi,D002,"Dr. Rudi Firmansyah, M.Si.",2,47,1
-BI102,Ekologi,Biologi,D003,"Dr. Ayu Saputra, Ph.D.",3,41,1
-ST101,Deret Waktu,Statistika,D005,"Budi Santoso, M.Stat.",2,32,2
-MA101,Aljabar Linear,Matematika,D007,"Dr. Tony Setiawan, M.Sc.",6,34,5
-KI101,Kimia Lingkungan,Kimia,D004,"Dewi Kusuma, M.Si.",4,52,4
-BI103,Biokimia,Biologi,D003,"Dr. Ayu Saputra, Ph.D.",5,24,2
-BI104,Biologi Molekuler,Biologi,D003,"Dr. Ayu Saputra, Ph.D.",3,49,3
-ST102,Statistika Matematika,Statistika,D005,"Budi Santoso, M.Stat.",4,26,3
-MA102,Persamaan Diferensial,Matematika,D002,"Dr. Rudi Firmansyah, M.Si.",2,60,2
-BI105,Zoologi,Biologi,D001,"Dr. Ayu Wijaya, Ph.D.",2,29,1
-MD102,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D004,"Dewi Kusuma, M.Si.",2,58,2
-MD103,Matematika Dasar,Mata Kuliah Dasar,D001,"Dr. Ayu Wijaya, Ph.D.",3,56,2
-MD104,Logika dan Himpunan,Mata Kuliah Dasar,D004,"Dewi Kusuma, M.Si.",3,38,2
-MD105,Biologi Dasar,Mata Kuliah Dasar,D005,"Budi Santoso, M.Stat.",3,52,1
-ST103,Analisis Data Kategorik,Statistika,D002,"Dr. Rudi Firmansyah, M.Si.",2,42,2
-SI102,Business Intelligence,Sistem Informasi,D006,"Dr. Joko Handoko, M.Kom.",4,45,4
-MA103,Analisis Real,Matematika,D002,"Dr. Rudi Firmansyah, M.Si.",3,57,3
-MD106,Kimia Dasar,Mata Kuliah Dasar,D004,"Dewi Kusuma, M.Si.",3,16,3
+MD101,Biologi Dasar,Mata Kuliah Dasar,D004,"Dr. Dimas Hidayat, M.Sc.",2,57,2
+IF101,Komputasi Awan,Teknik Informatika,D006,"Rudi Rahayu, Ph.D.",2,79,2
+MD102,Algoritma Dasar,Mata Kuliah Dasar,D005,"Dr. Fajar Handoko, M.Kom.",2,68,1
+MD103,Kimia Dasar,Mata Kuliah Dasar,D006,"Rudi Rahayu, Ph.D.",3,42,2
+MA101,Analisis Real,Matematika,D002,"Maya Firmansyah, M.Si.",2,68,1
+BI101,Botani,Biologi,D003,"Dr. Hendra Hidayat, M.Si.",6,64,5
+SI101,Sistem Informasi Manajemen,Sistem Informasi,D004,"Dr. Dimas Hidayat, M.Sc.",4,77,4
+IF102,Struktur Data,Teknik Informatika,D001,"Dr. Citra Santoso, M.Kom.",5,37,5
+MD104,Logika dan Himpunan,Mata Kuliah Dasar,D001,"Dr. Citra Santoso, M.Kom.",3,79,3
+FI101,Fisika Komputasi,Fisika,D002,"Maya Firmansyah, M.Si.",4,23,4
+IF103,Pemrograman Web,Teknik Informatika,D005,"Dr. Fajar Handoko, M.Kom.",2,80,1
+MD105,Ilmu Pengetahuan Alam Dasar,Mata Kuliah Dasar,D002,"Maya Firmansyah, M.Si.",2,48,2
+MD106,Matematika Dasar,Mata Kuliah Dasar,D001,"Dr. Citra Santoso, M.Kom.",2,38,1
+MD107,Fisika Dasar,Mata Kuliah Dasar,D002,"Maya Firmansyah, M.Si.",3,81,2
+MA102,Riset Operasi,Matematika,D004,"Dr. Dimas Hidayat, M.Sc.",3,21,2
+MD108,Pengantar Teknologi Informasi,Mata Kuliah Dasar,D006,"Rudi Rahayu, Ph.D.",3,29,2
+SI102,Pemodelan Proses Bisnis,Sistem Informasi,D004,"Dr. Dimas Hidayat, M.Sc.",2,20,2
+MA103,Aljabar Linear,Matematika,D005,"Dr. Fajar Handoko, M.Kom.",4,76,4
+MD109,Statistika Dasar,Mata Kuliah Dasar,D005,"Dr. Fajar Handoko, M.Kom.",3,80,2
+BI102,Genetika,Biologi,D003,"Dr. Hendra Hidayat, M.Si.",3,47,3

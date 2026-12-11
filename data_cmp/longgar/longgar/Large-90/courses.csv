@@ -1,0 +1,31 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+BI101,Botani,Biologi,D012,"Hendra Purnama, Ph.D.",4,36,3
+SI101,Enterprise Resource Planning,Sistem Informasi,D007,"Dr. Rudi Utami, M.M.",4,75,3
+BI102,Fisiologi Tumbuhan,Biologi,D009,"Dr. Fajar Kurniawan, Ph.D.",5,24,5
+IF101,Rekayasa Perangkat Lunak,Teknik Informatika,D001,"Wahyu Permata, Ph.D.",6,49,5
+MKU101,Kewirausahaan,Mata Kuliah Umum,D008,"Prof. Dr. Eko Wibowo, M.Sc.",4,62,4
+FI101,Gelombang,Fisika,D010,"Dr. Andi Susanto, M.Sc.",7,63,5
+MA101,Kalkulus I,Matematika,D003,"Hendra Wijaya, Ph.D.",5,66,5
+IF102,Jaringan Komputer,Teknik Informatika,D001,"Wahyu Permata, Ph.D.",5,53,5
+KI101,Spektroskopi,Kimia,D010,"Dr. Andi Susanto, M.Sc.",3,24,2
+KI102,Kimia Analitik,Kimia,D004,"Dewi Susanto, Ph.D.",5,36,5
+MA102,Persamaan Diferensial,Matematika,D005,"Dr. Fajar Wijaya, M.Si.",5,34,5
+ST101,Probabilitas,Statistika,D002,"Bambang Wijaya, M.Si.",3,51,3
+IF103,Pemrograman Web,Teknik Informatika,D014,"Dr. Lestari Handoko, M.Kom.",4,68,3
+ST102,Komputasi Statistik,Statistika,D015,"Prof. Dr. Joko Pratama, M.Si.",5,33,5
+IF104,Pemrograman Mobile,Teknik Informatika,D014,"Dr. Lestari Handoko, M.Kom.",2,33,2
+MKU102,Pendidikan Pancasila,Mata Kuliah Umum,D002,"Bambang Wijaya, M.Si.",3,29,2
+BI103,Genetika,Biologi,D009,"Dr. Fajar Kurniawan, Ph.D.",5,33,5
+MA103,Matematika Diskrit,Matematika,D003,"Hendra Wijaya, Ph.D.",5,29,5
+SI102,Visualisasi Data,Sistem Informasi,D011,"Prof. Dr. Ahmad Lestari, M.Kom.",5,61,5
+BI104,Ekologi,Biologi,D012,"Hendra Purnama, Ph.D.",4,55,4
+ST103,Metode Survei,Statistika,D007,"Dr. Rudi Utami, M.M.",5,69,5
+SI103,Analisis dan Perancangan Sistem,Sistem Informasi,D011,"Prof. Dr. Ahmad Lestari, M.Kom.",4,33,4
+KI103,Kimia Anorganik,Kimia,D013,"Fitri Utami, Ph.D.",5,75,5
+FI102,Fisika Zat Padat,Fisika,D005,"Dr. Fajar Wijaya, M.Si.",3,33,3
+MA104,Teori Graf,Matematika,D006,"Wahyu Maharani, Ph.D.",4,21,3
+MKU103,Metodologi Penelitian,Mata Kuliah Umum,D006,"Wahyu Maharani, Ph.D.",4,64,4
+KI104,Kimia Fisika,Kimia,D004,"Dewi Susanto, Ph.D.",7,49,4
+ST104,Statistika Nonparametrik,Statistika,D015,"Prof. Dr. Joko Pratama, M.Si.",5,62,4
+FI103,Fisika Inti,Fisika,D008,"Prof. Dr. Eko Wibowo, M.Sc.",5,53,4
+FI104,Elektromagnetika,Fisika,D013,"Fitri Utami, Ph.D.",4,26,4

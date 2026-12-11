@@ -1,0 +1,22 @@
+curriculum_id,curriculum_name,course_id,course_name
+KI-S1,Kimia - Semester 1,KI101,Kimia Fisika
+KI-S1,Kimia - Semester 1,KI102,Kimia Organik
+KI-S1,Kimia - Semester 1,MD102,Matematika Dasar
+IF-S1,Teknik Informatika - Semester 1,IF103,Basis Data
+IF-S1,Teknik Informatika - Semester 1,IF104,Kecerdasan Buatan
+IF-S1,Teknik Informatika - Semester 1,IF102,Pemrograman Mobile
+IF-S1,Teknik Informatika - Semester 1,IF101,Keamanan Informasi
+FI-S3,Fisika - Semester 3,FI103,Fisika Inti
+FI-S3,Fisika - Semester 3,MD101,Ilmu Pengetahuan Alam Dasar
+FI-S3,Fisika - Semester 3,FI102,Fisika Modern
+FI-S3,Fisika - Semester 3,FI101,Optika
+FI-S3,Fisika - Semester 3,FI104,Termodinamika
+ST-S1,Statistika - Semester 1,ST104,Statistika Nonparametrik
+ST-S1,Statistika - Semester 1,ST103,Analisis Data Kategorik
+ST-S1,Statistika - Semester 1,ST101,Komputasi Statistik
+ST-S1,Statistika - Semester 1,ST102,Data Science
+ST-S1,Statistika - Semester 1,MD102,Matematika Dasar
+BI-S3,Biologi - Semester 3,BI101,Mikrobiologi
+BI-S3,Biologi - Semester 3,BI103,Biologi Sel
+BI-S3,Biologi - Semester 3,BI102,Ekologi
+BI-S3,Biologi - Semester 3,MD101,Ilmu Pengetahuan Alam Dasar

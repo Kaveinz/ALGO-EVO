@@ -1,0 +1,76 @@
+course_id,course_name,lecturer_name,day_name,time,room_name
+KI101,Kimia Material,"Andi Maharani, M.Si.",Kamis,09:20-11:00,Ruang A102
+KI101,Kimia Material,"Andi Maharani, M.Si.",Jumat,07:30-09:10,Ruang A104
+KI102,Kimia Polimer,"Andi Maharani, M.Si.",Selasa,14:50-16:30,Ruang A101
+KI102,Kimia Polimer,"Andi Maharani, M.Si.",Jumat,14:50-16:30,Ruang A103
+ST101,Probabilitas,"Rudi Rahayu, Ph.D.",Senin,11:10-12:50,Ruang A104
+ST101,Probabilitas,"Rudi Rahayu, Ph.D.",Senin,14:50-16:30,Ruang A102
+ST101,Probabilitas,"Rudi Rahayu, Ph.D.",Kamis,14:50-16:30,Ruang A103
+IF101,Machine Learning,"Dr. Yusuf Wijaya, Ph.D.",Rabu,11:10-12:50,Ruang A101
+IF101,Machine Learning,"Dr. Yusuf Wijaya, Ph.D.",Rabu,13:00-14:40,Ruang A103
+IF101,Machine Learning,"Dr. Yusuf Wijaya, Ph.D.",Kamis,09:20-11:00,Ruang A104
+IF101,Machine Learning,"Dr. Yusuf Wijaya, Ph.D.",Senin,14:50-16:30,Ruang A104
+ST102,Komputasi Statistik,"Dr. Putri Setiawan, M.Stat.",Jumat,11:10-12:50,Ruang A101
+ST102,Komputasi Statistik,"Dr. Putri Setiawan, M.Stat.",Selasa,11:10-12:50,Ruang A103
+ST102,Komputasi Statistik,"Dr. Putri Setiawan, M.Stat.",Jumat,13:00-14:40,Ruang A104
+IF102,Pemrograman Web,"Dr. Hadi Kusuma, Ph.D.",Kamis,14:50-16:30,Ruang A101
+IF102,Pemrograman Web,"Dr. Hadi Kusuma, Ph.D.",Kamis,13:00-14:40,Ruang A101
+KI103,Kimia Anorganik,"Dr. Nina Purnama, Ph.D.",Senin,07:30-09:10,Ruang A102
+KI103,Kimia Anorganik,"Dr. Nina Purnama, Ph.D.",Kamis,14:50-16:30,Ruang A102
+KI103,Kimia Anorganik,"Dr. Nina Purnama, Ph.D.",Selasa,11:10-12:50,Ruang A101
+MKU101,Metodologi Penelitian,"Dr. Nina Purnama, Ph.D.",Rabu,13:00-14:40,Ruang A101
+MKU101,Metodologi Penelitian,"Dr. Nina Purnama, Ph.D.",Jumat,11:10-12:50,Ruang A102
+MKU101,Metodologi Penelitian,"Dr. Nina Purnama, Ph.D.",Rabu,11:10-12:50,Ruang A103
+KI104,Kimia Fisika,"Hendra Handoko, M.Si.",Rabu,13:00-14:40,Ruang A102
+KI104,Kimia Fisika,"Hendra Handoko, M.Si.",Jumat,09:20-11:00,Ruang A104
+KI104,Kimia Fisika,"Hendra Handoko, M.Si.",Selasa,13:00-14:40,Ruang A101
+KI104,Kimia Fisika,"Hendra Handoko, M.Si.",Selasa,07:30-09:10,Ruang A102
+MA101,Kalkulus II,"Prof. Dr. Siti Utami, M.Kom.",Kamis,13:00-14:40,Ruang A102
+MA101,Kalkulus II,"Prof. Dr. Siti Utami, M.Kom.",Jumat,09:20-11:00,Ruang A101
+MA101,Kalkulus II,"Prof. Dr. Siti Utami, M.Kom.",Senin,07:30-09:10,Ruang A101
+MA101,Kalkulus II,"Prof. Dr. Siti Utami, M.Kom.",Kamis,09:20-11:00,Ruang A101
+MA101,Kalkulus II,"Prof. Dr. Siti Utami, M.Kom.",Senin,11:10-12:50,Ruang A102
+MA101,Kalkulus II,"Prof. Dr. Siti Utami, M.Kom.",Rabu,09:20-11:00,Ruang A103
+MA101,Kalkulus II,"Prof. Dr. Siti Utami, M.Kom.",Senin,14:50-16:30,Ruang A103
+MA102,Aljabar Abstrak,"Hendra Handoko, M.Si.",Jumat,14:50-16:30,Ruang A104
+MA102,Aljabar Abstrak,"Hendra Handoko, M.Si.",Rabu,11:10-12:50,Ruang A102
+MA102,Aljabar Abstrak,"Hendra Handoko, M.Si.",Kamis,11:10-12:50,Ruang A104
+MA102,Aljabar Abstrak,"Hendra Handoko, M.Si.",Jumat,13:00-14:40,Ruang A103
+MA102,Aljabar Abstrak,"Hendra Handoko, M.Si.",Jumat,07:30-09:10,Ruang A102
+MA102,Aljabar Abstrak,"Hendra Handoko, M.Si.",Senin,09:20-11:00,Ruang A104
+MKU102,Pendidikan Agama,"Prof. Dr. Ayu Wibowo, M.Pd.",Selasa,13:00-14:40,Ruang A102
+MKU102,Pendidikan Agama,"Prof. Dr. Ayu Wibowo, M.Pd.",Selasa,07:30-09:10,Ruang A104
+MKU102,Pendidikan Agama,"Prof. Dr. Ayu Wibowo, M.Pd.",Jumat,11:10-12:50,Ruang A103
+SI101,Manajemen Proyek TI,"Dimas Lestari, Ph.D.",Kamis,14:50-16:30,Ruang A104
+SI101,Manajemen Proyek TI,"Dimas Lestari, Ph.D.",Jumat,14:50-16:30,Ruang A101
+SI101,Manajemen Proyek TI,"Dimas Lestari, Ph.D.",Jumat,07:30-09:10,Ruang A101
+SI101,Manajemen Proyek TI,"Dimas Lestari, Ph.D.",Rabu,09:20-11:00,Ruang A104
+ST103,Statistika Bayesian,"Dr. Hadi Kusuma, Ph.D.",Senin,09:20-11:00,Ruang A103
+ST103,Statistika Bayesian,"Dr. Hadi Kusuma, Ph.D.",Rabu,14:50-16:30,Ruang A104
+ST103,Statistika Bayesian,"Dr. Hadi Kusuma, Ph.D.",Jumat,07:30-09:10,Ruang A103
+ST103,Statistika Bayesian,"Dr. Hadi Kusuma, Ph.D.",Selasa,07:30-09:10,Ruang A101
+ST103,Statistika Bayesian,"Dr. Hadi Kusuma, Ph.D.",Selasa,13:00-14:40,Ruang A104
+ST103,Statistika Bayesian,"Dr. Hadi Kusuma, Ph.D.",Rabu,09:20-11:00,Ruang A102
+ST103,Statistika Bayesian,"Dr. Hadi Kusuma, Ph.D.",Kamis,09:20-11:00,Ruang A103
+SI102,Basis Data Lanjut,"Dimas Lestari, Ph.D.",Selasa,07:30-09:10,Ruang A103
+SI102,Basis Data Lanjut,"Dimas Lestari, Ph.D.",Senin,07:30-09:10,Ruang A104
+SI102,Basis Data Lanjut,"Dimas Lestari, Ph.D.",Selasa,09:20-11:00,Ruang A101
+SI102,Basis Data Lanjut,"Dimas Lestari, Ph.D.",Rabu,11:10-12:50,Ruang A104
+SI102,Basis Data Lanjut,"Dimas Lestari, Ph.D.",Senin,09:20-11:00,Ruang A102
+SI103,Pemodelan Proses Bisnis,"Rudi Rahayu, Ph.D.",Selasa,14:50-16:30,Ruang A102
+SI103,Pemodelan Proses Bisnis,"Rudi Rahayu, Ph.D.",Senin,13:00-14:40,Ruang A103
+SI103,Pemodelan Proses Bisnis,"Rudi Rahayu, Ph.D.",Rabu,14:50-16:30,Ruang A103
+SI103,Pemodelan Proses Bisnis,"Rudi Rahayu, Ph.D.",Kamis,11:10-12:50,Ruang A102
+ST104,Analisis Multivariat,"Dr. Putri Setiawan, M.Stat.",Senin,13:00-14:40,Ruang A101
+ST104,Analisis Multivariat,"Dr. Putri Setiawan, M.Stat.",Selasa,14:50-16:30,Ruang A103
+ST104,Analisis Multivariat,"Dr. Putri Setiawan, M.Stat.",Jumat,14:50-16:30,Ruang A102
+ST104,Analisis Multivariat,"Dr. Putri Setiawan, M.Stat.",Kamis,13:00-14:40,Ruang A103
+MA103,Kalkulus I,"Eko Maharani, M.Si.",Jumat,11:10-12:50,Ruang A104
+MA103,Kalkulus I,"Eko Maharani, M.Si.",Rabu,14:50-16:30,Ruang A102
+MA103,Kalkulus I,"Eko Maharani, M.Si.",Selasa,09:20-11:00,Ruang A102
+MA103,Kalkulus I,"Eko Maharani, M.Si.",Rabu,07:30-09:10,Ruang A104
+SI104,Sistem Informasi Manajemen,"Dr. Yusuf Wijaya, Ph.D.",Jumat,09:20-11:00,Ruang A103
+SI104,Sistem Informasi Manajemen,"Dr. Yusuf Wijaya, Ph.D.",Kamis,13:00-14:40,Ruang A104
+IF103,Rekayasa Perangkat Lunak,"Prof. Dr. Siti Utami, M.Kom.",Selasa,09:20-11:00,Ruang A103
+IF103,Rekayasa Perangkat Lunak,"Prof. Dr. Siti Utami, M.Kom.",Selasa,13:00-14:40,Ruang A103
+IF103,Rekayasa Perangkat Lunak,"Prof. Dr. Siti Utami, M.Kom.",Jumat,13:00-14:40,Ruang A102

@@ -1,0 +1,11 @@
+course_id,course_name,program,lecturer_id,lecturer_name,lectures,students,min_days
+MA101,Riset Operasi,Matematika,D002,"Prof. Dr. Putri Nugroho, M.Si.",6,74,5
+FI101,Fisika Inti,Fisika,D003,"Dr. Nur Handoko, M.Si.",5,40,5
+FI102,Fisika Kuantum,Fisika,D003,"Dr. Nur Handoko, M.Si.",4,56,4
+SI101,Analisis dan Perancangan Sistem,Sistem Informasi,D005,"Fitri Nugroho, Ph.D.",4,50,4
+MKU101,Etika Profesi,Mata Kuliah Umum,D001,"Hadi Wibowo, M.Si.",5,69,5
+MKU102,Pendidikan Pancasila,Mata Kuliah Umum,D004,"Prof. Dr. Agus Utami, M.Hum.",5,61,5
+SI102,Business Intelligence,Sistem Informasi,D006,"Dr. Putri Hidayat, Ph.D.",6,20,5
+FI103,Mekanika,Fisika,D001,"Hadi Wibowo, M.Si.",5,64,5
+SI103,Enterprise Resource Planning,Sistem Informasi,D002,"Prof. Dr. Putri Nugroho, M.Si.",2,61,1
+MA102,Kalkulus II,Matematika,D005,"Fitri Nugroho, Ph.D.",3,34,3
