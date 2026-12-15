@@ -524,8 +524,10 @@ def parse_ctt(text, name=None):
     unav = np.zeros((len(l_c), days * spd), bool)
     for r in data["UNAVAILABILITY_CONSTRAINTS"]:
         unav[cid[r[0]], int(r[1]) * spd + int(r[2])] = True
-    return Instance(name or hdr.get("Name", "ctt"), days, spd, cap, teacher, l_c, m_c, n_c, curricula, unav,
+    inst = Instance(name or hdr.get("Name", "ctt"), days, spd, cap, teacher, l_c, m_c, n_c, curricula, unav,
                     course_names=[r[0] for r in data["COURSES"]])
+    inst.header_name = hdr.get("Name", inst.name)   # nama asli di header (mis. "Fis0506-2")
+    return inst
 
 
 def export_csv(inst, folder):
@@ -1329,9 +1331,9 @@ def load_itc(paths=None, folder=None):
         except UnicodeDecodeError:
             txt = raw.decode("latin-1")
         stem = os.path.splitext(os.path.basename(p))[0]
-        inst = parse_ctt(txt)                       # pakai "Name:" dari header bila ada
-        if not inst.name or inst.name.lower() in ("ctt", "unknown", ""):
-            inst.name = stem
+        # Pakai nama file (comp01) sebagai identitas: cocok dengan itc_best_known.json
+        # dan nama resmi ITC-2007. Nama asli di header disimpan di .header_name.
+        inst = parse_ctt(txt, name=stem)
         inst.file_stem = stem
         insts.append(inst)
     if not insts:
