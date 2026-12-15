@@ -1,0 +1,16 @@
+# Dependensi Hibrida GA->SA CB-CTT (Kelompok 5)
+#
+# Dipakai oleh:
+#   - hibrida_ga_sa_cbctt.py  (mesin utama: data dummy, GA, SA, hibrida, eksperimen, statistik, grafik)
+#   - export_web.py           (mesin yang sama, tetapi hasilnya diekspor ke JSON untuk web)
+#
+# Python yang dibutuhkan: 3.7+ (disarankan 3.10+; diuji pada 3.13.1)
+# Versi paket yang diuji: numpy 2.1.3, pandas 2.2.3, scipy 1.16.2, matplotlib 3.10.6
+#
+# Cara install:
+#   python -m pip install -r requirements.txt
+#
+numpy
+pandas
+scipy
+matplotlib
