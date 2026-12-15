@@ -35,11 +35,10 @@ ITC-2007 (validasi akhir, proses terpisah dari data dummy):
     python hibrida_ga_sa_cbctt.py --itc comp01.ctt comp02.ctt --itc-runs 10
     python hibrida_ga_sa_cbctt.py --itc-dir instances_itc --itc-best known   # pakai itc_best_known.json
     python hibrida_ga_sa_cbctt.py --itc-only --itc-dir instances_itc          # dummy dilewati
-    python hibrida_ga_sa_cbctt.py --itc-only --itc-dir itc_contoh --itc-best "toy=1"  # demo cepat
+    python hibrida_ga_sa_cbctt.py --itc-only --itc-dir instances_itc         # validasi 3 instance bawaan
 
 Semua hasil ditulis ke folder `results/`, semua data dummy ke folder `data/`
-(selalu dibangkitkan ulang dari kode terbaru; `data/manifest.json` mencatat versi
-generator). Data lama di folder lain (mis. `data_dummy_v2/`) tidak dipakai lagi.
+(selalu dibangkitkan ulang dari kode terbaru; `data/manifest.json` mencatat versi generator).
 """
 
 from __future__ import annotations

@@ -232,7 +232,7 @@ def main():
     ap.add_argument("--budget", type=int, default=None)
     ap.add_argument("--scenarios", default=None)
     ap.add_argument("--out", default=os.path.join("..", "web", "public", "data"))
-    ap.add_argument("--itc-dir", default=None, help="folder *.ctt ITC-2007 (default: itc_contoh/ bila ada)")
+    ap.add_argument("--itc-dir", default=None, help="folder *.ctt ITC-2007 (default: instances_itc/ bila ada)")
     ap.add_argument("--itc-runs", type=int, default=10)
     ap.add_argument("--itc-scenarios", default="A,B1,B2,C")
     args = ap.parse_args()
@@ -293,7 +293,7 @@ def main():
 
     # ---- ITC-2007 (opsional / contoh)
     itc = dict(available=False, instances=[], summary=[], stats=[], bestKnown={}, note="")
-    itc_dir = args.itc_dir or os.path.join(os.path.dirname(os.path.abspath(__file__)), "itc_contoh")
+    itc_dir = args.itc_dir or os.path.join(os.path.dirname(os.path.abspath(__file__)), "instances_itc")
     if os.path.isdir(itc_dir):
         try:
             best = H.parse_best_map(H._default_best_path()) if os.path.isfile(H._default_best_path()) else {}

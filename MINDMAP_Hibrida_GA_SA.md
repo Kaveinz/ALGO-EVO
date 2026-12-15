@@ -1,6 +1,6 @@
 # Mind Map — Hibrida GA → SA untuk CB-CTT (Kelompok 5, Algoritma Evolusi, Univ. Jember)
 
-> Sumber: `KELOMPOK 05 - PROPOSAL ...md`, `Hibrida_GA_SA_CBCTT_v4.ipynb`, `data_dummy_v2/`.
+> Sumber: `KELOMPOK 05 - PROPOSAL ...md` dan implementasi `hibrida_ga_sa_cbctt.py` (v3.3.0); web lewat `export_web.py`.
 
 ## 1. Inti Proyek (akar)
 - **Judul:** Hibrida *Genetic Algorithm* dan *Simulated Annealing* untuk *Curriculum-Based Course Timetabling* (CB-CTT)
@@ -28,8 +28,8 @@
   - Small 10 course / 20×3, Medium 20 course / 25×4, Large 30 course / 30×5
   - Dibuat dari **jadwal feasible tersembunyi** (dijamin ada solusi); unavailability hanya dari periode yang tak dipakai
   - Ada **9 instance uji + 9 instance tuning** (seed terpisah)
-  - Ada parameter TIGHTNESS: longgar / sedang / rapat (default notebook = "rapat")
-- **Benchmark publik (validasi akhir):** 2–3 instance ITC-2007 (comp01..comp21), diverifikasi validator resmi
+  - Ada parameter TIGHTNESS: santai / padat / sangat_padat (default `padat`).
+- **Benchmark publik (validasi akhir):** `instances_itc/` berisi comp01, comp08, comp18 (asli); seluruh comp01..comp21 tersedia di situs ITC-2007. Validator resmi belum dijalankan.
 
 ## 5. GA — Algoritma Evolusi Utama (Bab 3.3)
 - Inisialisasi: periode diizinkan + ruang acak (hindari H4, sebagian H2)
@@ -72,33 +72,38 @@
 - Perbaikan relatif `(S_GA − S_hibrida)/S_GA` · waktu CPU · % anggaran GA untuk repair & SA untuk kalibrasi · tingkat gagal feasibility GA
 - ITC-2007: selisih ke solusi terbaik diketahui + skor validator
 - Uji: Wilcoxon rank-sum (Mann-Whitney) per instance, koreksi **Holm**, ukuran efek **Vargha-Delaney A12**; lintas instance deskriptif saja
-- 30 run/konfigurasi (dummy), ≥10 trial (ITC-2007)
+- Protokol penuh: 30 run/konfigurasi (dummy), ≥10 trial (ITC-2007). Hasil tersimpan memakai mode menengah (10 run, c=800).
 
-## 11. Struktur Implementasi Notebook (67 sel)
-- **Sel 1–2**: Konfigurasi — FULL_MODE, SIZES, N_RUNS, C_BUDGET, PARAMS, 9 definisi SCENARIOS
-- **Sel 3**: `Instance` (+ `S_max`/`W` ketat), `generate_instance` v1, `to_ctt`/`parse_ctt`, uji `.ctt` (toy)
-- **Sel 3 (eval)**: `State` (tabel hitung, `move()` delta H/S), `random_solution`, uji konsistensi delta vs penuh
-- **Sel 3b**: pembangkit dummy v2 (`generate_instance_v2`, `build_instances_v2`, `verify_instance`, `export_csv`, `load_cbctt_from_csv`) + katalog nama MK/dosen/ruang
-- **Sel 4**: `Tracker` + GA (`repair`, `run_ga`)
-- **Sel 5**: SA (`try_move` N1/N2, `calibrate_T0`, `run_sa`, `greedy_construct`)
-- **Sel 6**: Hibrida (`select_elites`, `run_hybrid`, `run_scenario`) + uji cepat
-- **Sel 6b (opsional, OFF)**: versi "penguatan" (SA cepat, t0_factor, race, R_max=2)
-- **Sel 6c**: pembungkus metrik 4.4 (cpu_time, repair_pct, calib_pct)
-- **Sel 7**: `build_instances` v1, `run_experiments` (versi A)
-- **Sel 7b (penyambung)**: RUN_MODE/TIGHTNESS_MODE, bangkitkan & pasang `INSTANCES`, tulis CSV+.ctt
-- **Sel 7c**: `run_experiments` (versi B, dengan metrik) — **EKSEKUSI** di sel berikutnya
-- **Sel 8 (opsional)**: tuning grid 12 konfigurasi
-- **Sel 9**: statistik (Mann-Whitney, Holm, A12)
-- **Sel 10**: visualisasi (konvergensi, boxplot, ablation, sensitivitas, pendinginan, heatmap, jadwal)
-- **Sel 11–ekspor**: ITC-2007 (opsional) + simpan CSV hasil
+## 11. Struktur Implementasi (satu file `hibrida_ga_sa_cbctt.py`)
+- Konfigurasi: `MODES`, `SIZE_SPEC`, `UTILS`, `PARAMS`, `SCENARIOS`, `TIGHTNESS`
+- Data: `Instance`, `generate_instance`, `build_dataset`, `verify_instance`, `to_ctt`/`parse_ctt`, `export_csv`
+- Evaluasi: `State._build` (H1–H4/S1–S4), `State.move` (delta), `random_solution`
+- Pencatat: `Tracker` (anggaran, log, feasible pertama, repair/kalibrasi)
+- GA: `repair`, `run_ga`
+- SA: `try_move` (N1/N2), `calibrate_T0`, `run_sa`, `greedy_construct`
+- Hibrida: `select_elites`, `run_hybrid`, `run_scenario`
+- Eksperimen: `run_experiments`, `summarize`, `relative_improvement`
+- Statistik: `a12`, `holm`, `compare_to_reference`
+- Visualisasi: `make_plots`
+- ITC: `load_itc`, `parse_best_map`, `run_itc_experiments`
+- Entry point: `main()`
 
-## 12. Temuan yang Terasa "Janggal" (perlu ditinjau)
-- **Gradien kesulitan data tidak monoton.** Di `ringkasan_instance.csv`, `konflik_per_course` justru **turun** saat utilisasi naik (Small 3,6 → 2,2 → 0,8). Penyebab: kurikulum hanya dibentuk dari course yang **periodenya saling lepas** pada jadwal tersembunyi; di utilisasi tinggi lebih sulit lepas → anggota kurikulum sedikit → konflik sedikit. Akibatnya instance "ketat" belum tentu lebih sulit secara konflik. `hidden_S` juga naik-turun (61→161→57).
-- **Lapisan sel redundan / membingungkan.** `build_instances()` (v1) dihitung di sel 7 lalu **ditimpa** di sel 7b; ada **dua** `run_experiments`; `generate_instance` didefinisikan ulang di sel 7b; `Tracker` disubclass + di-monkeypatch. Berfungsi, tapi rapuh dan mudah salah baca.
-- **Kalibrasi T0 tidak dicek terhadap anggaran total.** `calibrate_T0` selalu `tick()` `n_calib` kali tanpa cek `tr.budget`. Pada hibrida k=3 = 300 eval wajib; kalau `B_SA < 300` anggaran bisa terlampaui (aman di c=800/large, berisiko di anggaran sangat kecil).
-- **N2 (tukar) bukan swap murni** bila dua kuliah berasal dari course sama / posisi tumpang tindih; perlu cek edge case.
-- **`display()`** dipakai di sel 7b → hanya jalan di Colab/IPython, gagal di Python biasa.
-- **Default `TIGHTNESS="rapat"`** + `reuse=True` yang menghasilkan efek paradoks di atas; nilai konflik Small-90 (0,8/course) sangat rendah sehingga instance justru ringan.
+## 12. Status Temuan
+**Sudah diperbaiki di `hibrida_ga_sa_cbctt.py` (v3.3.0):**
+- Satu sumber data; tidak ada sel/lapisan ganda; satu `run_experiments`.
+- `calibrate_T0` menghormati batas anggaran (`cap`).
+- N2 selalu menukar dua kuliah dari course berbeda.
+- Tidak ada `display()`; jalan di Python biasa.
+- Nama instance ITC memakai nama file (`comp01`), bukan header.
+- `itc_contoh/` (toy) dihapus; validasi memakai `instances_itc/` asli.
+
+**Hasil pengujian (menengah, 10 run, c=800):**
+- Semua skenario feasible 100% di data dummy → feasibility tidak membedakan; pembeda = soft cost S.
+- Hibrida (C) jauh mengalahkan GA saja (A).
+- **SA saja (B1/B2) mengalahkan hibrida**; k=1 (C1) lebih baik dari k=3 beragam (C); D1 (20/80) lebih baik dari D2 (60/40).
+- Keragaman elite (C2) dan SA-infeasible (C3) tidak signifikan.
+- ITC-2007 (comp01/08/18): pola sama — C > A, tetapi B1 terbaik.
+- Catatan data: `konflik_per_course` bisa turun saat utilisasi naik (sifat struktural, bukan bug).
 
 ## 13. Visual (Mermaid)
 ```mermaid
@@ -118,7 +123,7 @@ mindmap
       Dummy 3x3 util 60/75/90
       Jadwal tersembunyi feasible
       9 uji + 9 tuning
-      ITC-2007 comp01..
+      ITC comp01/08/18 (asli)
     GA
       Turnamen 3, elit 2
       Crossover per-course
@@ -145,8 +150,9 @@ mindmap
       Holm
       A12
       Konvergensi+CPU
-    Temuan janggal
-      Gradien util tidak monoton
-      Sel/lapisan redundan
-      Kalibrasi lewat budget
+    Temuan
+      C > A (SA berkontribusi)
+      B1/C1 > C (SA saja terbaik)
+      Keragaman elite tidak membantu
+      ITC: pola sama
 ```

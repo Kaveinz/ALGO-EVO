@@ -4,18 +4,23 @@ Implementasi Python murni (bukan notebook) dari proposal
 *Hibrida Genetic Algorithm dan Simulated Annealing untuk Curriculum-Based Course Timetabling*.
 
 ## Berkas
-- `hibrida_ga_sa_cbctt.py` — seluruh kode (data, GA, SA, hibrida, eksperimen, statistik, grafik).
+- `hibrida_ga_sa_cbctt.py` — mesin utama (data, GA, SA, hibrida, eksperimen, statistik, grafik).
+- `export_web.py` — mengekspor hasil eksperimen ke JSON untuk web (memakai fungsi yang sama).
+- `requirements.txt` — dependensi Python (`numpy`, `pandas`, `scipy`, `matplotlib`).
 - `data/` — data dummy yang **selalu dibangkitkan ulang** dari kode terbaru (CSV + `.ctt`).
   `data/manifest.json` mencatat versi generator, jadi tidak mungkin memakai data lama.
-- `results/` — keluaran eksperimen (`hasil_per_run.csv`, `ringkasan.csv`, `uji_statistik.csv`, PNG).
+- `instances_itc/` — 3 instance ITC-2007 asli (`comp01`, `comp08`, `comp18`) untuk validasi.
+- `results/` — keluaran eksperimen (`hasil_per_run.csv`, `ringkasan.csv`, `uji_statistik.csv`, dan `itc_*.csv`).
+- `web/` — aplikasi Next.js (static export) yang menampilkan hasil dari `web/public/data/*.json`.
 - `MINDMAP_Hibrida_GA_SA.md` — mind map desain & temuan.
 
 ## Cara menjalankan
+Butuh **Python 3.7+** (diuji pada 3.13.1).
 ```bash
-python -m pip install numpy pandas scipy matplotlib   # sekali saja
+python -m pip install -r requirements.txt             # sekali saja
 python hibrida_ga_sa_cbctt.py --mode demo             # cepat, Small saja
-python hibrida_ga_sa_cbctt.py --mode menengah         # 3 ukuran, 10 run, c=800
-python hibrida_ga_sa_cbctt.py --mode penuh            # sesuai proposal, c=4000 (lama)
+python hibrida_ga_sa_cbctt.py --mode menengah         # 3 ukuran, 10 run, c=800 (dipakai sekarang)
+python hibrida_ga_sa_cbctt.py --mode penuh            # protokol proposal: 30 run, c=4000
 python hibrida_ga_sa_cbctt.py --mode penuh --plots     # + grafik PNG
 python hibrida_ga_sa_cbctt.py --mode menengah --tuning # tuning 12 konfigurasi dulu
 ```
@@ -31,35 +36,42 @@ Opsi berguna:
 > sangat lama. Mulai dari `demo`, lalu `menengah`.
 
 ## ITC-2007 (validasi akhir)
-Data dummy adalah **eksperimen utama**; ITC-2007 dijalankan sebagai **validasi akhir**
-proses terpisah (tidak mencampuri alur dummy). Unduh instance `.ctt` (comp01..comp21),
-taruh di satu folder, lalu:
+Data dummy adalah **eksperimen utama**; ITC-2007 dijalankan sebagai **validasi terpisah**
+(tidak mencampuri alur dummy). Tiga instance asli sudah disertakan di `instances_itc/`
+(`comp01`, `comp08`, `comp18`); `comp01..comp21` lainnya bisa diunduh dari situs ITC-2007.
 ```bash
 # jalankan dummy DAN ITC
 python hibrida_ga_sa_cbctt.py --mode menengah --itc-dir instances_itc
 
-# folder ITC + laporkan selisih ke solusi terbaik (pakai itc_best_known.json bawaan)
-python hibrida_ga_sa_cbctt.py --itc-dir instances_itc --itc-best known
-
-# hanya ITC (lewati dummy)
-python hibrida_ga_sa_cbctt.py --itc-only --itc-dir instances_itc --itc-runs 10
-
-# demo cepat tanpa unduh apa pun (pakai contoh bawaan)
-python hibrida_ga_sa_cbctt.py --itc-only --itc-dir itc_contoh --itc-best "toy=1"
+# hanya ITC + laporkan selisih ke solusi terbaik (itc_best_known.json)
+python hibrida_ga_sa_cbctt.py --itc-only --itc-dir instances_itc \
+  --itc-runs 10 --itc-scenarios A,B1,B2,C --budget 800 --itc-best known
 ```
 Opsi: `--itc-runs` (default 10), `--itc-scenarios` (default `A,B1,B2,C`),
 `--itc-best` (`known` = pakai `itc_best_known.json`, atau `nama=skor` dipisah koma,
 atau file `.json`/`.csv`). Bila `--itc-best` tidak diisi dan `itc_best_known.json` ada,
-berkas itu otomatis dipakai.
+berkas itu otomatis dipakai. Nama instance memakai nama file (`comp01`); nama asli di
+header `.ctt` disimpan di `Instance.header_name`.
 
 Berkas bawaan:
 - `itc_best_known.json` — solusi terbaik ITC-2007 yang diketahui (acuan Hao & Benlic 2011;
-  bisa Anda perbarui). Kunci berawalan `_` diabaikan.
-- `itc_contoh/toy.ctt` — instance mini untuk mencoba alur tanpa mengunduh.
+  bisa diperbarui). Kunci berawalan `_` diabaikan.
+- `instances_itc/` — `comp01.ctt`, `comp08.ctt`, `comp18.ctt`.
 
 Keluaran ITC: `results/itc_ringkasan.csv` (kolom `best_known` dan `gap_S_best`),
 `results/itc_hasil_per_run.csv`, `results/itc_uji_statistik.csv`.
 > Skor akhir tetap sebaiknya diverifikasi dengan **validator resmi ITC-2007**.
+
+## Web (Next.js)
+Web hanya membaca JSON hasil ekspor; Python tetap mesinnya.
+```bash
+python export_web.py --mode menengah --out web/public/data    # data dummy + ITC
+cd web && npm install && npm run dev                          # http://localhost:3000
+npm run build                                                 # static export -> web/out/
+```
+Butuh **Node.js >= 20.9** (Next 16). Halaman: `/` ringkasan, `/jadwal`, `/replay`,
+`/perbandingan`, `/itc`. Loader ada di `web/lib/data.tsx`, dan jadwal dihitung ulang di
+`web/lib/schedule.ts` lalu dicocokkan dengan angka Python (badge "Cocok dengan angka dari Python").
 
 ## Skenario (tabel 4.3)
 | Kode | Konfigurasi |
@@ -102,3 +114,15 @@ Turunkan `students_hi` / naikkan `cap_lo` bila ingin data lebih longgar.
 `konflik_per_course` bisa menurun pada utilisasi tinggi — sifat struktural
 (kurikulum hanya memuat course yang periodenya saling lepas), bukan bug. Nilai
 instance lewat `free_cells` + `utilization`, bukan hanya jumlah konflik.
+
+## Reproduksibilitas
+Seed tiap run = `[BASE_SEED, indeks_instance, indeks_skenario, run]` dan dicatat di
+`hasil_per_run.csv`. Menjalankan ulang perintah yang sama menghasilkan `H`, `S`, `F`,
+`evals`, dan `first_feas_evals` yang identik (yang berbeda hanya waktu dinding
+`time_mean`/`cpu_mean`). `export_web.py` memakai fungsi dan seed yang sama, sehingga
+angka di web identik dengan `results/`.
+
+## Catatan protokol
+Hasil yang tersimpan memakai `--mode menengah` (10 run, c=800). Protokol penuh proposal
+(30 run, c=4000) belum dijalankan, dan `--tuning` belum dieksekusi (parameter masih nilai
+awal). Gap ITC di atas belum diverifikasi dengan validator resmi ITC-2007.
